@@ -2035,7 +2035,11 @@
     "wrong": ["sailing", "driving", "farming"],
     "plain": "I spent the weekend slowly working through a huge pile of exam papers.",
     "reg": "n",
-    "note": "Amerikanisch: plow through."
+    "note": "Amerikanisch: plow through.",
+    "syn": [
+      { "t": "wade through", "reg": "n", "note": "mühsam durcharbeiten, vor allem Text oder Papiere" },
+      { "t": "slog through", "reg": "i", "note": "mühsam und langweilig" }
+    ]
   },
   {
     "id": "t31",
@@ -2048,7 +2052,12 @@
     "wrong": ["stirs", "shakes", "mixes"],
     "plain": "The factory produces thousands of plastic toys every day.",
     "reg": "n",
-    "note": "Oft mit negativem Unterton: Masse statt Qualität."
+    "note": "Oft mit negativem Unterton: Masse statt Qualität.",
+    "syn": [
+      { "t": "turn out", "reg": "n", "note": "schlichter herstellen" },
+      { "t": "pump out", "reg": "i", "note": "massenhaft" },
+      { "t": "mass-produce", "reg": "n", "note": "nur Waren in Serie" }
+    ]
   },
   {
     "id": "t32",
@@ -2061,7 +2070,13 @@
     "wrong": ["mean", "say", "speak"],
     "plain": "What do the letters CPE mean?",
     "reg": "n",
-    "note": "Drei Bedeutungen: kandidieren, stehen für, dulden (I won't stand for it)."
+    "note": "Drei Bedeutungen: kandidieren, stehen für, dulden (I won't stand for it).",
+    "syn": [
+      { "t": "represent", "reg": "n", "note": "nur „stehen für, bedeuten“" },
+      { "t": "symbolise", "reg": "f", "note": "nur „symbolisieren“" },
+      { "t": "run for", "reg": "n", "note": "amerikanisch; nur Kandidatur" },
+      { "t": "put up with", "reg": "n", "note": "nur „dulden“; meist verneint (won't stand for)" }
+    ]
   },
   {
     "id": "t33",
@@ -2075,7 +2090,11 @@
     "plain": "The negotiations got into serious difficulty when both sides walked out.",
     "reg": "n",
     "note": "Deutsche Bedeutung von mir ergänzt (in deiner Liste fehlte sie). Üblich ist auch: reach crisis point.",
-    "alt": ["reach crisis point"]
+    "alt": ["reach crisis point"],
+    "syn": [
+      { "t": "come to a head", "reg": "n", "note": "ein Konflikt spitzt sich zu" },
+      { "t": "reach a critical point", "reg": "n", "note": "schlichter, allgemeiner" }
+    ]
   },
   {
     "id": "t34",
@@ -2087,7 +2106,11 @@
     "answer": "limber",
     "wrong": ["relax", "limp", "bend"],
     "plain": "The players did stretching exercises before the match.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "warm up", "reg": "n", "note": "schlichter; gleiche Bedeutung" },
+      { "t": "loosen up", "reg": "n", "note": "auch: sich entspannen" }
+    ]
   },
   {
     "id": "t35",
@@ -2100,7 +2123,12 @@
     "wrong": ["believed", "supposed", "assumed"],
     "plain": "I think he is more intelligent than that.",
     "reg": "f",
-    "note": "Auch: Er wird als Urheber genannt (He is credited with the invention)."
+    "note": "Auch: Er wird als Urheber genannt (He is credited with the invention).",
+    "syn": [
+      { "t": "attribute sth. to s.o.", "reg": "f", "note": "umgekehrte Konstruktion" },
+      { "t": "ascribe sth. to s.o.", "reg": "f", "note": "gehoben; auch Schwächen" },
+      { "t": "give s.o. credit for", "reg": "n", "note": "nur Verdienst anerkennen" }
+    ]
   },
   {
     "id": "t36",
@@ -2113,7 +2141,11 @@
     "wrong": ["dumped", "numbed", "dulled"],
     "plain": "Critics say the news has been made too simple and less intelligent.",
     "reg": "n",
-    "note": "Meist kritisch gemeint."
+    "note": "Meist kritisch gemeint.",
+    "syn": [
+      { "t": "oversimplify", "reg": "n", "note": "betont: zu stark vereinfachen" },
+      { "t": "water down", "reg": "n", "note": "Inhalt abschwächen" }
+    ]
   },
   {
     "id": "t37",
@@ -2126,7 +2158,14 @@
     "wrong": ["walking", "driving", "sending"],
     "plain": "He is always criticising his colleagues behind their backs.",
     "reg": "n",
-    "note": "Auch: run down = überfahren, ermüden."
+    "note": "Auch: run down = überfahren, ermüden.",
+    "syn": [
+      { "t": "disparage", "reg": "f", "note": "herabsetzen, förmlich" },
+      { "t": "denigrate", "reg": "f", "note": "verunglimpfen, stärker" },
+      { "t": "belittle", "reg": "n", "note": "kleinreden" },
+      { "t": "badmouth", "reg": "i", "note": "vor allem amerikanisch" },
+      { "t": "slag off", "reg": "c", "note": "britisch; derb" }
+    ]
   },
   {
     "id": "t38",
@@ -2139,7 +2178,13 @@
     "wrong": ["pushed", "bent", "rested"],
     "plain": "The boss put pressure on her to finish the report early.",
     "reg": "n",
-    "note": "Auch: sich stützen auf (lean on a friend)."
+    "note": "Auch: sich stützen auf (lean on a friend).",
+    "syn": [
+      { "t": "pressurise", "reg": "n", "note": "schlichter unter Druck setzen" },
+      { "t": "twist s.o.'s arm", "reg": "i", "note": "meist freundlich, zum Überreden" },
+      { "t": "strong-arm", "reg": "i", "note": "stärker, mit Drohung" },
+      { "t": "put the screws on", "reg": "i", "note": "Druck Schritt für Schritt erhöhen" }
+    ]
   },
   {
     "id": "t39",
@@ -2153,7 +2198,12 @@
     "plain": "He came into the room wanting to start a fight.",
     "reg": "n",
     "note": "Fast nur in der Verlaufsform: be spoiling for a fight.",
-    "alt": ["be spoiling for a fight", "be spoiling for an argument", "spoil for a fight", "spoil for an argument"]
+    "alt": ["be spoiling for a fight", "be spoiling for an argument", "spoil for a fight", "spoil for an argument"],
+    "syn": [
+      { "t": "be itching for a fight", "reg": "i", "note": "fast gleich" },
+      { "t": "be looking for trouble", "reg": "i", "note": "Ärger suchen" },
+      { "t": "be belligerent", "reg": "f", "note": "Eigenschaft statt Stimmung" }
+    ]
   },
   {
     "id": "t40",
@@ -2180,7 +2230,13 @@
     "wrong": ["sucked", "sipped", "swallowed"],
     "plain": "The manager secretly took company money and put it into a private account.",
     "reg": "f",
-    "note": "Auch: syphon off."
+    "note": "Auch: syphon off.",
+    "syn": [
+      { "t": "misappropriate", "reg": "f", "note": "zweckentfremden, veruntreuen" },
+      { "t": "embezzle", "reg": "f", "note": "nur anvertrautes Geld veruntreuen" },
+      { "t": "divert", "reg": "f", "note": "nur umleiten" },
+      { "t": "skim off", "reg": "n", "note": "kleine Beträge oder Gewinne abschöpfen" }
+    ]
   },
   {
     "id": "t42",
@@ -2193,7 +2249,12 @@
     "wrong": ["went", "made", "put"],
     "plain": "She used her years of experience when she wrote the report.",
     "reg": "n",
-    "note": "draw on experience, knowledge, resources."
+    "note": "draw on experience, knowledge, resources.",
+    "syn": [
+      { "t": "tap into", "reg": "n", "note": "eine Quelle erschließen" },
+      { "t": "fall back on", "reg": "n", "note": "notfalls zurückgreifen" },
+      { "t": "utilise", "reg": "f", "note": "schlicht nutzen, förmlich" }
+    ]
   },
   {
     "id": "t43",
@@ -2206,7 +2267,12 @@
     "wrong": ["jumps", "jolts", "jerks"],
     "plain": "A narrow pier extends out into the sea.",
     "reg": "n",
-    "alt": ["jut out from"]
+    "alt": ["jut out from"],
+    "syn": [
+      { "t": "protrude", "reg": "f", "note": "förmlich hervorstehen" },
+      { "t": "project", "reg": "f", "note": "nüchtern hinausragen" },
+      { "t": "stick out", "reg": "n", "note": "schlichter; auch „auffallen“" }
+    ]
   },
   {
     "id": "t44",
@@ -2219,7 +2285,11 @@
     "wrong": ["felt", "gave", "made"],
     "plain": "The farmer felt sorry for the hungry stranger and gave him food.",
     "reg": "f",
-    "note": "take pity on s.o."
+    "note": "take pity on s.o.",
+    "syn": [
+      { "t": "have mercy on", "reg": "f", "note": "stärker: Gnade zeigen" },
+      { "t": "feel sorry for", "reg": "n", "note": "nur das Gefühl, ohne zu helfen" }
+    ]
   },
   {
     "id": "t45",
@@ -2232,7 +2302,12 @@
     "wrong": ["dismiss", "dispose", "disperse"],
     "plain": "The minister tried to show that he had nothing to do with the scandal.",
     "reg": "f",
-    "note": "Auch: disassociate. Formell."
+    "note": "Auch: disassociate. Formell.",
+    "syn": [
+      { "t": "distance oneself from", "reg": "n", "note": "fast identisch" },
+      { "t": "disassociate oneself from", "reg": "f", "note": "Variante, gleiche Bedeutung" },
+      { "t": "wash one's hands of", "reg": "i", "note": "sich ganz abwenden, Verantwortung abgeben" }
+    ]
   },
   {
     "id": "t46",
@@ -2246,7 +2321,12 @@
     "plain": "There's no use worrying again and again about what happened.",
     "reg": "n",
     "note": "Auch: brood on sth.",
-    "alt": ["brood on", "brood over"]
+    "alt": ["brood on", "brood over"],
+    "syn": [
+      { "t": "dwell on", "reg": "n", "note": "bei etwas verweilen, meist Negatives" },
+      { "t": "ruminate on", "reg": "f", "note": "gehoben, nachdenklich" },
+      { "t": "fret over", "reg": "n", "note": "sich Sorgen machen" }
+    ]
   },
   {
     "id": "f01",
@@ -2259,7 +2339,12 @@
     "wrong": ["send", "put", "push"],
     "plain": "I'm sorry to disappoint you but I won't be able to see you tonight.",
     "reg": "n",
-    "note": "Vergangenheit: let down (unverändert). Nomen: a let-down = eine Enttäuschung."
+    "note": "Vergangenheit: let down (unverändert). Nomen: a let-down = eine Enttäuschung.",
+    "syn": [
+      { "t": "disappoint", "reg": "n", "note": "nur „enttäuschen“" },
+      { "t": "fail", "reg": "n", "note": "nur „im Stich lassen“: fail s.o." },
+      { "t": "leave s.o. in the lurch", "reg": "i", "note": "nur „im Stich lassen“, in der Not" }
+    ]
   },
   {
     "id": "f02",
@@ -2272,7 +2357,11 @@
     "wrong": ["fell", "broke", "slipped"],
     "plain": "I was absolutely exhausted and fell asleep almost as soon as I sat down.",
     "reg": "i",
-    "note": "Umgangssprachlich. Auch: aus einem Wettbewerb ausscheiden (crash out of the cup)."
+    "note": "Umgangssprachlich. Auch: aus einem Wettbewerb ausscheiden (crash out of the cup).",
+    "syn": [
+      { "t": "flake out", "reg": "i", "note": "britisch; vor Erschöpfung umfallen" },
+      { "t": "conk out", "reg": "i", "note": "britisch; auch Motor setzt aus" }
+    ]
   },
   {
     "id": "f03",
@@ -2285,7 +2374,12 @@
     "wrong": ["place", "front", "duty"],
     "plain": "I'd like to speak to the manager or the person who is responsible for customer service please.",
     "reg": "n",
-    "note": "in charge of + Bereich. Auch: take charge of, put s.o. in charge. Nicht verwechseln mit free of charge."
+    "note": "in charge of + Bereich. Auch: take charge of, put s.o. in charge. Nicht verwechseln mit free of charge.",
+    "syn": [
+      { "t": "responsible for", "reg": "n", "note": "verantwortlich, nicht unbedingt leitend" },
+      { "t": "in command of", "reg": "f", "note": "mit Befehlsgewalt" },
+      { "t": "at the helm of", "reg": "n", "note": "bildhaft: an der Spitze" }
+    ]
   },
   {
     "id": "f04",
@@ -2313,7 +2407,12 @@
     "plain": "Karen goes swimming regularly as she likes to keep fit.",
     "reg": "n",
     "note": "Weitere Sätze: On what ____ are you claiming the company has made progress? / He is going to return to work on a part-time ____ until he is fully recovered. Plural: bases.",
-    "alt": ["on a part-time basis", "on what basis", "basis"]
+    "alt": ["on a part-time basis", "on what basis", "basis"],
+    "syn": [
+      { "t": "regularly", "reg": "n", "note": "schlichter" },
+      { "t": "routinely", "reg": "n", "note": "als Routine" },
+      { "t": "habitually", "reg": "f", "note": "aus Gewohnheit" }
+    ]
   },
   {
     "id": "f06",
@@ -2326,7 +2425,11 @@
     "wrong": ["publically", "public", "publicness"],
     "plain": "She rarely talks in front of everyone about her private life.",
     "reg": "n",
-    "note": "Schreibweise: publicly, nicht publically. Verwandt: public, publicity, publication."
+    "note": "Schreibweise: publicly, nicht publically. Verwandt: public, publicity, publication.",
+    "syn": [
+      { "t": "in public", "reg": "n", "note": "vor Leuten" },
+      { "t": "openly", "reg": "n", "note": "ohne Verheimlichung, nicht unbedingt öffentlich" }
+    ]
   },
   {
     "id": "f07",
@@ -2365,7 +2468,11 @@
     "wrong": ["disciplinary", "disciplined", "discipline"],
     "plain": "He believes in strict rules and punishment for his children.",
     "reg": "n",
-    "note": "Typisch: a strict disciplinarian."
+    "note": "Typisch: a strict disciplinarian.",
+    "syn": [
+      { "t": "martinet", "reg": "f", "note": "pedantisch strenger Vorgesetzter" },
+      { "t": "taskmaster", "reg": "n", "note": "strenger Antreiber" }
+    ]
   },
   {
     "id": "f10",
@@ -2404,7 +2511,11 @@
     "wrong": ["devotee", "devoted", "devotedly"],
     "plain": "She always showed great loyalty to her job and worked incredibly hard.",
     "reg": "n",
-    "note": "devotion to + Person oder Aufgabe."
+    "note": "devotion to + Person oder Aufgabe.",
+    "syn": [
+      { "t": "dedication", "reg": "n", "note": "bei Arbeit oder Ziel" },
+      { "t": "loyalty", "reg": "n", "note": "betont Treue statt Hingabe" }
+    ]
   },
   {
     "id": "f13",
@@ -2417,7 +2528,12 @@
     "wrong": ["devotion", "devoted", "devotedly"],
     "plain": "I've always been a big fan of his films and have seen almost every one.",
     "reg": "f",
-    "note": "devotee of + Thema."
+    "note": "devotee of + Thema.",
+    "syn": [
+      { "t": "aficionado", "reg": "f", "note": "Kenner; Hobby oder Sport" },
+      { "t": "enthusiast", "reg": "n", "note": "Liebhaber, allgemeiner" },
+      { "t": "buff", "reg": "i", "note": "Kenner, z. B. film buff" }
+    ]
   },
   {
     "id": "f14",
@@ -2443,7 +2559,11 @@
     "wrong": ["clean", "pass", "drop"],
     "plain": "If you've finished playing with those toys, could you tidy them all, please?",
     "reg": "n",
-    "note": "Pronomen stehen in der Mitte: clear them away. Mit Nomen auch: clear away the plates. Auch: clear up = aufräumen, Ordnung machen."
+    "note": "Pronomen stehen in der Mitte: clear them away. Mit Nomen auch: clear away the plates. Auch: clear up = aufräumen, Ordnung machen.",
+    "syn": [
+      { "t": "tidy away", "reg": "n", "note": "ordentlich wegräumen" },
+      { "t": "put away", "reg": "n", "note": "schlichter" }
+    ]
   },
   {
     "id": "f16",
@@ -2456,7 +2576,11 @@
     "wrong": ["out", "back", "through"],
     "plain": "I wish you would tell me about the big joke. I haven't got a clue what you're all laughing about.",
     "reg": "i",
-    "note": "Gegenstück: be in on sth. = eingeweiht sein (I wasn't in on the plan). Pronomen stehen in der Mitte: let me in on it."
+    "note": "Gegenstück: be in on sth. = eingeweiht sein (I wasn't in on the plan). Pronomen stehen in der Mitte: let me in on it.",
+    "syn": [
+      { "t": "take s.o. into one's confidence", "reg": "f", "note": "gehoben; Geheimnis anvertrauen" },
+      { "t": "fill s.o. in on", "reg": "i", "note": "informieren, weniger vertraulich" }
+    ]
   },
   {
     "id": "f17",
@@ -2469,7 +2593,12 @@
     "wrong": ["length", "lengthy", "longen"],
     "plain": "I need to make those trousers longer. They're up past your ankles.",
     "reg": "n",
-    "note": "Auch ohne Objekt: The days lengthen in spring. Gegenteil: shorten. Verwandt: long, length, lengthy."
+    "note": "Auch ohne Objekt: The days lengthen in spring. Gegenteil: shorten. Verwandt: long, length, lengthy.",
+    "syn": [
+      { "t": "elongate", "reg": "f", "note": "wissenschaftlich in die Länge ziehen" },
+      { "t": "prolong", "reg": "f", "note": "nur zeitlich verlängern" },
+      { "t": "extend", "reg": "n", "note": "zeitlich oder räumlich" }
+    ]
   },
   {
     "id": "f18",
@@ -2482,7 +2611,12 @@
     "wrong": ["lengthen", "lengthly", "lengthful"],
     "plain": "He's just written a very long report into the amount of absenteeism in the company this year.",
     "reg": "n",
-    "note": "Oft mit leicht kritischem Unterton: a lengthy delay, a lengthy process, a lengthy report. Schreibweise: lengthy, nicht lengthly. Auch: at length = ausführlich."
+    "note": "Oft mit leicht kritischem Unterton: a lengthy delay, a lengthy process, a lengthy report. Schreibweise: lengthy, nicht lengthly. Auch: at length = ausführlich.",
+    "syn": [
+      { "t": "protracted", "reg": "f", "note": "langwierig, oft zu lang" },
+      { "t": "long-winded", "reg": "n", "note": "weitschweifig; nur Rede oder Text" },
+      { "t": "drawn-out", "reg": "n", "note": "in die Länge gezogen" }
+    ]
   },
   {
     "id": "f19",
@@ -2509,7 +2643,13 @@
     "wrong": ["confining", "confines", "confined"],
     "plain": "The prisoner was kept alone in a locked cell for most of his time in jail.",
     "reg": "n",
-    "note": "Typisch: solitary confinement = Einzelhaft. Verwandt: confine, confined, confines."
+    "note": "Typisch: solitary confinement = Einzelhaft. Verwandt: confine, confined, confines.",
+    "syn": [
+      { "t": "incarceration", "reg": "f", "note": "förmlich, Inhaftierung" },
+      { "t": "imprisonment", "reg": "f", "note": "Haft als Strafe" },
+      { "t": "detention", "reg": "f", "note": "Festhalten, auch kurzzeitig" },
+      { "t": "captivity", "reg": "n", "note": "Gefangenschaft, auch Tiere" }
+    ]
   },
   {
     "id": "f21",
@@ -2522,7 +2662,11 @@
     "wrong": ["confinement", "confining", "confine"],
     "plain": "You must stay inside the limits of the camp and not leave without permission.",
     "reg": "n",
-    "note": "Fast immer Plural: within the confines of the camp, the law, the room. Das Nomen wird auf der ersten Silbe betont, das Verb confine auf der zweiten."
+    "note": "Fast immer Plural: within the confines of the camp, the law, the room. Das Nomen wird auf der ersten Silbe betont, das Verb confine auf der zweiten.",
+    "syn": [
+      { "t": "bounds", "reg": "f", "note": "meist: within the bounds of" },
+      { "t": "limits", "reg": "n", "note": "schlichter" }
+    ]
   },
   {
     "id": "f22",
@@ -2535,7 +2679,11 @@
     "wrong": ["confining", "confines", "confinement"],
     "plain": "The weather was terrible and we had to spend the whole weekend inside our room.",
     "reg": "n",
-    "note": "be confined to + Ort oder Zustand: confined to bed, to one's room, to a small area. Auch: a confined space = ein enger Raum."
+    "note": "be confined to + Ort oder Zustand: confined to bed, to one's room, to a small area. Auch: a confined space = ein enger Raum.",
+    "syn": [
+      { "t": "restricted", "reg": "n", "note": "schlichter" },
+      { "t": "cooped up", "reg": "i", "note": "unangenehm eingeengt, Raum" }
+    ]
   },
   {
     "id": "f23",
@@ -2549,7 +2697,12 @@
     "plain": "I need to make one or two small changes to the mechanism before it's finished.",
     "reg": "n",
     "note": "make adjustments to sth. = etwas nachstellen, nachjustieren. Auch: a period of adjustment = Eingewöhnungszeit. Verwandt: adjust, adjustable.",
-    "alt": ["adjustment"]
+    "alt": ["adjustment"],
+    "syn": [
+      { "t": "modifications", "reg": "f", "note": "förmliche Änderungen" },
+      { "t": "alterations", "reg": "n", "note": "auch Änderungen an Kleidung" },
+      { "t": "tweaks", "reg": "i", "note": "kleine Änderungen" }
+    ]
   },
   {
     "id": "f24",
@@ -2576,7 +2729,12 @@
     "plain": "I found it very difficult to get used to life in another country.",
     "reg": "n",
     "note": "adjust to sth. = sich an etwas gewöhnen, sich auf etwas einstellen. Danach Nomen oder -ing: adjust to life abroad, adjust to living alone.",
-    "alt": ["adjusting"]
+    "alt": ["adjusting"],
+    "syn": [
+      { "t": "get used to", "reg": "n", "note": "schlichter" },
+      { "t": "adapt to", "reg": "n", "note": "betont die Veränderung" },
+      { "t": "acclimatise to", "reg": "f", "note": "Klima oder Umgebung" }
+    ]
   },
   {
     "id": "f26",
@@ -2590,7 +2748,11 @@
     "plain": "All those who support the new proposals, please vote now.",
     "reg": "n",
     "note": "in favour of + Nomen oder -ing: in favour of the plan, in favour of staying. Amerikanisch: favor. Gegenteil: be against. Auch: vote in favour of, come out in favour of.",
-    "alt": ["in favour of", "in favor of", "be in favor of"]
+    "alt": ["in favour of", "in favor of", "be in favor of"],
+    "syn": [
+      { "t": "advocate", "reg": "f", "note": "aktiv eintreten für" },
+      { "t": "be all for", "reg": "i", "note": "ganz dafür sein" }
+    ]
   },
   {
     "id": "f27",
@@ -2603,7 +2765,12 @@
     "wrong": ["contrast", "weigh", "measure"],
     "plain": "Before we go into the meeting let's get together first and discuss what each of us thinks.",
     "reg": "n",
-    "note": "compare notes (with s.o.) (on sth.): sich über Erfahrungen oder Eindrücke austauschen, nicht nur über geschriebene Notizen. Nicht verwechseln: take notes = mitschreiben, make a note of sth. = sich etwas notieren."
+    "note": "compare notes (with s.o.) (on sth.): sich über Erfahrungen oder Eindrücke austauschen, nicht nur über geschriebene Notizen. Nicht verwechseln: take notes = mitschreiben, make a note of sth. = sich etwas notieren.",
+    "syn": [
+      { "t": "exchange views", "reg": "f", "note": "Meinungen austauschen" },
+      { "t": "share experiences", "reg": "n", "note": "schlichter" },
+      { "t": "swap stories", "reg": "i", "note": "Erlebnisse austauschen" }
+    ]
   },
   {
     "id": "f28",
@@ -2630,7 +2797,11 @@
     "plain": "I'm afraid I haven't got any free time at present as I'm really busy.",
     "reg": "n",
     "note": "Meist verneint oder als Frage: I can't spare the time. Can you spare a minute? Auch: time to spare = übrige Zeit.",
-    "alt": ["spare some time", "spare time", "spare a moment"]
+    "alt": ["spare some time", "spare time", "spare a moment"],
+    "syn": [
+      { "t": "make time", "reg": "n", "note": "bewusst Zeit einplanen" },
+      { "t": "find the time", "reg": "n", "note": "Zeit finden" }
+    ]
   },
   {
     "id": "f30",
@@ -2643,7 +2814,11 @@
     "wrong": ["save", "give", "keep"],
     "plain": "The company usually host very nice conferences and spend as much money as needed when it comes to the food.",
     "reg": "n",
-    "note": "Auch: spare no effort = keine Mühe scheuen. Auch: spare s.o.'s feelings = jdn. schonen."
+    "note": "Auch: spare no effort = keine Mühe scheuen. Auch: spare s.o.'s feelings = jdn. schonen.",
+    "syn": [
+      { "t": "money is no object", "reg": "i", "note": "Geld spielt keine Rolle" },
+      { "t": "pull out all the stops", "reg": "i", "note": "alle Register ziehen, nicht nur Geld" }
+    ]
   },
   {
     "id": "f31",
@@ -2656,7 +2831,12 @@
     "wrong": ["in", "at", "with"],
     "plain": "I think the challenger will find it very difficult to do better than his last score.",
     "reg": "n",
-    "note": "improve on one's best = die eigene Bestleistung übertreffen. Ohne on heißt improve nur besser werden."
+    "note": "improve on one's best = die eigene Bestleistung übertreffen. Ohne on heißt improve nur besser werden.",
+    "syn": [
+      { "t": "surpass", "reg": "f", "note": "übertreffen, gehoben" },
+      { "t": "outdo", "reg": "n", "note": "im Wettbewerb übertreffen" },
+      { "t": "top", "reg": "i", "note": "überbieten" }
+    ]
   },
   {
     "id": "f32",
@@ -2708,7 +2888,13 @@
     "wrong": ["easily", "simply", "softly"],
     "plain": "The meeting went very well and I'm quite confident they'll sign the contract.",
     "reg": "n",
-    "note": "Auch: run smoothly, go without a hitch. Gegenteil: not go according to plan."
+    "note": "Auch: run smoothly, go without a hitch. Gegenteil: not go according to plan.",
+    "syn": [
+      { "t": "run smoothly", "reg": "n", "note": "fast gleich; auch Maschinen" },
+      { "t": "go off without a hitch", "reg": "n", "note": "ohne jedes Problem" },
+      { "t": "go like clockwork", "reg": "i", "note": "wie am Schnürchen" },
+      { "t": "go swimmingly", "reg": "i", "note": "britisch; prima" }
+    ]
   },
   {
     "id": "f36",
@@ -2721,7 +2907,12 @@
     "wrong": ["fall", "slip", "go"],
     "plain": "After a hard day at work I regularly fall asleep in front of the TV in the evening.",
     "reg": "i",
-    "note": "Meist ungeplant und kurz: einnicken. Ähnlich: doze off = eindösen. Hier sind fall off und go off falsch."
+    "note": "Meist ungeplant und kurz: einnicken. Ähnlich: doze off = eindösen. Hier sind fall off und go off falsch.",
+    "syn": [
+      { "t": "doze off", "reg": "n", "note": "leicht einschlafen" },
+      { "t": "drop off", "reg": "i", "note": "einnicken" },
+      { "t": "drift off", "reg": "n", "note": "allmählich einschlafen" }
+    ]
   },
   {
     "id": "f37",
@@ -2734,7 +2925,12 @@
     "wrong": ["essential", "essentials", "essence"],
     "plain": "We have different views on the subject but basically we both agree that something needs to be done.",
     "reg": "n",
-    "note": "essentially = basically; leitet die Kernaussage ein. Verwandt: in essence."
+    "note": "essentially = basically; leitet die Kernaussage ein. Verwandt: in essence.",
+    "syn": [
+      { "t": "in essence", "reg": "f", "note": "im Kern" },
+      { "t": "at bottom", "reg": "f", "note": "gehoben, im Grunde" },
+      { "t": "basically", "reg": "i", "note": "weniger gehoben" }
+    ]
   },
   {
     "id": "f38",
@@ -2760,7 +2956,12 @@
     "wrong": ["essentially", "essentials", "essence"],
     "plain": "It's very important that you arrive on time as some very important people are attending the meeting.",
     "reg": "n",
-    "note": "It is essential that you arrive ... (auch be, should arrive). Stärker als important."
+    "note": "It is essential that you arrive ... (auch be, should arrive). Stärker als important.",
+    "syn": [
+      { "t": "indispensable", "reg": "f", "note": "unverzichtbar" },
+      { "t": "vital", "reg": "n", "note": "stärker: lebenswichtig" },
+      { "t": "imperative", "reg": "f", "note": "zwingend, dringend" }
+    ]
   },
   {
     "id": "f40",
@@ -2773,7 +2974,12 @@
     "wrong": ["put", "make", "set"],
     "plain": "I don't want to question his ability but are we sure he's the best person for the job?",
     "reg": "n",
-    "note": "cast doubt on/upon sth. Gleichbedeutend: throw doubt on. Auch: raise doubts about."
+    "note": "cast doubt on/upon sth. Gleichbedeutend: throw doubt on. Auch: raise doubts about.",
+    "syn": [
+      { "t": "call into question", "reg": "f", "note": "fast gleich" },
+      { "t": "throw into doubt", "reg": "n", "note": "fast gleich" },
+      { "t": "raise doubts about", "reg": "n", "note": "schlichter" }
+    ]
   },
   {
     "id": "f41",
@@ -2799,7 +3005,12 @@
     "wrong": ["infrequent", "frequently", "unfrequently"],
     "plain": "I go to the cinema rather rarely as the nearest one is the other side of town and not easy to get to.",
     "reg": "n",
-    "note": "infrequently = rarely, formeller. Vorsilbe in-, nicht un-."
+    "note": "infrequently = rarely, formeller. Vorsilbe in-, nicht un-.",
+    "syn": [
+      { "t": "seldom", "reg": "f", "note": "gehoben" },
+      { "t": "rarely", "reg": "n", "note": "schlichter" },
+      { "t": "hardly ever", "reg": "i", "note": "umgangssprachlich" }
+    ]
   },
   {
     "id": "f43",
@@ -2812,7 +3023,12 @@
     "wrong": ["infrequently", "unfrequent", "nonfrequent"],
     "plain": "The trains don't run very often and are unreliable.",
     "reg": "n",
-    "note": "infrequent trains, visits. Nicht unfrequent."
+    "note": "infrequent trains, visits. Nicht unfrequent.",
+    "syn": [
+      { "t": "sporadic", "reg": "f", "note": "vereinzelt und unregelmäßig" },
+      { "t": "occasional", "reg": "n", "note": "gelegentlich" },
+      { "t": "few and far between", "reg": "i", "note": "dünn gesät" }
+    ]
   },
   {
     "id": "f44",
@@ -2825,7 +3041,11 @@
     "wrong": ["line", "trap", "net"],
     "plain": "You're not free from trouble yet. The police may still want to speak to you about the robbery.",
     "reg": "i",
-    "note": "Auch: let s.o. off the hook = jdn. davonkommen lassen. Dasselbe Wort passt in hook s.o. up und a hook."
+    "note": "Auch: let s.o. off the hook = jdn. davonkommen lassen. Dasselbe Wort passt in hook s.o. up und a hook.",
+    "syn": [
+      { "t": "be let off", "reg": "n", "note": "britisch; straffrei davonkommen" },
+      { "t": "be in the clear", "reg": "i", "note": "außer Verdacht oder Gefahr" }
+    ]
   },
   {
     "id": "f45",
@@ -2838,7 +3058,11 @@
     "wrong": ["tie", "plug", "hang"],
     "plain": "I'm going to try and connect my parents to the Internet so they can find out what it's all about.",
     "reg": "i",
-    "note": "hook up to = anschließen, verbinden. Pronomen in der Mitte: hook them up."
+    "note": "hook up to = anschließen, verbinden. Pronomen in der Mitte: hook them up.",
+    "syn": [
+      { "t": "connect", "reg": "n", "note": "allgemein anschließen" },
+      { "t": "plug in", "reg": "n", "note": "nur an Strom oder Gerät" }
+    ]
   },
   {
     "id": "f46",
