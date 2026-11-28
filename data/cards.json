@@ -522,7 +522,13 @@
     "wrong": ["urge", "demand", "suggest"],
     "plain": "She tried to gently persuade him to try the new restaurant.",
     "reg": "n",
-    "note": "Sanft überreden, nicht drängen."
+    "note": "Sanft überreden, nicht drängen.",
+    "syn": [
+      { "t": "wheedle", "reg": "f", "note": "gehoben; mit Schmeichelei erreichen" },
+      { "t": "cajole", "reg": "n", "note": "mit Schmeichelei oder Versprechen; fast gleich" },
+      { "t": "persuade", "reg": "n", "note": "allgemeiner, auch mit Argumenten" },
+      { "t": "talk s.o. into", "reg": "i", "note": "schlichter, allgemeiner" }
+    ]
   },
   {
     "id": "p11",
@@ -547,7 +553,12 @@
     "wrong": ["bursting", "flooding", "pouring"],
     "plain": "The children were full of excitement on the last day of school.",
     "reg": "n",
-    "note": "Meist: brimming over with energy, ideas, confidence."
+    "note": "Meist: brimming over with energy, ideas, confidence.",
+    "syn": [
+      { "t": "overflow with", "reg": "n", "note": "fast gleich, wörtlich und bildlich" },
+      { "t": "bubble over with", "reg": "i", "note": "nur Gefühle, Begeisterung" },
+      { "t": "brim with", "reg": "n", "note": "ohne „over“; gleiche Bedeutung" }
+    ]
   },
   {
     "id": "p13",
@@ -559,7 +570,12 @@
     "answer": "scraped",
     "wrong": ["scratched", "scrubbed", "shaved"],
     "plain": "He only just passed the exam.",
-    "reg": "i"
+    "reg": "i",
+    "syn": [
+      { "t": "just pass", "reg": "n", "note": "schlichter" },
+      { "t": "squeak through", "reg": "i", "note": "knapp bestehen; fast gleich" },
+      { "t": "scrape by", "reg": "i", "note": "auch: finanziell gerade so zurechtkommen" }
+    ]
   },
   {
     "id": "p14",
@@ -572,7 +588,12 @@
     "wrong": ["broke", "threw", "shot"],
     "plain": "The critics attacked the film harshly as soon as it opened.",
     "reg": "n",
-    "note": "Drei Bedeutungen: kritisieren, gierig essen, zerfetzen."
+    "note": "Drei Bedeutungen: kritisieren, gierig essen, zerfetzen.",
+    "syn": [
+      { "t": "lambast", "reg": "f", "note": "nur verbal, sehr scharf" },
+      { "t": "lay into", "reg": "i", "note": "auch körperlich angreifen" },
+      { "t": "rip into", "reg": "i", "note": "fast gleich; heftig, oft verbal" }
+    ]
   },
   {
     "id": "p15",
@@ -585,7 +606,11 @@
     "wrong": ["nailed", "pounded", "struck"],
     "plain": "After weeks of talks, the two sides finally agreed on a deal.",
     "reg": "n",
-    "note": "Typisch: hammer out a deal, an agreement, a compromise."
+    "note": "Typisch: hammer out a deal, an agreement, a compromise.",
+    "syn": [
+      { "t": "negotiate", "reg": "f", "note": "schlichter, ohne das Mühsame" },
+      { "t": "thrash out", "reg": "n", "note": "durch langes Diskutieren klären; fast gleich" }
+    ]
   },
   {
     "id": "p16",
@@ -598,7 +623,10 @@
     "wrong": ["planted", "sowed", "dug"],
     "plain": "All profits are invested again in the business.",
     "reg": "n",
-    "note": "Amerikanisch: plow back."
+    "note": "Amerikanisch: plow back.",
+    "syn": [
+      { "t": "reinvest", "reg": "n", "note": "schlichter, gleiche Bedeutung" }
+    ]
   },
   {
     "id": "p17",
@@ -610,7 +638,11 @@
     "answer": "lag",
     "wrong": ["lie", "lean", "slow"],
     "plain": "Our sales are still lower than those of our competitors.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "fall behind", "reg": "n", "note": "betont den Vorgang des Zurückfallens" },
+      { "t": "trail", "reg": "n", "note": "oft Wettkampf, Umfragen, Ergebnisse" }
+    ]
   },
   {
     "id": "p18",
@@ -623,7 +655,12 @@
     "wrong": ["sat", "lay", "rested"],
     "plain": "I felt worried all weekend because the unfinished essay was waiting for me.",
     "reg": "n",
-    "note": "hang, hung, hung."
+    "note": "hang, hung, hung.",
+    "syn": [
+      { "t": "weigh on", "reg": "n", "note": "nur Sorgen, Gewissen, Gedanken" },
+      { "t": "loom over", "reg": "n", "note": "betont das Bedrohliche" },
+      { "t": "cast a shadow over", "reg": "n", "note": "trübt Stimmung oder Zukunft" }
+    ]
   },
   {
     "id": "p19",
@@ -636,7 +673,13 @@
     "wrong": ["shine", "polish", "wax"],
     "plain": "The report tends to ignore the real problems or treat them as unimportant.",
     "reg": "n",
-    "note": "Auch: gloss over the details, the facts."
+    "note": "Auch: gloss over the details, the facts.",
+    "syn": [
+      { "t": "play down", "reg": "n", "note": "nur herunterspielen" },
+      { "t": "brush over", "reg": "n", "note": "schnell übergehen" },
+      { "t": "paper over", "reg": "n", "note": "Probleme bildhaft zukleistern" },
+      { "t": "whitewash", "reg": "n", "note": "bewusst und stärker beschönigen oder vertuschen" }
+    ]
   },
   {
     "id": "r01",
@@ -649,7 +692,11 @@
     "wrong": ["laid", "threw", "pushed"],
     "plain": "She made a great effort for her guests and cooked for two days.",
     "reg": "n",
-    "note": "Oft in Aufforderungen: Please don't put yourself out."
+    "note": "Oft in Aufforderungen: Please don't put yourself out.",
+    "syn": [
+      { "t": "go out of one's way for", "reg": "n", "note": "fast gleich" },
+      { "t": "bend over backwards for", "reg": "i", "note": "stärker: sich fast verbiegen" }
+    ]
   },
   {
     "id": "r02",
@@ -662,7 +709,12 @@
     "wrong": ["set", "laid", "turned"],
     "plain": "He was a bit annoyed when nobody remembered his birthday.",
     "reg": "n",
-    "note": "put out kann auch heißen: löschen (Feuer) oder herausbringen (Produkt)."
+    "note": "put out kann auch heißen: löschen (Feuer) oder herausbringen (Produkt).",
+    "syn": [
+      { "t": "be offended", "reg": "n", "note": "stärker: gekränkt" },
+      { "t": "be miffed", "reg": "i", "note": "britisch; leicht pikiert" },
+      { "t": "be peeved", "reg": "i", "note": "leicht verärgert, eher kleinlich" }
+    ]
   },
   {
     "id": "r03",
@@ -701,7 +753,11 @@
     "wrong": ["stay", "last", "rest"],
     "plain": "They have to manage with very little money.",
     "reg": "n",
-    "note": "Auch: His memory lives on."
+    "note": "Auch: His memory lives on.",
+    "syn": [
+      { "t": "subsist on", "reg": "f", "note": "von sehr wenig leben, kärglich" },
+      { "t": "get by on", "reg": "i", "note": "mit wenig auskommen" }
+    ]
   },
   {
     "id": "r06",
@@ -713,7 +769,10 @@
     "answer": "burn",
     "wrong": ["use", "spend", "waste"],
     "plain": "The children ran around the park to use up some of their energy.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "work off", "reg": "n", "note": "durch Bewegung loswerden; auch Wut oder Schulden" }
+    ]
   },
   {
     "id": "r07",
@@ -726,7 +785,11 @@
     "wrong": ["ran", "fell", "went"],
     "plain": "During the drought the river lost all its water.",
     "reg": "n",
-    "note": "Auch fig.: Funding dried up. Ideas dried up."
+    "note": "Auch fig.: Funding dried up. Ideas dried up.",
+    "syn": [
+      { "t": "run dry", "reg": "n", "note": "bildhaft: erschöpft sein" },
+      { "t": "peter out", "reg": "n", "note": "langsam abebben; nicht nur Wasser" }
+    ]
   },
   {
     "id": "r08",
@@ -739,7 +802,11 @@
     "wrong": ["show", "bring", "lead"],
     "plain": "We went to the station to say goodbye to her.",
     "reg": "n",
-    "note": "Am Bahnhof oder Flughafen verabschieden."
+    "note": "Am Bahnhof oder Flughafen verabschieden.",
+    "syn": [
+      { "t": "bid farewell to", "reg": "f", "note": "gehoben; auch ohne zum Bahnhof zu gehen" },
+      { "t": "wave off", "reg": "n", "note": "betont das Nachwinken" }
+    ]
   },
   {
     "id": "r09",
@@ -751,7 +818,12 @@
     "answer": "make",
     "wrong": ["do", "pay", "take"],
     "plain": "I'll cook dinner tonight to compensate for being late.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "compensate for", "reg": "f", "note": "ausgleichen, auch finanziell" },
+      { "t": "offset", "reg": "f", "note": "Nachteile oder Kosten ausgleichen; ohne Entschuldigung" },
+      { "t": "atone for", "reg": "f", "note": "nur Schuld oder Fehler sühnen" }
+    ]
   },
   {
     "id": "r10",
@@ -764,7 +836,11 @@
     "wrong": ["made", "put", "got"],
     "plain": "She started painting as a hobby after she retired.",
     "reg": "n",
-    "note": "Meist ein Hobby oder eine Tätigkeit: take up a hobby, take up yoga."
+    "note": "Meist ein Hobby oder eine Tätigkeit: take up a hobby, take up yoga.",
+    "syn": [
+      { "t": "embark on", "reg": "f", "note": "größeres Vorhaben oder Laufbahn" },
+      { "t": "pick up", "reg": "i", "note": "nebenbei, z. B. ein Hobby" }
+    ]
   },
   {
     "id": "r11",
@@ -777,7 +853,12 @@
     "wrong": ["say", "speak", "talk"],
     "plain": "He threatened to report his brother if he didn't give the game back.",
     "reg": "i",
-    "note": "Umgangssprachlich, oft unter Kindern."
+    "note": "Umgangssprachlich, oft unter Kindern.",
+    "syn": [
+      { "t": "snitch on", "reg": "i", "note": "vor allem Kinder und Schule" },
+      { "t": "rat on", "reg": "i", "note": "verraten; Gruppe, Partner" },
+      { "t": "grass on", "reg": "c", "note": "britisch; meist bei Kriminellen" }
+    ]
   },
   {
     "id": "r12",
@@ -790,7 +871,11 @@
     "wrong": ["sold", "ordered", "reserved"],
     "plain": "The hotel has no free rooms for the whole of August.",
     "reg": "n",
-    "note": "Auch: fully booked."
+    "note": "Auch: fully booked.",
+    "syn": [
+      { "t": "fully booked", "reg": "n", "note": "schlichter, gleiche Bedeutung" },
+      { "t": "sold out", "reg": "n", "note": "bei Tickets und Veranstaltungen" }
+    ]
   },
   {
     "id": "r13",
@@ -803,7 +888,13 @@
     "wrong": ["set", "laid", "held"],
     "plain": "She suggested a new proposal at the meeting.",
     "reg": "n",
-    "note": "put forward a proposal, an idea, a candidate."
+    "note": "put forward a proposal, an idea, a candidate.",
+    "syn": [
+      { "t": "propose", "reg": "f", "note": "gleiche Bedeutung" },
+      { "t": "submit", "reg": "f", "note": "förmlich einreichen" },
+      { "t": "advance", "reg": "f", "note": "Argument, Theorie" },
+      { "t": "suggest", "reg": "n", "note": "schwächer, weniger förmlich" }
+    ]
   },
   {
     "id": "r14",
@@ -816,7 +907,12 @@
     "wrong": ["hold", "carry", "bring"],
     "plain": "The lawyers will prepare a contract by Friday.",
     "reg": "n",
-    "note": "draw up a plan, a list, a contract."
+    "note": "draw up a plan, a list, a contract.",
+    "syn": [
+      { "t": "formulate", "reg": "f", "note": "Plan oder Entwurf sorgfältig ausarbeiten" },
+      { "t": "compile", "reg": "n", "note": "Listen, Berichte zusammenstellen" },
+      { "t": "put together", "reg": "n", "note": "schlichter, auch Listen" }
+    ]
   },
   {
     "id": "r15",
@@ -829,7 +925,12 @@
     "wrong": ["say", "read", "name"],
     "plain": "The twins look so similar that nobody can recognise which is which.",
     "reg": "n",
-    "note": "Das Objekt steht in der Mitte: tell them apart."
+    "note": "Das Objekt steht in der Mitte: tell them apart.",
+    "syn": [
+      { "t": "distinguish between", "reg": "f", "note": "gleiche Bedeutung" },
+      { "t": "differentiate between", "reg": "f", "note": "betont die Unterschiede" },
+      { "t": "tell the difference between", "reg": "n", "note": "schlichter" }
+    ]
   },
   {
     "id": "r16",
@@ -842,7 +943,10 @@
     "wrong": ["washed", "poured", "flooded"],
     "plain": "The match was cancelled because of the rain, so we went home.",
     "reg": "n",
-    "note": "Britisch. Meist bei Sport und Veranstaltungen. Amerikanisch: rained out."
+    "note": "Britisch. Meist bei Sport und Veranstaltungen. Amerikanisch: rained out.",
+    "syn": [
+      { "t": "washed out", "reg": "n", "note": "betont: der Regen hat es ruiniert" }
+    ]
   },
   {
     "id": "r17",
@@ -855,7 +959,11 @@
     "wrong": ["gone", "turned", "moved"],
     "plain": "The union has publicly opposed the new plan.",
     "reg": "n",
-    "note": "come out against/in favour of."
+    "note": "come out against/in favour of.",
+    "syn": [
+      { "t": "take a stand", "reg": "n", "note": "klar Position beziehen; fast gleich" },
+      { "t": "speak out", "reg": "n", "note": "öffentlich äußern, meist gegen etwas" }
+    ]
   },
   {
     "id": "r18",
@@ -868,7 +976,10 @@
     "wrong": ["sit", "rest", "wake"],
     "plain": "On Sundays I like to stay in bed until nine.",
     "reg": "i",
-    "note": "Britisch. Das Nomen: a lie-in."
+    "note": "Britisch. Das Nomen: a lie-in.",
+    "syn": [
+      { "t": "sleep in", "reg": "i", "note": "gleiche Bedeutung; auch aus Versehen verschlafen" }
+    ]
   },
   {
     "id": "r19",
@@ -881,7 +992,11 @@
     "wrong": ["dropping", "falling", "spilling"],
     "plain": "It was raining very heavily all afternoon, so we stayed inside.",
     "reg": "n",
-    "note": "Auch: It's pouring with rain."
+    "note": "Auch: It's pouring with rain.",
+    "syn": [
+      { "t": "teem down", "reg": "n", "note": "britisch; gleiche Bedeutung" },
+      { "t": "bucket down", "reg": "i", "note": "britisch, fast gleich" }
+    ]
   },
   {
     "id": "r20",
@@ -894,7 +1009,12 @@
     "wrong": ["fall", "drop", "slide"],
     "plain": "It took a while before I fully understood the news.",
     "reg": "n",
-    "note": "Das Subjekt ist die Nachricht: The news hasn't sunk in yet."
+    "note": "Das Subjekt ist die Nachricht: The news hasn't sunk in yet.",
+    "syn": [
+      { "t": "register", "reg": "n", "note": "oft verneint: It didn't register" },
+      { "t": "dawn on", "reg": "n", "note": "Konstruktion: It dawned on me; allmählich" },
+      { "t": "hit home", "reg": "i", "note": "oft schlagartig und schmerzhaft" }
+    ]
   },
   {
     "id": "r21",
@@ -907,7 +1027,12 @@
     "wrong": ["suit", "match", "belong"],
     "plain": "It took him a few weeks to feel part of the group at his new school.",
     "reg": "n",
-    "note": "Auch: fit in with the group."
+    "note": "Auch: fit in with the group.",
+    "syn": [
+      { "t": "blend in", "reg": "n", "note": "unauffällig dazugehören" },
+      { "t": "settle in", "reg": "n", "note": "nur sich einleben" },
+      { "t": "assimilate", "reg": "f", "note": "vor allem in eine neue Kultur" }
+    ]
   },
   {
     "id": "r22",
@@ -919,7 +1044,12 @@
     "answer": "duck",
     "wrong": ["dodge", "bend", "hide"],
     "plain": "He tried to avoid going to the meeting at the last minute.",
-    "reg": "i"
+    "reg": "i",
+    "syn": [
+      { "t": "shirk", "reg": "f", "note": "ohne „of“; Pflicht meiden" },
+      { "t": "back out of", "reg": "n", "note": "von einer Zusage zurücktreten" },
+      { "t": "wriggle out of", "reg": "i", "note": "sich geschickt herauswinden" }
+    ]
   },
   {
     "id": "r23",
@@ -931,7 +1061,12 @@
     "answer": "pumping",
     "wrong": ["filling", "loading", "sending"],
     "plain": "The government is investing a lot of money in the railway network.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "plough money into", "reg": "n", "note": "britisch; fast gleich" },
+      { "t": "pour money into", "reg": "n", "note": "betont die Menge, oft verschwenderisch" },
+      { "t": "sink money into", "reg": "i", "note": "oft ohne Gewinn" }
+    ]
   },
   {
     "id": "r24",
@@ -944,7 +1079,12 @@
     "wrong": ["go", "walk", "turn"],
     "plain": "She knows how to persuade her father when she wants something.",
     "reg": "i",
-    "note": "Britisch. Amerikanisch: get around s.o."
+    "note": "Britisch. Amerikanisch: get around s.o.",
+    "syn": [
+      { "t": "win s.o. over", "reg": "n", "note": "Sympathie gewinnen, nicht durch Tricks" },
+      { "t": "talk s.o. round", "reg": "i", "note": "britisch; überreden" },
+      { "t": "sweet-talk", "reg": "i", "note": "mit Schmeichelei; abfällig" }
+    ]
   },
   {
     "id": "r25",
@@ -956,7 +1096,12 @@
     "answer": "came",
     "wrong": ["went", "got", "turned"],
     "plain": "In the end he told the truth about what had happened.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "confess", "reg": "f", "note": "stärker, bei Schuld oder Verbrechen" },
+      { "t": "own up", "reg": "i", "note": "kleinere Verfehlungen; britisch" },
+      { "t": "make a clean breast of it", "reg": "d", "note": "gehoben, veraltend" }
+    ]
   },
   {
     "id": "r26",
@@ -969,7 +1114,12 @@
     "wrong": ["running", "moving", "going"],
     "plain": "The printer is not working properly again.",
     "reg": "i",
-    "note": "Britisch. Bei Geräten: nicht richtig funktionieren. Bei Kindern: Ärger machen."
+    "note": "Britisch. Bei Geräten: nicht richtig funktionieren. Bei Kindern: Ärger machen.",
+    "syn": [
+      { "t": "act up", "reg": "i", "note": "Kinder, Geräte, Körperteile; fast gleich" },
+      { "t": "misbehave", "reg": "n", "note": "nur Menschen" },
+      { "t": "malfunction", "reg": "f", "note": "nur Geräte" }
+    ]
   },
   {
     "id": "r27",
@@ -981,7 +1131,11 @@
     "answer": "piled",
     "wrong": ["lifted", "raised", "carried"],
     "plain": "Many letters had collected on the table while we were away.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "accumulate", "reg": "f", "note": "förmlicher; gleiche Bedeutung" },
+      { "t": "mount up", "reg": "n", "note": "anwachsen, z. B. Schulden oder Arbeit" }
+    ]
   },
   {
     "id": "r28",
@@ -994,7 +1148,12 @@
     "wrong": ["made", "took", "held"],
     "plain": "The old heater produced a strange smell.",
     "reg": "n",
-    "note": "give off heat, light, a smell, fumes."
+    "note": "give off heat, light, a smell, fumes.",
+    "syn": [
+      { "t": "emit", "reg": "f", "note": "förmlich; Licht, Wärme, Gas, Strahlung" },
+      { "t": "exude", "reg": "f", "note": "verströmen; Geruch oder Gefühle" },
+      { "t": "radiate", "reg": "n", "note": "Wärme, Licht, Gefühle ausstrahlen" }
+    ]
   },
   {
     "id": "r29",
@@ -1007,7 +1166,11 @@
     "wrong": ["rowed", "drove", "steered"],
     "plain": "She passed the entrance exam very easily without any revision.",
     "reg": "i",
-    "note": "sail through an exam, a test, an interview."
+    "note": "sail through an exam, a test, an interview.",
+    "syn": [
+      { "t": "breeze through", "reg": "i", "note": "gleiche Bedeutung" },
+      { "t": "pass with flying colours", "reg": "n", "note": "betont das gute Ergebnis; nur Prüfung" }
+    ]
   },
   {
     "id": "r30",
@@ -1020,7 +1183,11 @@
     "wrong": ["drop", "flood", "rush"],
     "plain": "It started to rain very heavily just as we left the house.",
     "reg": "i",
-    "note": "Britisch, umgangssprachlich."
+    "note": "Britisch, umgangssprachlich.",
+    "syn": [
+      { "t": "chuck it down", "reg": "c", "note": "britisch; gleiche Bedeutung" },
+      { "t": "tip it down", "reg": "c", "note": "britisch; gleiche Bedeutung" }
+    ]
   },
   {
     "id": "r31",
