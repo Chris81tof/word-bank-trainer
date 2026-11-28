@@ -4002,7 +4002,12 @@
     "plain": "She finished the marathon in a quite good time, given that she had hardly trained.",
     "reg": "n",
     "note": "respect + -able. respectable = ordentlich, ansehnlich (a respectable score), auch gesellschaftlich anständig. respectful = respektvoll (Verhalten). respected = angesehen (Person). respective = jeweilig. Nicht: respecting. ES respetable, IT rispettabile, FR respectable, DE respektabel.",
-    "alt": ["respect"]
+    "alt": ["respect"],
+    "syn": [
+      { "t": "reputable", "reg": "f", "note": "nur guter Ruf, z. B. Firma" },
+      { "t": "decent", "reg": "n", "note": "anständig, ordentlich" },
+      { "t": "presentable", "reg": "n", "note": "nur äußerlich vorzeigbar" }
+    ]
   },
   {
     "id": "g52",
@@ -4016,7 +4021,12 @@
     "plain": "After weeks of trying, she finally found a solution to the problem by chance.",
     "reg": "n",
     "note": "hit on (auch gehobener: hit upon) a solution, an idea, a way of doing sth. Nicht: strike. Mit strike ist die Idee das Subjekt: An idea struck me. It struck me that … (strike on/upon kommt in Wörterbüchern vor, ist aber selten; nicht geprüft). DE auf etwas kommen, ES dar con, FR tomber sur, IT trovare per caso.",
-    "alt": ["hit on", "hit upon", "hitting on", "hit on a"]
+    "alt": ["hit on", "hit upon", "hitting on", "hit on a"],
+    "syn": [
+      { "t": "light on", "reg": "f", "note": "gehoben; zufällig kommen auf" },
+      { "t": "stumble on", "reg": "n", "note": "zufällig stoßen auf" },
+      { "t": "come up with", "reg": "n", "note": "eine Idee entwickeln, nicht zufällig" }
+    ]
   },
   {
     "id": "g53",
@@ -4030,7 +4040,12 @@
     "plain": "She was always unwilling to tell people about her private life and never told us anything.",
     "reg": "n",
     "note": "secretive beschreibt eine Person (be secretive about sth.), secret die Sache (geheim), secrecy = Geheimhaltung, secretly = heimlich. Endung -ive für eine Eigenschaft. ES reservado, IT riservato, FR cachottier (umgangssprachlich).",
-    "alt": ["secret", "secrecy", "secretly"]
+    "alt": ["secret", "secrecy", "secretly"],
+    "syn": [
+      { "t": "tight-lipped", "reg": "n", "note": "bewusst verschwiegen" },
+      { "t": "cagey", "reg": "i", "note": "ausweichend, vorsichtig" },
+      { "t": "reticent", "reg": "f", "note": "zurückhaltend, nicht unbedingt heimlichtuerisch" }
+    ]
   },
   {
     "id": "g54",
@@ -4044,7 +4059,10 @@
     "plain": "A key skill in mixed-ability classes is giving each pupil tasks at the right level.",
     "reg": "n",
     "note": "differentiate (between A and B) = unterscheiden; differentiation = Unterscheidung und im Unterricht Differenzierung (Binnendifferenzierung). Nicht: difference (= Unterschied). Aussprache [ˌdɪfəˌrenʃiˈeɪʃn]. ES diferenciación, IT differenziazione, FR différenciation.",
-    "alt": ["differentiate", "differentiating"]
+    "alt": ["differentiate", "differentiating"],
+    "syn": [
+      { "t": "distinction", "reg": "n", "note": "nur Unterscheidung, nicht Unterrichtsdifferenzierung" }
+    ]
   },
   {
     "id": "g55",
@@ -4058,7 +4076,11 @@
     "plain": "The union is fighting to reduce the differences in pay between workers in different industries.",
     "reg": "n",
     "note": "pay/wage/price/interest-rate differentials: Fachwort der Wirtschaft, meist Plural. difference ist allgemeiner. Ähnlich: pay gap. ES diferencial salarial, IT differenziale salariale, FR écart salarial.",
-    "alt": ["differentials", "pay differential", "wage differentials"]
+    "alt": ["differentials", "pay differential", "wage differentials"],
+    "syn": [
+      { "t": "gap", "reg": "n", "note": "schlichter, auch bildlich" },
+      { "t": "disparity", "reg": "f", "note": "Ungleichheit, oft ungerecht" }
+    ]
   },
   {
     "id": "g56",
@@ -4072,7 +4094,11 @@
     "plain": "I admit I made a mistake, but please don't think badly of me for it.",
     "reg": "n",
     "note": "Oft verneint: Don't hold it against me. Niveau laut Oxford Learner's Dictionaries: C2. Ähnlich: bear/hold a grudge (Groll hegen). Nicht: hold sth. over sb. (jdn. mit etwas unter Druck setzen). DE jdm. etwas nachtragen, FR en vouloir à qn, ES no me lo tengas en cuenta, IT non avercela con me.",
-    "alt": ["hold it against", "hold against", "holding it against", "hold it against me", "hold it against you"]
+    "alt": ["hold it against", "hold against", "holding it against", "hold it against me", "hold it against you"],
+    "syn": [
+      { "t": "hold a grudge against", "reg": "n", "note": "nachtragen; betont den Groll" },
+      { "t": "resent", "reg": "f", "note": "übelnehmen, ohne „hold“" }
+    ]
   },
   {
     "id": "g57",
@@ -4086,7 +4112,12 @@
     "plain": "We had a few hours before the train arrived, so we passed the time reading and chatting.",
     "reg": "n",
     "note": "while away the time / the hours / an afternoon, meist mit -ing: whiled away the hours reading. Das Verb while gibt es praktisch nur in dieser Wendung. Nicht: waste (= verschwenden, abwertend). DE sich die Zeit vertreiben, ES pasar el rato oder matar el tiempo, IT ingannare il tempo, FR tuer le temps.",
-    "alt": ["while away the time", "whiled away", "whiling away", "while away"]
+    "alt": ["while away the time", "whiled away", "whiling away", "while away"],
+    "syn": [
+      { "t": "pass the time", "reg": "n", "note": "schlichter, allgemeiner" },
+      { "t": "kill time", "reg": "i", "note": "meist wartend, betont die Langeweile" },
+      { "t": "idle away", "reg": "f", "note": "gehoben; betont das Nichtstun" }
+    ]
   },
   {
     "id": "g58",
@@ -4100,7 +4131,11 @@
     "plain": "The Prime Minister has publicly said that unemployment will fall this year.",
     "reg": "f",
     "note": "be on record as saying + Nebensatz oder -ing; go on record = sich öffentlich festlegen. Unterschied: on the record = offiziell und zitierbar, off the record = inoffiziell, nicht zitierbar. Aussprache: das Nomen record [ˈrekɔːd]. DE offiziell festgehalten, ES dejar constancia, FR officiellement.",
-    "alt": ["on record", "on the record", "be on record as saying", "is on record as saying", "go on record"]
+    "alt": ["on record", "on the record", "be on record as saying", "is on record as saying", "go on record"],
+    "syn": [
+      { "t": "be quoted as saying", "reg": "n", "note": "nur zitiert, nicht unbedingt offiziell" },
+      { "t": "have stated publicly", "reg": "n", "note": "schlichter" }
+    ]
   },
   {
     "id": "g59",
@@ -4114,7 +4149,11 @@
     "plain": "She lost the trust of her colleagues when they found out she had stolen other people's ideas.",
     "reg": "n",
     "note": "credible = glaubwürdig, plausibel; credibility = Glaubwürdigkeit (lose, gain, damage credibility); incredible = unglaublich. Nicht: credit (= Kredit, Anerkennung), credulity (= Leichtgläubigkeit), incredulous (= ungläubig, Person). ES credibilidad, IT credibilità, FR crédibilité.",
-    "alt": ["credible", "incredible", "credibly"]
+    "alt": ["credible", "incredible", "credibly"],
+    "syn": [
+      { "t": "plausibility", "reg": "f", "note": "nur Aussage oder Argument" },
+      { "t": "trustworthiness", "reg": "n", "note": "nur Person, nicht Aussage" }
+    ]
   },
   {
     "id": "g60",
@@ -4128,7 +4167,11 @@
     "plain": "The two leaders held a meeting to get ready for the summit.",
     "reg": "f",
     "note": "preparatory + Nomen: meeting, talks, work, course, stage. Formal. Endung -ory (wie compulsory). Aussprache BrE [prɪˈpærətri]. preparatory to + Nomen oder -ing = vor, als Vorbereitung auf (sehr formal). preparative gibt es nur als Fachwort (Chemie). Niveau: B2 bis C1, die Quellen sind uneinheitlich. ES preparatorio, IT preparatorio, FR préparatoire.",
-    "alt": ["prepare", "preparation", "preparative"]
+    "alt": ["prepare", "preparation", "preparative"],
+    "syn": [
+      { "t": "preliminary", "reg": "f", "note": "vorläufig, vor dem Eigentlichen" },
+      { "t": "introductory", "reg": "f", "note": "einführend" }
+    ]
   },
   {
     "id": "g61",
@@ -4156,7 +4199,11 @@
     "plain": "He will go to court, accused of fraud and corruption.",
     "reg": "n",
     "note": "stand trial (for sth.), be on trial, put sb. on trial. Dasselbe Wort passt auch in trial period (Probezeit) und trial and error (Versuch und Irrtum). Nicht: process (= Vorgang). ES ser juzgado, IT essere processato, FR être jugé.",
-    "alt": ["stand trial", "stood trial", "standing trial", "on trial"]
+    "alt": ["stand trial", "stood trial", "standing trial", "on trial"],
+    "syn": [
+      { "t": "be on trial", "reg": "n", "note": "der Prozess läuft" },
+      { "t": "be tried", "reg": "f", "note": "Passiv: vor Gericht gestellt werden" }
+    ]
   },
   {
     "id": "g63",
@@ -4170,7 +4217,12 @@
     "plain": "The modern monarchy looks even less like the original pattern.",
     "reg": "f",
     "note": "bear (a) resemblance to; meist mit little/no/some/a striking: bears little resemblance to. Vergangenheit: bore. Nicht: get oder make. FR présenter une ressemblance avec, ES guardar parecido con, IT avere somiglianza con.",
-    "alt": ["bear a resemblance", "bears a resemblance", "bore a resemblance", "bears little resemblance", "bore little resemblance", "bear resemblance"]
+    "alt": ["bear a resemblance", "bears a resemblance", "bore a resemblance", "bears little resemblance", "bore little resemblance", "bear resemblance"],
+    "syn": [
+      { "t": "resemble", "reg": "f", "note": "kürzer, gleiche Bedeutung" },
+      { "t": "look like", "reg": "n", "note": "nur Aussehen" },
+      { "t": "be reminiscent of", "reg": "f", "note": "erinnern an; kein genaues Abbild" }
+    ]
   },
   {
     "id": "g64",
@@ -4198,7 +4250,11 @@
     "plain": "The cathedral is worth noticing because of its stunning Gothic architecture.",
     "reg": "n",
     "note": "remarkable for + Nomen/-ing (Grund, wofür etwas auffällt). Nicht: by oder of. FR remarquable par, ES notable por, IT notevole per. Falle: Im Deutschen sagt man oft durch.",
-    "alt": ["remarkable for", "remarkably", "remarkable as"]
+    "alt": ["remarkable for", "remarkably", "remarkable as"],
+    "syn": [
+      { "t": "noted for", "reg": "n", "note": "bekannt für" },
+      { "t": "notable for", "reg": "f", "note": "bemerkenswert wegen" }
+    ]
   },
   {
     "id": "g66",
@@ -4212,7 +4268,13 @@
     "plain": "In a negotiation you should always keep some freedom to change your plans.",
     "reg": "n",
     "note": "room for manoeuvre = Spielraum (BrE manoeuvre, AmE maneuver). Auch: little/no/plenty of room for manoeuvre, limited room for manoeuvre. Nicht: space oder scope. FR marge de manœuvre, ES margen de maniobra, IT margine di manovra.",
-    "alt": ["room for manoeuvre", "room to manoeuvre", "room for maneuver", "some room for manoeuvre"]
+    "alt": ["room for manoeuvre", "room to manoeuvre", "room for maneuver", "some room for manoeuvre"],
+    "syn": [
+      { "t": "leeway", "reg": "n", "note": "fast gleich" },
+      { "t": "latitude", "reg": "f", "note": "gehoben; Freiheit beim Handeln" },
+      { "t": "wiggle room", "reg": "i", "note": "kleiner Spielraum" },
+      { "t": "elbow room", "reg": "i", "note": "bildhaft: Platz zum Bewegen" }
+    ]
   },
   {
     "id": "g67",
@@ -4226,7 +4288,11 @@
     "plain": "A long period of doing nothing on the bulletin board led the company to think the website had few visitors.",
     "reg": "n",
     "note": "in- verneint: active, inactive; activity, inactivity. Nicht: inaction (= Nichthandeln, bewusstes Nichtstun) und nicht activity (Gegenteil). FR inactivité, ES inactividad, IT inattività.",
-    "alt": ["inactive", "inaction", "activity"]
+    "alt": ["inactive", "inaction", "activity"],
+    "syn": [
+      { "t": "idleness", "reg": "n", "note": "Müßiggang, oft negativ" },
+      { "t": "inertia", "reg": "f", "note": "Trägheit, auch Physik" }
+    ]
   },
   {
     "id": "g68",
@@ -4254,7 +4320,11 @@
     "plain": "When we have confirmation that your payment has arrived, we will switch your account on.",
     "reg": "n",
     "note": "activate = aktivieren, freischalten; passiv: will be activated. reactivate nur, wenn es vorher schon aktiv war. Verbendung -ate. FR activé, ES activado, IT attivato.",
-    "alt": ["activate", "activation", "reactivate"]
+    "alt": ["activate", "activation", "reactivate"],
+    "syn": [
+      { "t": "enabled", "reg": "n", "note": "nur eine Funktion freigeschaltet" },
+      { "t": "switched on", "reg": "n", "note": "schlichter" }
+    ]
   },
   {
     "id": "g70",
@@ -4268,7 +4338,10 @@
     "plain": "A distant cousin of mine was left a fortune when his father died.",
     "reg": "n",
     "note": "inherit a fortune / a house / a problem / a talent / a trait. Nomen inheritance = Erbe, Erbschaft. Nicht: heir (= Erbe, Person). Vergleich: DE erben, FR hériter, ES heredar, IT ereditare.",
-    "alt": ["inherit", "inherited", "inherits", "inheriting"]
+    "alt": ["inherit", "inherited", "inherits", "inheriting"],
+    "syn": [
+      { "t": "come into", "reg": "n", "note": "Geld oder Besitz erben, oft überraschend" }
+    ]
   },
   {
     "id": "g71",
@@ -4282,7 +4355,12 @@
     "plain": "Many nurses have to spend huge chunks of their income on rent.",
     "reg": "i",
     "note": "fork out (for/on sth.), informell. Oft mit huge chunks / a fortune / a lot. Ähnlich: shell out, cough up. FR casquer, ES soltar la pasta, IT sborsare.",
-    "alt": ["fork out", "forked out", "forking out", "fork out for"]
+    "alt": ["fork out", "forked out", "forking out", "fork out for"],
+    "syn": [
+      { "t": "shell out", "reg": "i", "note": "fast gleich" },
+      { "t": "cough up", "reg": "i", "note": "widerwillig herausrücken" },
+      { "t": "stump up", "reg": "i", "note": "britisch; zahlen" }
+    ]
   },
   {
     "id": "g72",
@@ -4296,7 +4374,12 @@
     "plain": "Many families struggle to get by on their wages.",
     "reg": "n",
     "note": "make ends meet, auch make both ends meet (BrE). Oft mit struggle/find it hard to. Nicht: make means. FR joindre les deux bouts, ES llegar a fin de mes, IT sbarcare il lunario.",
-    "alt": ["make ends meet", "make both ends meet", "makes ends meet"]
+    "alt": ["make ends meet", "make both ends meet", "makes ends meet"],
+    "syn": [
+      { "t": "get by", "reg": "n", "note": "schlichter zurechtkommen" },
+      { "t": "scrape by", "reg": "i", "note": "gerade so" },
+      { "t": "keep one's head above water", "reg": "i", "note": "finanziell nicht untergehen" }
+    ]
   },
   {
     "id": "g73",
@@ -4310,7 +4393,10 @@
     "plain": "Young people find it hard to buy their first home.",
     "reg": "n",
     "note": "get a foot on the housing/property ladder. Beide Varianten sind üblich, im Text steht housing ladder. FR mettre un pied sur l'échelle immobilière, ES acceder a la vivienda en propiedad, IT comprare la prima casa.",
-    "alt": ["get a foot on the housing ladder", "get a foot on the property ladder", "foot on the housing ladder", "foot on the property ladder"]
+    "alt": ["get a foot on the housing ladder", "get a foot on the property ladder", "foot on the housing ladder", "foot on the property ladder"],
+    "syn": [
+      { "t": "get on the property ladder", "reg": "n", "note": "britisch; gleiche Bedeutung" }
+    ]
   },
   {
     "id": "g74",
@@ -4324,7 +4410,10 @@
     "plain": "Many residents can no longer afford the more desirable areas.",
     "reg": "n",
     "note": "be priced out of + Ort/Markt, meist Passiv. Aktiv: rising rents price people out of the area. Nicht: paid out. DE verdrängt werden (durch Preise).",
-    "alt": ["be priced out of", "priced out of", "price out", "being priced out"]
+    "alt": ["be priced out of", "priced out of", "price out", "being priced out"],
+    "syn": [
+      { "t": "be unable to afford", "reg": "n", "note": "schlichter; ohne Hinweis auf steigende Preise" }
+    ]
   },
   {
     "id": "g75",
@@ -4338,7 +4427,12 @@
     "plain": "Wealthy foreign buyers make property prices rise.",
     "reg": "n",
     "note": "drive up prices/costs/demand, Gegenteil: bring down. Das Muster ist drive + Nomen + up oder drive up + Nomen. Auch möglich: push up. FR faire grimper, ES disparar, IT far salire.",
-    "alt": ["drive up", "drives up", "drove up", "driving up"]
+    "alt": ["drive up", "drives up", "drove up", "driving up"],
+    "syn": [
+      { "t": "push up", "reg": "n", "note": "fast gleich" },
+      { "t": "inflate", "reg": "f", "note": "künstlich aufblähen" },
+      { "t": "hike", "reg": "i", "note": "kräftig erhöhen, vor allem Preise" }
+    ]
   },
   {
     "id": "g76",
@@ -4352,7 +4446,11 @@
     "plain": "Wages have not risen as fast as house prices.",
     "reg": "n",
     "note": "keep pace with sb./sth. (meist verneint oder mit struggle to). Nicht: keep speed. Ähnlich: keep up with. FR suivre le rythme de, ES seguir el ritmo de, IT stare al passo con.",
-    "alt": ["keep pace with", "kept pace with", "keeping pace with", "keeps pace with"]
+    "alt": ["keep pace with", "kept pace with", "keeping pace with", "keeps pace with"],
+    "syn": [
+      { "t": "keep up with", "reg": "n", "note": "fast identisch, geläufiger" },
+      { "t": "stay abreast of", "reg": "f", "note": "nur Entwicklungen verfolgen" }
+    ]
   },
   {
     "id": "g77",
@@ -4366,7 +4464,12 @@
     "plain": "We should remember that not all migrants are wealthy.",
     "reg": "n",
     "note": "bear sth. in mind / bear in mind that. Auch bearing in mind that = angesichts der Tatsache, dass. Nicht: take in mind. Ähnlich: keep in mind. FR garder à l'esprit, ES tener en cuenta, IT tenere a mente.",
-    "alt": ["bear in mind", "bears in mind", "bearing in mind", "bore in mind"]
+    "alt": ["bear in mind", "bears in mind", "bearing in mind", "bore in mind"],
+    "syn": [
+      { "t": "keep in mind", "reg": "n", "note": "gleiche Bedeutung" },
+      { "t": "be mindful of", "reg": "f", "note": "gehoben; bewusst bleiben" },
+      { "t": "take into account", "reg": "n", "note": "nüchtern: berücksichtigen" }
+    ]
   },
   {
     "id": "g78",
@@ -4380,7 +4483,12 @@
     "plain": "Delayed independence has further consequences for birth rates.",
     "reg": "n",
     "note": "knock-on effect/implications/consequences. Adjektiv, immer mit Bindestrich vor dem Nomen. Nicht: follow-on. FR effet domino, ES efecto dominó, IT effetto a catena.",
-    "alt": ["knock-on", "knock on effect", "knock-on effect", "knock-on implications"]
+    "alt": ["knock-on", "knock on effect", "knock-on effect", "knock-on implications"],
+    "syn": [
+      { "t": "ripple effect", "reg": "n", "note": "breitet sich nach außen aus" },
+      { "t": "domino effect", "reg": "n", "note": "eine Folge löst die nächste aus" },
+      { "t": "repercussions", "reg": "f", "note": "meist negative Folgen" }
+    ]
   },
   {
     "id": "g79",
@@ -4394,7 +4502,12 @@
     "plain": "The shortage is made worse by the arrival of newcomers.",
     "reg": "f",
     "note": "exacerbate a problem/situation/tensions; oft im Passiv: exacerbated by. Formell. Nicht: exaggerate (= übertreiben). FR aggraver, ES agravar, IT esacerbare.",
-    "alt": ["exacerbate", "exacerbated", "exacerbates", "exacerbating"]
+    "alt": ["exacerbate", "exacerbated", "exacerbates", "exacerbating"],
+    "syn": [
+      { "t": "aggravate", "reg": "f", "note": "verschlimmern; auch ärgern" },
+      { "t": "worsen", "reg": "n", "note": "schlichter" },
+      { "t": "compound", "reg": "f", "note": "durch Hinzukommen verschlimmern" }
+    ]
   },
   {
     "id": "g80",
@@ -4408,7 +4521,10 @@
     "plain": "Wealthy foreign buyers are able to offer more money than local residents.",
     "reg": "f",
     "note": "outbid sb. (for sth.). Unregelmäßig: outbid, outbid, outbid. Gegenstück: underbid. Nicht: overbid (= zu viel bieten). FR surenchérir, ES pujar más que, IT superare l'offerta di.",
-    "alt": ["outbid", "outbids", "outbidding", "outbid sb."]
+    "alt": ["outbid", "outbids", "outbidding", "outbid sb."],
+    "syn": [
+      { "t": "top s.o.'s bid", "reg": "n", "note": "schlichter" }
+    ]
   },
   {
     "id": "g81",
@@ -4422,7 +4538,12 @@
     "plain": "It is obvious that more people need more housing.",
     "reg": "n",
     "note": "it goes without saying that + Satz. Formell bis neutral. Nicht: goes without telling. FR cela va sans dire, ES ni que decir tiene, IT va da sé.",
-    "alt": ["it goes without saying", "goes without saying", "go without saying"]
+    "alt": ["it goes without saying", "goes without saying", "go without saying"],
+    "syn": [
+      { "t": "needless to say", "reg": "n", "note": "gleiche Bedeutung" },
+      { "t": "obviously", "reg": "n", "note": "schlichter" },
+      { "t": "it stands to reason", "reg": "n", "note": "es ist logisch; bei Schlussfolgerungen" }
+    ]
   },
   {
     "id": "g82",
@@ -4436,7 +4557,12 @@
     "plain": "The crisis develops differently from country to country.",
     "reg": "n",
     "note": "play out = (sich) entwickeln; oft mit differently/in different ways. Nicht: work out (= klappen, ausrechnen). FR se dérouler, ES desarrollarse, IT svolgersi.",
-    "alt": ["play out", "plays out", "played out", "playing out"]
+    "alt": ["play out", "plays out", "played out", "playing out"],
+    "syn": [
+      { "t": "unfold", "reg": "n", "note": "sich entfalten" },
+      { "t": "pan out", "reg": "i", "note": "sich entwickeln, ausgehen" },
+      { "t": "work out", "reg": "n", "note": "schlichter" }
+    ]
   },
   {
     "id": "g83",
@@ -4450,7 +4576,11 @@
     "plain": "A long walk helped her stop thinking about the exam results.",
     "reg": "n",
     "note": "take your/her/his mind off sth.; oft mit help/try to. Nicht: take your thoughts off. FR se changer les idées, ES distraerse, IT distrarsi.",
-    "alt": ["take your mind off", "take her mind off", "take his mind off", "take my mind off", "took my mind off", "took her mind off"]
+    "alt": ["take your mind off", "take her mind off", "take his mind off", "take my mind off", "took my mind off", "took her mind off"],
+    "syn": [
+      { "t": "distract", "reg": "n", "note": "gleiche Bedeutung, weniger bildhaft" },
+      { "t": "get one's mind off", "reg": "n", "note": "Variante" }
+    ]
   },
   {
     "id": "g84",
@@ -4464,7 +4594,10 @@
     "plain": "The company has been accused of applying two different sets of rules to men and women.",
     "reg": "n",
     "note": "double standards (meist Plural), auch a double standard. Nicht: double morals. FR deux poids, deux mesures, ES doble rasero, IT doppio standard (auch doppia morale).",
-    "alt": ["double standards", "a double standard", "double standard"]
+    "alt": ["double standards", "a double standard", "double standard"],
+    "syn": [
+      { "t": "hypocrisy", "reg": "f", "note": "stärker: Heuchelei" }
+    ]
   },
   {
     "id": "g85",
@@ -4478,7 +4611,11 @@
     "plain": "I am not used to speaking in public, so I felt very nervous.",
     "reg": "f",
     "note": "be unaccustomed to + -ing / Nomen; Gegenteil: be accustomed to. Das Präfix ist un-, nicht in-. Auch: unaccustomed (= ungewohnt) in an unaccustomed silence. FR inhabituel, ES desacostumbrado, IT non abituato.",
-    "alt": ["unaccustomed", "accustomed", "accustom"]
+    "alt": ["unaccustomed", "accustomed", "accustom"],
+    "syn": [
+      { "t": "unused to", "reg": "n", "note": "schlichter" },
+      { "t": "unfamiliar with", "reg": "n", "note": "eher „nicht kennen“" }
+    ]
   },
   {
     "id": "g86",
@@ -4492,7 +4629,12 @@
     "plain": "It is normal to bring a small gift when you are invited to dinner.",
     "reg": "f",
     "note": "customary = üblich; it is customary to + Verb. Verwandt: custom (Brauch), customs (Zoll), customer (Kunde), accustomed (gewohnt). Nicht: costume (Kostüm). Formell. FR coutumier, ES habitual, IT consueto.",
-    "alt": ["customary", "custom", "customs", "customer"]
+    "alt": ["customary", "custom", "customs", "customer"],
+    "syn": [
+      { "t": "usual", "reg": "n", "note": "schlichter" },
+      { "t": "conventional", "reg": "f", "note": "nach Konvention" },
+      { "t": "traditional", "reg": "n", "note": "nach Tradition" }
+    ]
   },
   {
     "id": "g87",
@@ -4506,7 +4648,11 @@
     "plain": "The old farmhouse was barely fit to live in after the storm.",
     "reg": "n",
     "note": "habitable = bewohnbar; uninhabitable = unbewohnbar; inhabited = bewohnt. Endung -able = kann. Nicht: habitual (= gewohnheitsmäßig). FR habitable, ES habitable, IT abitabile.",
-    "alt": ["habitable", "inhabitable", "uninhabitable", "inhabit", "inhabited"]
+    "alt": ["habitable", "inhabitable", "uninhabitable", "inhabit", "inhabited"],
+    "syn": [
+      { "t": "liveable", "reg": "n", "note": "britische Schreibung; auch angenehm zu leben" },
+      { "t": "fit to live in", "reg": "n", "note": "ausführlicher" }
+    ]
   },
   {
     "id": "g88",
@@ -4520,7 +4666,12 @@
     "plain": "A very brief lapse in concentration cost him the match.",
     "reg": "n",
     "note": "momentary = kurz, flüchtig (momentary lapse/pause/silence). Nicht: momentous (= bedeutsam). Endung -ary. ES momentáneo, IT momentaneo, FR momentané.",
-    "alt": ["momentary", "momentarily", "moment"]
+    "alt": ["momentary", "momentarily", "moment"],
+    "syn": [
+      { "t": "fleeting", "reg": "n", "note": "flüchtig" },
+      { "t": "brief", "reg": "n", "note": "schlichter, nur kurz" },
+      { "t": "transient", "reg": "f", "note": "vorübergehend, gehoben" }
+    ]
   },
   {
     "id": "g89",
@@ -4534,7 +4685,12 @@
     "plain": "It was a very important decision with wide-ranging consequences for the whole town.",
     "reg": "n",
     "note": "momentous = bedeutsam (momentous decision/occasion/event). Endung -ous. Nicht: momentary (= kurz). ES trascendental, IT di grande importanza, FR capital.",
-    "alt": ["momentous", "momentously", "moment"]
+    "alt": ["momentous", "momentously", "moment"],
+    "syn": [
+      { "t": "far-reaching", "reg": "n", "note": "weitreichend" },
+      { "t": "pivotal", "reg": "f", "note": "Wendepunkt" },
+      { "t": "epoch-making", "reg": "f", "note": "epochal" }
+    ]
   },
   {
     "id": "g90",
@@ -4548,7 +4704,12 @@
     "plain": "For a short moment he was lost for words when she walked in.",
     "reg": "n",
     "note": "momentarily = einen Augenblick lang (momentarily distracted/speechless). AmE auch: in einem Moment, gleich. Nicht: momently (veraltet). ES momentáneamente, IT momentaneamente, FR momentanément.",
-    "alt": ["momentarily", "momentary", "momentous"]
+    "alt": ["momentarily", "momentary", "momentous"],
+    "syn": [
+      { "t": "briefly", "reg": "n", "note": "schlichter" },
+      { "t": "for a moment", "reg": "n", "note": "schlichter" },
+      { "t": "fleetingly", "reg": "f", "note": "flüchtig" }
+    ]
   },
   {
     "id": "g91",
@@ -4562,7 +4723,12 @@
     "plain": "Few people notice as much as she does; she sees every detail.",
     "reg": "n",
     "note": "observant = aufmerksam (Adjektiv auf -ant). observer = Beobachter (Person, -er), observation = Beobachtung. Nicht: observing. ES observador, IT attento, FR observateur.",
-    "alt": ["observant", "observantly", "observer", "observation"]
+    "alt": ["observant", "observantly", "observer", "observation"],
+    "syn": [
+      { "t": "sharp-eyed", "reg": "n", "note": "nur: scharf beobachten" },
+      { "t": "alert", "reg": "n", "note": "wachsam" },
+      { "t": "perceptive", "reg": "f", "note": "scharfsichtig, versteht Zusammenhänge" }
+    ]
   },
   {
     "id": "g92",
@@ -4576,7 +4742,11 @@
     "plain": "We hired a firm to take our furniture to the new house.",
     "reg": "n",
     "note": "removal = Entfernung; BrE removal company/van = Umzugsfirma (AmE moving company). Nomen auf -al aus Verben auf -ve: remove, approve, arrive. ES mudanza, IT trasloco, FR déménagement.",
-    "alt": ["removal", "removals", "remove", "removal company"]
+    "alt": ["removal", "removals", "remove", "removal company"],
+    "syn": [
+      { "t": "elimination", "reg": "f", "note": "restlos, vollständig" },
+      { "t": "relocation", "reg": "n", "note": "nur Umzug, auch geschäftlich" }
+    ]
   },
   {
     "id": "g93",
@@ -4590,7 +4760,12 @@
     "plain": "They celebrated the occasion with a party in her honour.",
     "reg": "n",
     "note": "mark the occasion (den Anlass feiern); mark the end of an era (das Ende kennzeichnen); mark a surface (Flecken machen). Ein Verb, drei Bedeutungen. Nicht: draw. FR marquer, ES marcar, IT segnare.",
-    "alt": ["mark", "marked", "marks", "marking"]
+    "alt": ["mark", "marked", "marks", "marking"],
+    "syn": [
+      { "t": "commemorate", "reg": "f", "note": "gedenken, Jahrestag" },
+      { "t": "celebrate", "reg": "n", "note": "feiern" },
+      { "t": "signal", "reg": "n", "note": "ankündigen, einen Wendepunkt anzeigen" }
+    ]
   },
   {
     "id": "g94",
@@ -4604,7 +4779,12 @@
     "plain": "If you need help getting to the airport, please do call me.",
     "reg": "n",
     "note": "by all means = aber gern, ja bitte (Zustimmung). Nicht verwechseln: by no means (= keineswegs), by any means (= irgendwie). ES por supuesto, IT prego, FR bien sûr.",
-    "alt": ["by all means", "by any means", "by no means"]
+    "alt": ["by all means", "by any means", "by no means"],
+    "syn": [
+      { "t": "certainly", "reg": "n", "note": "schlichter" },
+      { "t": "go ahead", "reg": "i", "note": "los, nur zur Erlaubnis" },
+      { "t": "be my guest", "reg": "i", "note": "großzügig, ganz wie du willst" }
+    ]
   },
   {
     "id": "g95",
@@ -4618,7 +4798,12 @@
     "plain": "It is not a good idea to eat a heavy meal before taking exercise.",
     "reg": "n",
     "note": "inadvisable (nicht: unadvisable). in- bei lateinisch geprägten Adjektiven auf -able/-ible: inadvisable, inaccessible, inevitable. un- bei germanischen Stämmen: unhappy, unfinished. DE unratsam, ES desaconsejable, IT sconsigliabile, FR déconseillé.",
-    "alt": ["inadvisable", "inadvisably"]
+    "alt": ["inadvisable", "inadvisably"],
+    "syn": [
+      { "t": "unwise", "reg": "n", "note": "unklug" },
+      { "t": "ill-advised", "reg": "f", "note": "schlecht überlegt" },
+      { "t": "imprudent", "reg": "f", "note": "unvorsichtig" }
+    ]
   },
   {
     "id": "g96",
@@ -4632,7 +4817,10 @@
     "plain": "I work as an adviser to the local Chamber of Commerce.",
     "reg": "n",
     "note": "in an advisory capacity = in beratender Funktion; advisory board/role. Person: advisor oder adviser (beides korrekt, AmE eher advisor). ES asesor/consultivo, IT consultivo, FR consultatif.",
-    "alt": ["advisory", "advisor", "adviser", "advisers"]
+    "alt": ["advisory", "advisor", "adviser", "advisers"],
+    "syn": [
+      { "t": "consultative", "reg": "f", "note": "meist Gremium" }
+    ]
   },
   {
     "id": "g97",
@@ -4646,7 +4834,13 @@
     "plain": "The game was cancelled as many players had caught influenza.",
     "reg": "n",
     "note": "go down with + Krankheit (BrE); auch come down with, in AmE häufiger. Nicht: fall down with. ES caer enfermo de, IT prendersi, FR attraper.",
-    "alt": ["go down with", "goes down with", "went down with", "gone down with", "come down with"]
+    "alt": ["go down with", "goes down with", "went down with", "gone down with", "come down with"],
+    "syn": [
+      { "t": "come down with", "reg": "n", "note": "fast identisch" },
+      { "t": "catch", "reg": "n", "note": "schlichter" },
+      { "t": "contract", "reg": "f", "note": "förmlich: eine Krankheit bekommen" },
+      { "t": "pick up", "reg": "i", "note": "sich etwas einfangen" }
+    ]
   },
   {
     "id": "g98",
@@ -4660,7 +4854,11 @@
     "plain": "The family announced they would sell some of their art collection to the highest bidder.",
     "reg": "n",
     "note": "auction off sth. / auction sth. off (trennbar); off betont das Weggeben/Verkaufen. Auch: sell off. ES subastar, IT mettere all'asta, FR vendre aux enchères.",
-    "alt": ["auction off", "auctions off", "auctioned off", "auctioning off"]
+    "alt": ["auction off", "auctions off", "auctioned off", "auctioning off"],
+    "syn": [
+      { "t": "sell at auction", "reg": "n", "note": "ausführlicher" },
+      { "t": "put under the hammer", "reg": "i", "note": "bildhaft" }
+    ]
   },
   {
     "id": "g99",
@@ -4674,6 +4872,12 @@
     "plain": "They are a very well suited couple.",
     "reg": "n",
     "note": "match = (1) übereinstimmen: The blood matched that found at the scene. (2) gleichkommen: Profits matched those of our rivals. (3) well matched couple = gut zusammenpassend. ES coincidir/igualar, IT corrispondere, FR correspondre.",
-    "alt": ["match", "matched", "matches", "matching"]
+    "alt": ["match", "matched", "matches", "matching"],
+    "syn": [
+      { "t": "correspond to", "reg": "f", "note": "entsprechen" },
+      { "t": "tally with", "reg": "n", "note": "Zahlen, Aussagen stimmen überein" },
+      { "t": "square with", "reg": "i", "note": "übereinstimmen, oft verneint" },
+      { "t": "equal", "reg": "n", "note": "gleichkommen" }
+    ]
   }
 ]
