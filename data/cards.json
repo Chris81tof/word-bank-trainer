@@ -1200,7 +1200,11 @@
     "wrong": ["walking", "crawling", "resting"],
     "plain": "Business is just continuing at a slow, steady pace at the moment.",
     "reg": "n",
-    "note": "Britisch. Auch bei Motoren im Leerlauf."
+    "note": "Britisch. Auch bei Motoren im Leerlauf.",
+    "syn": [
+      { "t": "idle", "reg": "n", "note": "vor allem Motor oder Betrieb im Leerlauf" },
+      { "t": "jog along", "reg": "i", "note": "britisch; ohne große Veränderung weitermachen" }
+    ]
   },
   {
     "id": "r32",
@@ -1213,7 +1217,11 @@
     "wrong": ["went", "put", "stood"],
     "plain": "He ended up with a huge phone bill while he was abroad.",
     "reg": "n",
-    "note": "run up debts, a bill, a deficit."
+    "note": "run up debts, a bill, a deficit.",
+    "syn": [
+      { "t": "incur", "reg": "f", "note": "Kosten oder Schulden auf sich laden" },
+      { "t": "rack up", "reg": "i", "note": "betont die große Menge" }
+    ]
   },
   {
     "id": "r33",
@@ -1226,7 +1234,13 @@
     "wrong": ["stand", "bear", "take"],
     "plain": "I can't tolerate this noise any longer.",
     "reg": "n",
-    "note": "Meist verneint oder mit can't."
+    "note": "Meist verneint oder mit can't.",
+    "syn": [
+      { "t": "tolerate", "reg": "f", "note": "förmlicher; gleiche Bedeutung" },
+      { "t": "endure", "reg": "f", "note": "lange und schwer ertragen" },
+      { "t": "bear", "reg": "n", "note": "meist verneint: I can't bear it" },
+      { "t": "stand", "reg": "n", "note": "meist verneint: I can't stand it" }
+    ]
   },
   {
     "id": "r34",
@@ -1239,7 +1253,12 @@
     "wrong": ["go", "set", "turn"],
     "plain": "Let's start working seriously.",
     "reg": "n",
-    "note": "get down to work, get down to business."
+    "note": "get down to work, get down to business.",
+    "syn": [
+      { "t": "set about", "reg": "n", "note": "britisch; fast gleich" },
+      { "t": "tackle", "reg": "n", "note": "nur Probleme oder Aufgaben" },
+      { "t": "get cracking", "reg": "c", "note": "britisch; zügig anfangen, ohne „to“" }
+    ]
   },
   {
     "id": "r35",
@@ -1252,7 +1271,13 @@
     "wrong": ["tap", "beat", "shove"],
     "plain": "He used to spend a lot of time with a rough crowd.",
     "reg": "i",
-    "note": "Umgangssprachlich."
+    "note": "Umgangssprachlich.",
+    "syn": [
+      { "t": "associate with", "reg": "f", "note": "förmlich, oft abfällig" },
+      { "t": "mix with", "reg": "n", "note": "Umgang haben mit" },
+      { "t": "hang around with", "reg": "i", "note": "fast gleich" },
+      { "t": "hang out with", "reg": "c", "note": "jünger, auch amerikanisch" }
+    ]
   },
   {
     "id": "r36",
@@ -1265,7 +1290,12 @@
     "wrong": ["pay", "speak", "give"],
     "plain": "Nobody wanted to admit that they had broken the window.",
     "reg": "n",
-    "note": "Danach folgt -ing oder ein Nomen: own up to a mistake."
+    "note": "Danach folgt -ing oder ein Nomen: own up to a mistake.",
+    "syn": [
+      { "t": "acknowledge", "reg": "f", "note": "eine Tatsache eingestehen; keine Schuld nötig" },
+      { "t": "confess to", "reg": "f", "note": "stärker, bei Schuld" },
+      { "t": "admit to", "reg": "n", "note": "zugeben, weniger schuldbewusst" }
+    ]
   },
   {
     "id": "r37",
@@ -1278,7 +1308,13 @@
     "wrong": ["spend", "dash", "throw"],
     "plain": "We decided to spend a lot of money on a really nice hotel.",
     "reg": "i",
-    "note": "splash out on a holiday, a new car."
+    "note": "splash out on a holiday, a new car.",
+    "syn": [
+      { "t": "treat oneself to", "reg": "n", "note": "betont das Gönnen, nicht den Preis" },
+      { "t": "lash out on", "reg": "i", "note": "britisch; viel Geld ausgeben" },
+      { "t": "shell out for", "reg": "i", "note": "oft widerwillig bezahlen" },
+      { "t": "fork out for", "reg": "i", "note": "britisch; oft widerwillig bezahlen" }
+    ]
   },
   {
     "id": "r38",
@@ -1291,7 +1327,11 @@
     "wrong": ["broke", "ran", "struck"],
     "plain": "He damaged his car so badly in the accident that it was not worth repairing.",
     "reg": "n",
-    "note": "Mehrere Bedeutungen: Schulden abschreiben, Fahrzeug zu Schrott fahren (britisch)."
+    "note": "Mehrere Bedeutungen: Schulden abschreiben, Fahrzeug zu Schrott fahren (britisch).",
+    "syn": [
+      { "t": "cancel", "reg": "n", "note": "nur Schulden erlassen" },
+      { "t": "dismiss", "reg": "n", "note": "als aussichtslos abtun" }
+    ]
   },
   {
     "id": "r39",
@@ -1304,7 +1344,14 @@
     "wrong": ["scolded", "said", "spoke"],
     "plain": "The teacher scolded him for being late again.",
     "reg": "n",
-    "note": "be told off = ausgeschimpft werden."
+    "note": "be told off = ausgeschimpft werden.",
+    "syn": [
+      { "t": "reprimand", "reg": "f", "note": "offiziell, förmlich" },
+      { "t": "rebuke", "reg": "f", "note": "scharf, gehoben" },
+      { "t": "scold", "reg": "n", "note": "etwas altmodisch; vor allem Kinder" },
+      { "t": "tick off", "reg": "i", "note": "britisch; leichter" },
+      { "t": "give s.o. a dressing-down", "reg": "i", "note": "stärker, scharfe Rüge" }
+    ]
   },
   {
     "id": "r40",
@@ -1317,7 +1364,12 @@
     "wrong": ["close", "clear", "seat"],
     "plain": "Let's pay the waiter and go.",
     "reg": "n",
-    "note": "Auch ohne Person: Let's settle up."
+    "note": "Auch ohne Person: Let's settle up.",
+    "syn": [
+      { "t": "settle", "reg": "n", "note": "ohne „up“; gleiche Bedeutung" },
+      { "t": "square up", "reg": "i", "note": "britisch; Rechnung ausgleichen" },
+      { "t": "pay up", "reg": "i", "note": "oft nachdrücklich oder widerwillig" }
+    ]
   },
   {
     "id": "r41",
@@ -1330,7 +1382,13 @@
     "wrong": ["swing", "tap", "snap"],
     "plain": "I only had time to look quickly through the report.",
     "reg": "n",
-    "note": "Britisch. Amerikanisch: flip through."
+    "note": "Britisch. Amerikanisch: flip through.",
+    "syn": [
+      { "t": "leaf through", "reg": "n", "note": "gleiche Bedeutung, etwas gemächlicher" },
+      { "t": "thumb through", "reg": "n", "note": "vor allem amerikanisch" },
+      { "t": "skim through", "reg": "n", "note": "nur Text überfliegen" },
+      { "t": "browse through", "reg": "n", "note": "ohne bestimmtes Ziel" }
+    ]
   },
   {
     "id": "r42",
@@ -1343,7 +1401,13 @@
     "wrong": ["cut", "chopped", "mown"],
     "plain": "A few problems appeared unexpectedly at the last minute.",
     "reg": "n",
-    "note": "Meist unerwartet: A problem has cropped up."
+    "note": "Meist unerwartet: A problem has cropped up.",
+    "syn": [
+      { "t": "arise", "reg": "f", "note": "entstehen, vor allem Probleme" },
+      { "t": "come up", "reg": "n", "note": "Thema oder Frage" },
+      { "t": "pop up", "reg": "i", "note": "plötzlich, kleine Dinge" },
+      { "t": "surface", "reg": "n", "note": "auftauchen, bekannt werden" }
+    ]
   },
   {
     "id": "r43",
@@ -1356,7 +1420,12 @@
     "wrong": ["pulling", "towing", "tricking"],
     "plain": "You're joking, aren't you? That can't be true.",
     "reg": "i",
-    "note": "Britisch, umgangssprachlich."
+    "note": "Britisch, umgangssprachlich.",
+    "syn": [
+      { "t": "pull s.o.'s leg", "reg": "i", "note": "fast gleich; harmlos" },
+      { "t": "kid", "reg": "i", "note": "veräppeln, harmlos" },
+      { "t": "wind s.o. up", "reg": "i", "note": "britisch; auch ärgern" }
+    ]
   },
   {
     "id": "r44",
@@ -1369,7 +1438,13 @@
     "wrong": ["cooked", "boiled", "stirred"],
     "plain": "The coach gave advice to anyone who would listen.",
     "reg": "i",
-    "note": "dish out advice, criticism, punishment."
+    "note": "dish out advice, criticism, punishment.",
+    "syn": [
+      { "t": "dispense", "reg": "f", "note": "förmlich austeilen" },
+      { "t": "hand out", "reg": "n", "note": "schlichter verteilen" },
+      { "t": "dole out", "reg": "n", "note": "in Portionen verteilen" },
+      { "t": "mete out", "reg": "f", "note": "nur Strafen oder Gerechtigkeit" }
+    ]
   },
   {
     "id": "r45",
@@ -1382,7 +1457,13 @@
     "wrong": ["elbow", "finger", "palm"],
     "plain": "It's time to start revising seriously.",
     "reg": "i",
-    "note": "knuckle down to work, to revision."
+    "note": "knuckle down to work, to revision.",
+    "syn": [
+      { "t": "apply oneself to", "reg": "f", "note": "sich konzentriert widmen" },
+      { "t": "settle down to", "reg": "n", "note": "ruhig anfangen zu arbeiten" },
+      { "t": "buckle down to", "reg": "i", "note": "amerikanisch; gleiche Bedeutung" },
+      { "t": "get stuck into", "reg": "i", "note": "britisch; kräftig anpacken" }
+    ]
   },
   {
     "id": "r46",
@@ -1395,7 +1476,12 @@
     "wrong": ["fold", "stir", "paint"],
     "plain": "The chameleon can change colour so that it is hard to see in its surroundings.",
     "reg": "n",
-    "note": "Auch: blend in = nicht auffallen."
+    "note": "Auch: blend in = nicht auffallen.",
+    "syn": [
+      { "t": "harmonise with", "reg": "f", "note": "Farben, Stil" },
+      { "t": "fit in with", "reg": "n", "note": "sich anpassen an Gruppe oder Plan" },
+      { "t": "melt into", "reg": "n", "note": "nur in Menge oder Hintergrund verschwinden" }
+    ]
   },
   {
     "id": "r47",
@@ -1408,7 +1494,14 @@
     "wrong": ["sweat", "spot", "soak"],
     "plain": "I need to study my vocabulary hard before the exam.",
     "reg": "i",
-    "note": "Britisch, umgangssprachlich. Amerikanisch: bone up on."
+    "note": "Britisch, umgangssprachlich. Amerikanisch: bone up on.",
+    "syn": [
+      { "t": "revise", "reg": "n", "note": "britisch; Stoff wiederholen" },
+      { "t": "read up on", "reg": "n", "note": "sich durch Lesen informieren" },
+      { "t": "mug up on", "reg": "i", "note": "britisch; fast gleich" },
+      { "t": "bone up on", "reg": "i", "note": "vor allem amerikanisch; auffrischen" },
+      { "t": "cram", "reg": "i", "note": "kurz vor der Prüfung auswendig lernen" }
+    ]
   },
   {
     "id": "t01",
@@ -1421,7 +1514,11 @@
     "wrong": ["fly", "float", "sweep"],
     "plain": "Don't worry, the argument will soon be forgotten.",
     "reg": "n",
-    "note": "Typisch bei Streit, Skandalen und Stürmen."
+    "note": "Typisch bei Streit, Skandalen und Stürmen.",
+    "syn": [
+      { "t": "subside", "reg": "f", "note": "abklingen, Sturm oder Gefühl" },
+      { "t": "die down", "reg": "n", "note": "nachlassen, Lärm oder Streit" }
+    ]
   },
   {
     "id": "t02",
@@ -1435,7 +1532,12 @@
     "plain": "I need to refresh my French before the trip.",
     "reg": "n",
     "note": "brush up on your English, your skills.",
-    "alt": ["brush up on"]
+    "alt": ["brush up on"],
+    "syn": [
+      { "t": "refresh one's memory of", "reg": "n", "note": "nur Gedächtnis auffrischen" },
+      { "t": "revise", "reg": "n", "note": "britisch; Stoff wiederholen" },
+      { "t": "polish up", "reg": "n", "note": "eine Fähigkeit weiter schleifen" }
+    ]
   },
   {
     "id": "t03",
@@ -1448,7 +1550,12 @@
     "wrong": ["cracked", "clicked", "jammed"],
     "plain": "Tickets for the concert were bought very quickly, within an hour.",
     "reg": "i",
-    "note": "Oft im Passiv: be snapped up."
+    "note": "Oft im Passiv: be snapped up.",
+    "syn": [
+      { "t": "grab", "reg": "i", "note": "allgemeiner" },
+      { "t": "snatch up", "reg": "i", "note": "betont die Eile" },
+      { "t": "bag", "reg": "c", "note": "britisch; sich etwas sichern" }
+    ]
   },
   {
     "id": "t04",
@@ -1461,7 +1568,11 @@
     "wrong": ["take", "do", "get"],
     "plain": "He tried to pretend that he was ill.",
     "reg": "n",
-    "note": "Mehrere Bedeutungen. Auch: erkennen, ausmachen (I couldn't make out the words)."
+    "note": "Mehrere Bedeutungen. Auch: erkennen, ausmachen (I couldn't make out the words).",
+    "syn": [
+      { "t": "pretend", "reg": "n", "note": "nur „vortäuschen“" },
+      { "t": "snog", "reg": "c", "note": "britisch; nur „herumknutschen“" }
+    ]
   },
   {
     "id": "t05",
@@ -1474,7 +1585,12 @@
     "wrong": ["tell", "talk", "state"],
     "plain": "She always says exactly what she thinks.",
     "reg": "n",
-    "note": "Das Possessivpronomen passt sich an: speak my/your/her mind."
+    "note": "Das Possessivpronomen passt sich an: speak my/your/her mind.",
+    "syn": [
+      { "t": "speak frankly", "reg": "n", "note": "sachlicher, höflicher" },
+      { "t": "not mince one's words", "reg": "n", "note": "stärker: schonungslos deutlich" },
+      { "t": "call a spade a spade", "reg": "i", "note": "Dinge beim Namen nennen" }
+    ]
   },
   {
     "id": "t06",
@@ -1487,7 +1603,12 @@
     "wrong": ["step", "move", "walk"],
     "plain": "She decided to join her brother in a business and open a café.",
     "reg": "n",
-    "note": "Oft für Geschäftspartner oder gemeinsame Anschaffungen."
+    "note": "Oft für Geschäftspartner oder gemeinsame Anschaffungen.",
+    "syn": [
+      { "t": "go into partnership with", "reg": "f", "note": "förmlich, geschäftlich" },
+      { "t": "team up with", "reg": "n", "note": "fast gleich, allgemeiner" },
+      { "t": "join forces with", "reg": "n", "note": "betont die gemeinsamen Kräfte" }
+    ]
   },
   {
     "id": "t07",
@@ -1500,7 +1621,13 @@
     "wrong": ["put", "held", "pulled"],
     "plain": "Many people were deceived by the fake website.",
     "reg": "n",
-    "note": "Meist im Passiv: be taken in by s.o./sth."
+    "note": "Meist im Passiv: be taken in by s.o./sth.",
+    "syn": [
+      { "t": "be duped", "reg": "f", "note": "gezielt getäuscht" },
+      { "t": "be fooled", "reg": "n", "note": "schlichter" },
+      { "t": "be hoodwinked", "reg": "i", "note": "gerissen hereingelegt" },
+      { "t": "fall for", "reg": "i", "note": "Konstruktion: fall for sth." }
+    ]
   },
   {
     "id": "t08",
@@ -1527,7 +1654,12 @@
     "plain": "We need to eat less sugar.",
     "reg": "n",
     "note": "cut back on spending, costs, sugar.",
-    "alt": ["cut back on"]
+    "alt": ["cut back on"],
+    "syn": [
+      { "t": "curtail", "reg": "f", "note": "förmlich einschränken" },
+      { "t": "reduce", "reg": "n", "note": "schlichter" },
+      { "t": "scale back", "reg": "n", "note": "den Umfang verkleinern" }
+    ]
   },
   {
     "id": "t10",
@@ -1540,7 +1672,12 @@
     "wrong": ["wrap", "lock", "knot"],
     "plain": "I don't want to commit myself to a long contract.",
     "reg": "n",
-    "note": "Oft: feel tied down."
+    "note": "Oft: feel tied down.",
+    "syn": [
+      { "t": "constrain", "reg": "f", "note": "gehoben; Handlungsspielraum einschränken" },
+      { "t": "restrict", "reg": "f", "note": "nüchterner, regelnd" },
+      { "t": "cramp s.o.'s style", "reg": "i", "note": "jemanden an der Entfaltung hindern" }
+    ]
   },
   {
     "id": "t11",
@@ -1553,7 +1690,11 @@
     "wrong": ["raise", "lift", "push"],
     "plain": "Don't embarrass me in front of my colleagues.",
     "reg": "n",
-    "note": "Ohne Objekt auch: auftauchen (He didn't show up)."
+    "note": "Ohne Objekt auch: auftauchen (He didn't show up).",
+    "syn": [
+      { "t": "embarrass", "reg": "n", "note": "bloßstellen, allgemeiner" },
+      { "t": "outshine", "reg": "n", "note": "nur durch bessere Leistung in den Schatten stellen" }
+    ]
   },
   {
     "id": "t12",
@@ -1565,7 +1706,13 @@
     "answer": "keeled",
     "wrong": ["sunk", "dived", "rocked"],
     "plain": "The heat was so intense that two runners collapsed.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "collapse", "reg": "n", "note": "schlichter" },
+      { "t": "topple over", "reg": "n", "note": "nur umkippen, nicht ohnmächtig" },
+      { "t": "faint", "reg": "n", "note": "nur ohnmächtig werden" },
+      { "t": "pass out", "reg": "i", "note": "nur ohnmächtig werden" }
+    ]
   },
   {
     "id": "t13",
@@ -1578,7 +1725,13 @@
     "wrong": ["take", "make", "rob"],
     "plain": "They tried to cheat him so that he would lose his inheritance.",
     "reg": "n",
-    "note": "Auch im Passiv: be done out of sth."
+    "note": "Auch im Passiv: be done out of sth.",
+    "syn": [
+      { "t": "defraud s.o. of", "reg": "f", "note": "juristisch, förmlich" },
+      { "t": "swindle s.o. out of", "reg": "n", "note": "mit Betrug" },
+      { "t": "cheat s.o. out of", "reg": "n", "note": "fast gleich, allgemein" },
+      { "t": "diddle s.o. out of", "reg": "c", "note": "britisch; fast gleich" }
+    ]
   },
   {
     "id": "t14",
@@ -1592,7 +1745,10 @@
     "plain": "He regained consciousness a few minutes after the fall.",
     "reg": "n",
     "note": "Britisch: come round. Auch: come to.",
-    "alt": ["come to", "come round", "come around"]
+    "alt": ["come to", "come round", "come around"],
+    "syn": [
+      { "t": "regain consciousness", "reg": "f", "note": "förmlich, medizinisch" }
+    ]
   },
   {
     "id": "t15",
@@ -1605,7 +1761,12 @@
     "wrong": ["sigh", "exhale", "inhale"],
     "plain": "Promise you won't tell anyone.",
     "reg": "n",
-    "note": "Meist verneint: don't breathe a word."
+    "note": "Meist verneint: don't breathe a word.",
+    "syn": [
+      { "t": "let on", "reg": "i", "note": "meist verneint: I didn't let on" },
+      { "t": "give the game away", "reg": "i", "note": "oft versehentlich verraten" },
+      { "t": "spill the beans", "reg": "i", "note": "ausplaudern; auch ohne Verneinung" }
+    ]
   },
   {
     "id": "t16",
@@ -1618,7 +1779,12 @@
     "wrong": ["wrap", "roll", "coil"],
     "plain": "After a stressful week I need to relax.",
     "reg": "n",
-    "note": "Auch für Firmen und Projekte: langsam beenden."
+    "note": "Auch für Firmen und Projekte: langsam beenden.",
+    "syn": [
+      { "t": "unwind", "reg": "n", "note": "nur sich entspannen" },
+      { "t": "chill out", "reg": "c", "note": "umgangssprachlich" },
+      { "t": "taper off", "reg": "n", "note": "nur langsam herunterfahren" }
+    ]
   },
   {
     "id": "t17",
@@ -1631,7 +1797,11 @@
     "wrong": ["guarantee", "certify", "pledge"],
     "plain": "I can say with confidence that she is honest.",
     "reg": "n",
-    "note": "vouch for s.o./sth."
+    "note": "vouch for s.o./sth.",
+    "syn": [
+      { "t": "attest to", "reg": "f", "note": "bezeugen, bestätigen" },
+      { "t": "guarantee", "reg": "n", "note": "stärker, mit Verpflichtung" }
+    ]
   },
   {
     "id": "t18",
@@ -1644,7 +1814,12 @@
     "wrong": ["sit", "rise", "fall"],
     "plain": "The chairman will resign at the end of the year.",
     "reg": "f",
-    "note": "Deutsche Bedeutung von mir korrigiert (in deiner Liste stand 'ein mit niederlegen')."
+    "note": "Deutsche Bedeutung von mir korrigiert (in deiner Liste stand 'ein mit niederlegen').",
+    "syn": [
+      { "t": "resign", "reg": "f", "note": "offiziell zurücktreten" },
+      { "t": "step down", "reg": "n", "note": "fast gleich, geläufiger" },
+      { "t": "bow out", "reg": "n", "note": "sich würdevoll zurückziehen" }
+    ]
   },
   {
     "id": "t19",
@@ -1657,7 +1832,13 @@
     "wrong": ["lay", "ring", "shift"],
     "plain": "The comedy show likes to make fun of politicians.",
     "reg": "n",
-    "note": "Britisch. Das Nomen: a send-up."
+    "note": "Britisch. Das Nomen: a send-up.",
+    "syn": [
+      { "t": "lampoon", "reg": "f", "note": "scharf satirisch" },
+      { "t": "parody", "reg": "f", "note": "förmlicher; gleiche Bedeutung" },
+      { "t": "take off", "reg": "i", "note": "nur nachahmen, imitieren" },
+      { "t": "take the mickey out of", "reg": "c", "note": "britisch; nur sich lustig machen" }
+    ]
   },
   {
     "id": "t20",
@@ -1670,7 +1851,12 @@
     "wrong": ["combed", "dug", "scattered"],
     "plain": "The film has earned millions at the box office.",
     "reg": "i",
-    "note": "Umgangssprachlich: rake in money, profits."
+    "note": "Umgangssprachlich: rake in money, profits.",
+    "syn": [
+      { "t": "pull in", "reg": "i", "note": "schlichter einnehmen" },
+      { "t": "make a packet", "reg": "i", "note": "britisch; viel verdienen" },
+      { "t": "coin it in", "reg": "c", "note": "britisch; gleiche Bedeutung" }
+    ]
   },
   {
     "id": "t21",
@@ -1684,7 +1870,13 @@
     "plain": "The comment started a heated debate.",
     "reg": "n",
     "note": "trigger kann auch ohne off stehen.",
-    "alt": ["trigger off"]
+    "alt": ["trigger off"],
+    "syn": [
+      { "t": "provoke", "reg": "f", "note": "Reaktion, auch negativ" },
+      { "t": "precipitate", "reg": "f", "note": "überstürzt auslösen" },
+      { "t": "set off", "reg": "n", "note": "Alarm, Reaktion" },
+      { "t": "spark off", "reg": "i", "note": "fast gleich" }
+    ]
   },
   {
     "id": "t22",
@@ -1697,7 +1889,12 @@
     "wrong": ["rolled", "tossed", "pitched"],
     "plain": "I was extremely impressed by the beauty of the place.",
     "reg": "n",
-    "note": "Meist im Passiv."
+    "note": "Meist im Passiv.",
+    "syn": [
+      { "t": "be overwhelmed", "reg": "n", "note": "kann auch negativ sein" },
+      { "t": "be staggered", "reg": "n", "note": "verblüfft" },
+      { "t": "be blown away", "reg": "i", "note": "begeistert, sehr beeindruckt" }
+    ]
   },
   {
     "id": "t23",
@@ -1710,7 +1907,13 @@
     "wrong": ["carries", "holds", "stays"],
     "plain": "My mother constantly asks me to tidy my room.",
     "reg": "i",
-    "note": "Britisch, umgangssprachlich. Oft mit to-Infinitiv: keep on at s.o. to do sth."
+    "note": "Britisch, umgangssprachlich. Oft mit to-Infinitiv: keep on at s.o. to do sth.",
+    "syn": [
+      { "t": "badger", "reg": "n", "note": "ständig bedrängen" },
+      { "t": "nag", "reg": "n", "note": "nörgelnd, hartnäckig" },
+      { "t": "pester", "reg": "n", "note": "belästigen" },
+      { "t": "hassle", "reg": "i", "note": "bedrängen, belästigen" }
+    ]
   },
   {
     "id": "t24",
@@ -1722,7 +1925,12 @@
     "answer": "made",
     "wrong": ["gave", "sat", "stayed"],
     "plain": "The thieves stole the jewellery and escaped.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "abscond with", "reg": "f", "note": "mit Geld oder Wertsachen verschwinden" },
+      { "t": "make off with", "reg": "n", "note": "fast identisch" },
+      { "t": "run off with", "reg": "i", "note": "fast gleich" }
+    ]
   },
   {
     "id": "t25",
@@ -1734,7 +1942,12 @@
     "answer": "have",
     "wrong": ["hold", "put", "lay"],
     "plain": "I'm going to talk openly about the problem with him tonight and settle it.",
-    "reg": "i"
+    "reg": "i",
+    "syn": [
+      { "t": "confront", "reg": "f", "note": "nur eine Person zur Rede stellen" },
+      { "t": "clear the air", "reg": "n", "note": "Klärung, weniger konfrontativ" },
+      { "t": "have words with", "reg": "i", "note": "britisch; schärfer" }
+    ]
   },
   {
     "id": "t26",
@@ -1746,7 +1959,13 @@
     "answer": "pitched",
     "wrong": ["dropped", "turned", "rolled"],
     "plain": "Everyone helped to clean up after the party.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "lend a hand", "reg": "n", "note": "helfen, schlichter" },
+      { "t": "do one's bit", "reg": "n", "note": "seinen Teil beitragen" },
+      { "t": "chip in", "reg": "i", "note": "Geld oder Hilfe beisteuern" },
+      { "t": "muck in", "reg": "c", "note": "britisch; mit anpacken" }
+    ]
   },
   {
     "id": "t27",
@@ -1760,7 +1979,13 @@
     "plain": "She was very upset about the news.",
     "reg": "i",
     "note": "Britisch, umgangssprachlich.",
-    "alt": ["be cut up about", "be cut up"]
+    "alt": ["be cut up about", "be cut up"],
+    "syn": [
+      { "t": "be shaken", "reg": "n", "note": "erschüttert, nach einem Schock" },
+      { "t": "be upset", "reg": "n", "note": "schlichter" },
+      { "t": "be devastated", "reg": "n", "note": "stärker" },
+      { "t": "be gutted", "reg": "c", "note": "britisch; sehr enttäuscht" }
+    ]
   },
   {
     "id": "t28",
@@ -1773,7 +1998,12 @@
     "wrong": ["breaking", "smashing", "splitting"],
     "plain": "The police are taking strict action against speeding.",
     "reg": "n",
-    "note": "Das Nomen: a crackdown."
+    "note": "Das Nomen: a crackdown.",
+    "syn": [
+      { "t": "clamp down on", "reg": "n", "note": "fast identisch" },
+      { "t": "come down hard on", "reg": "i", "note": "streng bestrafen" },
+      { "t": "get tough on", "reg": "i", "note": "politisch, strenger werden" }
+    ]
   },
   {
     "id": "t29",
@@ -1786,7 +2016,13 @@
     "wrong": ["decided", "judged", "written"],
     "plain": "Doctors have not said that surgery is impossible.",
     "reg": "n",
-    "note": "rule out a possibility, an option."
+    "note": "rule out a possibility, an option.",
+    "syn": [
+      { "t": "exclude", "reg": "f", "note": "allgemein, auch aus einer Gruppe" },
+      { "t": "preclude", "reg": "f", "note": "gehoben; Möglichkeit verhindern" },
+      { "t": "eliminate", "reg": "f", "note": "Möglichkeit oder Verdächtige ausscheiden" },
+      { "t": "discount", "reg": "n", "note": "als unwichtig beiseitelassen" }
+    ]
   },
   {
     "id": "t30",
