@@ -3,7 +3,7 @@
 import { esc, shuffle } from "../core/dom.js";
 import { icon } from "../core/icons.js";
 import { canSpeak, say, stopSpeaking, spokenTerm, spokenSentence } from "../core/speech.js";
-import { chip, sentenceHtml } from "../exercises/common.js";
+import { chip, sentenceHtml, synHtml } from "../exercises/common.js";
 import { openEditor, editBtn, bindEdit } from "./editor.js";
 
 const TEMPI = [5, 8, 12];
@@ -73,7 +73,7 @@ export function render(root, app, onEnd) {
       editBtn(c.id) + chip(c) + `<p class="term">${esc(c.term)}</p>`;
     h += pass.phase === 1
       ? (c.de ? `<p class="de">${esc(c.de)}</p>` : "") + (c.prompt ? `<p class="prompt">${esc(c.prompt)}</p>` : "") +
-        (c.sentence ? `<p class="sentence">${sentenceHtml(c.sentence, c.answer)}</p>` : "") + (c.note ? `<p class="note">${esc(c.note)}</p>` : "")
+        (c.sentence ? `<p class="sentence">${sentenceHtml(c.sentence, c.answer)}</p>` : "") + (c.note ? `<p class="note">${esc(c.note)}</p>` : "") + synHtml(c)
       : `<span class="hint">${pass.playing ? "Die Bedeutung erscheint gleich." : "Antippen deckt die Bedeutung auf."}</span>`;
     h += "</div>" +
       '<div class="btnrow"><button type="button" id="pprev">Zurück</button>' +

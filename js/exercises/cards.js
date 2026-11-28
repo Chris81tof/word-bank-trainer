@@ -1,6 +1,6 @@
 // Stufe 1 · Karteikarten: überlegen, umdrehen, selbst bewerten
 import { esc } from "../core/dom.js";
-import { progressHtml, chip, cueParas, sentenceHtml } from "./common.js";
+import { progressHtml, chip, cueParas, sentenceHtml, synHtml } from "./common.js";
 
 export function render(box, c, s) {
   let h = progressHtml(s);
@@ -21,7 +21,7 @@ export function render(box, c, s) {
     `<p class="term">${esc(c.term)}</p>` +
     (c.de ? `<p class="prompt">${esc(c.de)}</p>` : "") +
     (c.sentence ? `<p class="sentence">${sentenceHtml(c.sentence, c.answer)}</p>` : c.prompt ? `<p class="prompt">${esc(c.prompt)}</p>` : "") +
-    (c.note ? `<p class="note">${esc(c.note)}</p>` : "") +
+    (c.note ? `<p class="note">${esc(c.note)}</p>` : "") + synHtml(c) +
     "</div>" +
     '<div class="btnrow"><button type="button" id="again1">Nochmal</button><button type="button" class="primary" id="known">Gewusst</button></div>' +
     '<p class="hint">Tastatur: Pfeil links = Nochmal, Pfeil rechts = Gewusst</p>';

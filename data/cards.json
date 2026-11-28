@@ -10,7 +10,13 @@
     "wrong": ["wiping", "breaking", "dropping"],
     "plain": "He has not been going to school lately. I've seen him walking around the shopping centre.",
     "reg": "i",
-    "note": "Britisch und umgangssprachlich: bunk off, bunking off."
+    "note": "Britisch und umgangssprachlich: bunk off, bunking off.",
+    "syn": [
+      { "t": "absent oneself from", "reg": "f", "note": "nur mit Ort, z. B. a meeting; sehr förmlich" },
+      { "t": "skive off", "reg": "i", "note": "britisch, gleiche Bedeutung" },
+      { "t": "play truant", "reg": "n", "note": "nur Schule" },
+      { "t": "play hooky", "reg": "c", "note": "vor allem amerikanisch; Schule oder Arbeit" }
+    ]
   },
   {
     "id": "s02",
@@ -23,7 +29,12 @@
     "wrong": ["scratched", "painted", "wiped"],
     "plain": "Our team won another game in the competition today.",
     "reg": "n",
-    "note": "chalk up a win, a victory, a success. Früher wurden Punkte mit Kreide notiert."
+    "note": "chalk up a win, a victory, a success. Früher wurden Punkte mit Kreide notiert.",
+    "syn": [
+      { "t": "notch up", "reg": "n", "note": "gleiche Bedeutung bei Siegen, Punkten, Zahlen" },
+      { "t": "clock up", "reg": "i", "note": "britisch; Kilometer, Stunden, Zahlen" },
+      { "t": "rack up", "reg": "i", "note": "betont die große Menge, oft Schulden oder Punkte" }
+    ]
   },
   {
     "id": "s03",
@@ -36,7 +47,12 @@
     "wrong": ["stand", "climb", "jump"],
     "plain": "It's a difficult task but I'm sure she will manage it well.",
     "reg": "n",
-    "note": "Auch: rise to the occasion."
+    "note": "Auch: rise to the occasion.",
+    "syn": [
+      { "t": "be equal to the task", "reg": "f", "note": "betont die Fähigkeit" },
+      { "t": "meet the challenge", "reg": "n", "note": "neutraler, weniger „über sich hinauswachsen“" },
+      { "t": "step up to the plate", "reg": "i", "note": "vor allem amerikanisch; Verantwortung übernehmen" }
+    ]
   },
   {
     "id": "s04",
@@ -49,7 +65,13 @@
     "wrong": ["root", "start", "source"],
     "plain": "Species change over time and produce new species.",
     "reg": "f",
-    "note": "Formell. Passt gut in Aufsätze und Reports."
+    "note": "Formell. Passt gut in Aufsätze und Reports.",
+    "syn": [
+      { "t": "engender", "reg": "f", "note": "sehr förmlich; meist Gefühle oder Zustände" },
+      { "t": "bring about", "reg": "n", "note": "gleiche Richtung, weniger förmlich" },
+      { "t": "cause", "reg": "n", "note": "allgemeiner, nüchterner" },
+      { "t": "spark", "reg": "i", "note": "plötzlicher Auslöser, z. B. von Streit oder Debatte" }
+    ]
   },
   {
     "id": "s05",
@@ -62,7 +84,10 @@
     "wrong": ["tale", "speech", "word"],
     "plain": "Everybody in town was already discussing the announcement.",
     "reg": "i",
-    "note": "Nicht tale oder story. Auch möglich: the talk of the school."
+    "note": "Nicht tale oder story. Auch möglich: the talk of the school.",
+    "syn": [
+      { "t": "be on everyone's lips", "reg": "n", "note": "etwas gehobener; man spricht davon" }
+    ]
   },
   {
     "id": "s06",
@@ -75,7 +100,13 @@
     "wrong": ["cohered", "adjoined", "inhered"],
     "plain": "Those who followed evolutionary thinking were called Lamarckists.",
     "reg": "f",
-    "note": "adhere to + Regel oder Überzeugung. cohere heißt zusammenhängen und steht ohne to."
+    "note": "adhere to + Regel oder Überzeugung. cohere heißt zusammenhängen und steht ohne to.",
+    "syn": [
+      { "t": "abide by", "reg": "f", "note": "nur Regeln und Entscheidungen, nicht Überzeugungen" },
+      { "t": "comply with", "reg": "f", "note": "nur Regeln und Gesetze; betont den Gehorsam" },
+      { "t": "keep to", "reg": "n", "note": "Regeln, Zeitplan; schlichter" },
+      { "t": "stick to", "reg": "i", "note": "auch bei Überzeugungen und Plänen" }
+    ]
   },
   {
     "id": "s07",
@@ -88,7 +119,13 @@
     "wrong": ["arduous", "ardour", "ardently"],
     "plain": "He is a very enthusiastic supporter of the local football club.",
     "reg": "n",
-    "note": "ardent beschreibt Personen. arduous beschreibt mühsame Aufgaben. ardour = Leidenschaft."
+    "note": "ardent beschreibt Personen. arduous beschreibt mühsame Aufgaben. ardour = Leidenschaft.",
+    "syn": [
+      { "t": "fervent supporter", "reg": "f", "note": "gehoben; oft Politik oder Religion" },
+      { "t": "passionate supporter", "reg": "n", "note": "geläufiger, weniger gehoben" },
+      { "t": "staunch supporter", "reg": "n", "note": "betont die Treue, nicht die Leidenschaft" },
+      { "t": "die-hard supporter", "reg": "i", "note": "unbelehrbar treu, oft Sport oder Politik" }
+    ]
   },
   {
     "id": "s08",
@@ -101,7 +138,11 @@
     "wrong": ["ardent", "ardour", "arduously"],
     "plain": "Cycling across the mountains was a very tiring and difficult journey.",
     "reg": "n",
-    "note": "Passt zu journey, task, climb. Nicht zu Personen."
+    "note": "Passt zu journey, task, climb. Nicht zu Personen.",
+    "syn": [
+      { "t": "gruelling journey", "reg": "n", "note": "betont die Erschöpfung" },
+      { "t": "tough journey", "reg": "i", "note": "allgemeiner und schlichter" }
+    ]
   },
   {
     "id": "s09",
@@ -114,7 +155,10 @@
     "wrong": ["clearance", "clearly", "unclear"],
     "plain": "As long as the agreement is easy to understand we should be OK.",
     "reg": "n",
-    "note": "Verwandt: clear, unclear, clearly, clearance."
+    "note": "Verwandt: clear, unclear, clearly, clearance.",
+    "syn": [
+      { "t": "lucidity", "reg": "f", "note": "nur Denken und Ausdruck, nicht Bilder oder Wasser" }
+    ]
   },
   {
     "id": "s10",
@@ -127,7 +171,12 @@
     "wrong": ["clarity", "clearing", "clearly"],
     "plain": "Security will need to give you permission before you can enter the building.",
     "reg": "n",
-    "note": "Typisch bei Sicherheit, Flughäfen und Behörden."
+    "note": "Typisch bei Sicherheit, Flughäfen und Behörden.",
+    "syn": [
+      { "t": "authorisation", "reg": "f", "note": "förmlich, offiziell erteilt" },
+      { "t": "approval", "reg": "n", "note": "allgemeiner; Zustimmung" },
+      { "t": "go-ahead", "reg": "i", "note": "die Erlaubnis zum Beginn" }
+    ]
   },
   {
     "id": "s11",
@@ -140,7 +189,12 @@
     "wrong": ["unclarity", "inclear", "unclearly"],
     "plain": "Nobody knew who was in charge as they all seemed to be ordering each other around.",
     "reg": "n",
-    "note": "It was unclear who/whether/why ... ist ein häufiger Satzanfang."
+    "note": "It was unclear who/whether/why ... ist ein häufiger Satzanfang.",
+    "syn": [
+      { "t": "vague", "reg": "n", "note": "ungenau, ohne klare Konturen; nicht immer „verwirrend“" },
+      { "t": "ambiguous", "reg": "f", "note": "mehrdeutig, also nicht ganz gleich" },
+      { "t": "hazy", "reg": "n", "note": "nur Erinnerung oder Vorstellung" }
+    ]
   },
   {
     "id": "s12",
@@ -153,7 +207,10 @@
     "wrong": ["spotless", "spotty", "spottily"],
     "plain": "The room was perfectly clean and ready for the arrival of our visitors.",
     "reg": "n",
-    "note": "spotlessly clean ist eine feste Verbindung."
+    "note": "spotlessly clean ist eine feste Verbindung.",
+    "syn": [
+      { "t": "immaculately", "reg": "f", "note": "makellos; gehobener, oft Kleidung oder Aussehen" }
+    ]
   },
   {
     "id": "s13",
@@ -166,7 +223,11 @@
     "wrong": ["spotted", "spotless", "spottily"],
     "plain": "He is a young man with pimples on his face and greasy hair.",
     "reg": "i",
-    "note": "spotty-faced. Nicht spotted."
+    "note": "spotty-faced. Nicht spotted.",
+    "syn": [
+      { "t": "pimply", "reg": "i", "note": "nur Haut; etwas abfällig" },
+      { "t": "zitty", "reg": "s", "note": "Slang, derb; nur Haut" }
+    ]
   },
   {
     "id": "s14",
@@ -179,7 +240,11 @@
     "wrong": ["spotless", "spotlessly", "spotting"],
     "plain": "He was wearing a striped tie with an awful shirt covered in dots.",
     "reg": "n",
-    "note": "a spotted shirt, a spotted dog."
+    "note": "a spotted shirt, a spotted dog.",
+    "syn": [
+      { "t": "dotted", "reg": "n", "note": "kleine Punkte in Reihen oder Mustern" },
+      { "t": "speckled", "reg": "n", "note": "viele winzige Sprenkel" }
+    ]
   },
   {
     "id": "s15",
@@ -192,7 +257,11 @@
     "wrong": ["change", "turning", "twisting"],
     "plain": "Something unexpected happened in the world of politics today.",
     "reg": "n",
-    "note": "Dasselbe Wort passt in a good turn und the turn of the century."
+    "note": "Dasselbe Wort passt in a good turn und the turn of the century.",
+    "syn": [
+      { "t": "a development", "reg": "n", "note": "allgemeiner, weniger überraschend" },
+      { "t": "a twist of fate", "reg": "n", "note": "überraschende Wendung, oft Zufall" }
+    ]
   },
   {
     "id": "s16",
@@ -205,7 +274,12 @@
     "wrong": ["step", "act", "help"],
     "plain": "I always try to help people as it doesn't cost anything to be thoughtful.",
     "reg": "n",
-    "note": "Auch: One good turn deserves another."
+    "note": "Auch: One good turn deserves another.",
+    "syn": [
+      { "t": "do someone a service", "reg": "f", "note": "förmlicher; Dienst" },
+      { "t": "do someone a kindness", "reg": "f", "note": "gehoben; betont die Freundlichkeit" },
+      { "t": "do someone a favour", "reg": "n", "note": "allgemeiner, auch kleine Gefälligkeit" }
+    ]
   },
   {
     "id": "s17",
@@ -231,7 +305,11 @@
     "wrong": ["exponential", "exponent", "exponentious"],
     "plain": "Darwin was aware of the consequences of populations that grow at an ever faster rate.",
     "reg": "f",
-    "note": "Auch: increase/rise/grow exponentially."
+    "note": "Auch: increase/rise/grow exponentially.",
+    "syn": [
+      { "t": "mushroom", "reg": "n", "note": "bildhaft: rasch wachsen oder entstehen, nicht mathematisch" },
+      { "t": "snowball", "reg": "i", "note": "bildhaft: sich immer schneller selbst verstärken" }
+    ]
   },
   {
     "id": "s19",
@@ -244,7 +322,10 @@
     "wrong": ["bit", "piece", "slice"],
     "plain": "Once resources become limited, only a small number of individuals can survive.",
     "reg": "n",
-    "note": "only a fraction of ... betont, wie wenig es ist."
+    "note": "only a fraction of ... betont, wie wenig es ist.",
+    "syn": [
+      { "t": "a small proportion of", "reg": "f", "note": "nüchtern, eher statistisch" }
+    ]
   },
   {
     "id": "s20",
@@ -283,7 +364,12 @@
     "wrong": ["sewn", "stitched", "folded"],
     "plain": "The little village has mountains on every side and cannot easily grow.",
     "reg": "n",
-    "note": "Oft im Passiv: be hemmed in, feel hemmed in."
+    "note": "Oft im Passiv: be hemmed in, feel hemmed in.",
+    "syn": [
+      { "t": "confine", "reg": "f", "note": "einschränken, auch abstrakt" },
+      { "t": "pen in", "reg": "n", "note": "wie ein Tier einsperren" },
+      { "t": "box in", "reg": "i", "note": "oft Fahrzeuge oder Personen, die nicht mehr heraus können" }
+    ]
   },
   {
     "id": "p02",
@@ -296,7 +382,12 @@
     "wrong": ["bridled", "harnessed", "mounted"],
     "plain": "She had to pay the whole cost of the repairs, which she did not want to do.",
     "reg": "n",
-    "note": "Oft im Passiv: be saddled with."
+    "note": "Oft im Passiv: be saddled with.",
+    "syn": [
+      { "t": "burden s.o. with", "reg": "f", "note": "betont die Last" },
+      { "t": "lumber s.o. with", "reg": "i", "note": "britisch, gleiche Bedeutung; lästige Aufgabe" },
+      { "t": "land s.o. with", "reg": "i", "note": "betont das Plötzliche" }
+    ]
   },
   {
     "id": "p03",
@@ -308,7 +399,11 @@
     "answer": "claw",
     "wrong": ["scratch", "paw", "hook"],
     "plain": "The company is trying to get back some of the money it lost last year.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "recoup", "reg": "f", "note": "Verluste oder Kosten wieder hereinholen" },
+      { "t": "recover", "reg": "n", "note": "allgemeiner" }
+    ]
   },
   {
     "id": "p04",
@@ -321,7 +416,12 @@
     "wrong": ["invite", "order", "dismiss"],
     "plain": "It took her a minute to find enough courage to speak.",
     "reg": "f",
-    "note": "Typisch: summon up courage, strength, energy."
+    "note": "Typisch: summon up courage, strength, energy.",
+    "syn": [
+      { "t": "evoke", "reg": "f", "note": "nur Gefühle, Erinnerungen, Bilder" },
+      { "t": "muster (up)", "reg": "n", "note": "nur Mut, Kraft, Unterstützung" },
+      { "t": "conjure up", "reg": "n", "note": "nur Erinnerungen, Bilder, Stimmung" }
+    ]
   },
   {
     "id": "p05",
@@ -334,7 +434,13 @@
     "wrong": ["crack", "hit", "bang"],
     "plain": "We usually stop work at five on Fridays.",
     "reg": "i",
-    "note": "Mehrere Bedeutungen. Im Beispiel: Feierabend machen."
+    "note": "Mehrere Bedeutungen. Im Beispiel: Feierabend machen.",
+    "syn": [
+      { "t": "dash off", "reg": "i", "note": "nur „schnell erledigen“, z. B. einen Brief" },
+      { "t": "clock off", "reg": "i", "note": "britisch; nur „Feierabend machen“" },
+      { "t": "call it a day", "reg": "i", "note": "nur „aufhören, Schluss machen“" },
+      { "t": "nick", "reg": "s", "note": "britisch; nur „stehlen“" }
+    ]
   },
   {
     "id": "p06",
@@ -347,7 +453,12 @@
     "wrong": ["digging", "sweeping", "fishing"],
     "plain": "There is no point in thinking again about unpleasant things from the past.",
     "reg": "n",
-    "note": "Meist mit negativem Unterton: Altes wieder aufwühlen."
+    "note": "Meist mit negativem Unterton: Altes wieder aufwühlen.",
+    "syn": [
+      { "t": "rehash", "reg": "n", "note": "alte Argumente ohne Neues wieder aufwärmen" },
+      { "t": "rake up", "reg": "n", "note": "fast gleich; alte, meist unangenehme Geschichten" },
+      { "t": "dredge up", "reg": "n", "note": "ausgraben, meist etwas Peinliches" }
+    ]
   },
   {
     "id": "p07",
@@ -359,7 +470,11 @@
     "answer": "bundled",
     "wrong": ["tied", "wrapped", "bound"],
     "plain": "The children were quickly sent to bed before the guests arrived.",
-    "reg": "n"
+    "reg": "n",
+    "syn": [
+      { "t": "pack s.o. off", "reg": "i", "note": "britisch, fast gleich" },
+      { "t": "ship s.o. off", "reg": "i", "note": "betont die Entfernung" }
+    ]
   },
   {
     "id": "p08",
@@ -372,7 +487,12 @@
     "wrong": ["killed", "passed", "spent"],
     "plain": "We spent the afternoon playing cards in a relaxed way.",
     "reg": "n",
-    "note": "Meist: while away the time, the hours, the afternoon."
+    "note": "Meist: while away the time, the hours, the afternoon.",
+    "syn": [
+      { "t": "idle away", "reg": "f", "note": "gehoben; betont das Nichtstun" },
+      { "t": "pass the time", "reg": "n", "note": "schlichter, allgemeiner" },
+      { "t": "kill time", "reg": "i", "note": "meist wartend, betont die Langeweile" }
+    ]
   },
   {
     "id": "p09",
@@ -385,7 +505,11 @@
     "wrong": ["accustomed", "introduced", "known"],
     "plain": "Take a few days to learn how the new software works.",
     "reg": "n",
-    "note": "Auch: be acquainted with someone."
+    "note": "Auch: be acquainted with someone.",
+    "syn": [
+      { "t": "familiarise oneself with", "reg": "f", "note": "nur Sachen, Orte, Themen" },
+      { "t": "get to know", "reg": "n", "note": "auch Menschen; allgemeiner" }
+    ]
   },
   {
     "id": "p10",

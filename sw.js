@@ -1,7 +1,7 @@
 // Offline-Betrieb: alle ausgelieferten Dateien beim Installieren zwischenspeichern, danach aus dem Speicher liefern.
 // Bei JEDER Änderung an einer dieser Dateien VERSION erhöhen, sonst bekommt das iPhone die neue Fassung nicht.
 // tests/sw.test.mjs prüft, dass FILES genau zu den Dateien im Projekt passt.
-const VERSION = "5";
+const VERSION = "6";
 const CACHE = "word-bank-trainer-" + VERSION;
 
 const FILES = [
@@ -21,6 +21,7 @@ const FILES = [
   "js/core/hints.js",
   "js/core/icons.js",
   "js/core/levels.js",
+  "js/core/syn.js",
   "js/core/library.js",
   "js/core/match.js",
   "js/core/modes.js",

@@ -14,7 +14,7 @@ const ids = new Set(cards.map((c) => c.id));
 
 const CATS = ["Phrasal verb", "Collocation", "Word formation", "Idiom", "Verb + preposition", "Adjective + preposition", "Sonstiges"];
 const TEXT_FIELDS = ["id", "cat", "term", "de", "sentence", "answer", "plain"];
-const KNOWN = [...TEXT_FIELDS, "prompt", "wrong", "reg", "note", "alt"];
+const KNOWN = [...TEXT_FIELDS, "prompt", "wrong", "reg", "note", "alt", "region", "hint", "syn"];
 
 test("Karten-IDs sind eindeutig und gut geformt", () => {
   assert.equal(ids.size, cards.length, "doppelte IDs");
@@ -107,5 +107,20 @@ test("levels.json: nur vorhandene Karten, nur gültige Niveaus von A1 bis C2", (
   for (const [id, l] of Object.entries(levels)) {
     assert.ok(ids.has(id), `levels.json: Karte ${id} gibt es nicht`);
     assert.ok(["A1", "A2", "B1", "B2", "C1", "C2"].includes(l), `levels.json: ${id} hat ungültiges Niveau „${l}“`);
+  }
+});
+
+test("Synonyme: gültiges Register, keine Dubletten, nicht die Wendung selbst", () => {
+  for (const c of cards.filter((x) => "syn" in x)) {
+    assert.ok(Array.isArray(c.syn) && c.syn.length > 0 && c.syn.length <= 5, `${c.id}: syn braucht 1 bis 5 Einträge (sonst Feld weglassen)`);
+    const seen = new Set([c.term.toLowerCase()]);
+    for (const s of c.syn) {
+      assert.deepEqual(Object.keys(s).filter((k) => !["t", "reg", "note"].includes(k)), [], `${c.id}: unbekannte Felder in syn`);
+      assert.ok(typeof s.t === "string" && s.t.trim(), `${c.id}: leeres Synonym`);
+      assert.ok(Object.keys(REG).includes(s.reg), `${c.id}: Register ${s.reg} bei „${s.t}“`);
+      assert.ok(!("note" in s) || (typeof s.note === "string" && s.note.trim()), `${c.id}: leerer Hinweis bei „${s.t}“`);
+      assert.ok(!seen.has(s.t.toLowerCase()), `${c.id}: „${s.t}“ doppelt oder gleich der Wendung`);
+      seen.add(s.t.toLowerCase());
+    }
   }
 });

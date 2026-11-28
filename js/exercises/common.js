@@ -4,6 +4,7 @@ import { esc } from "../core/dom.js";
 import { ans0 } from "../core/modes.js";
 import { icon, catIcon } from "../core/icons.js";
 import { REG, REGION } from "../core/cards.js";
+import { synList } from "../core/syn.js";
 import { hintLine, MAX_HINT } from "../core/hints.js";
 
 export { REG, REGION };
@@ -26,13 +27,22 @@ export function cueParas(c) {
   return (c.de ? `<p class="de">${esc(c.de)}</p>` : "") + (c.prompt ? `<p class="prompt">${esc(c.prompt)}</p>` : "");
 }
 
+// Synonyme und Alternativen, vom förmlichsten Ausdruck bis zum Slang (leer ohne Eintrag)
+export function synHtml(c) {
+  const list = synList(c);
+  if (!list.length) return "";
+  return '<div class="syn"><p class="synhead">Synonyme und Alternativen · formal → Slang</p><ul>' +
+    list.map((x) => `<li${x.main ? ' class="main"' : ""}><span class="sw">${esc(x.t)}</span> <span class="tag">${esc(REG[x.reg] || x.reg)}</span>` +
+      (x.note ? `<span class="sn">${esc(x.note)}</span>` : "") + "</li>").join("") + "</ul></div>";
+}
+
 // Auflösung: Wendung, Beispielsatz (abschaltbar), Hinweis, Register
 export function refHtml(c, withSentence = true) {
   const rg = [REG[c.reg], REGION[c.region]].filter(Boolean).join(" · ");
   return `<p class="term small">${esc(c.term)}</p>` +
     (withSentence && c.sentence ? `<p class="sentence">${sentenceHtml(c.sentence, c.answer)}</p>` : "") +
     (c.note ? `<p class="note">${esc(c.note)}</p>` : "") +
-    (rg ? `<p><span class="tag">Register (Einschätzung): ${esc(rg)}</span></p>` : "");
+    (rg ? `<p><span class="tag">Register (Einschätzung): ${esc(rg)}</span></p>` : "") + synHtml(c);
 }
 
 export function fb(ok, text) {

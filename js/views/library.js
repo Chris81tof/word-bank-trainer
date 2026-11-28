@@ -10,6 +10,7 @@ import { today } from "../core/dates.js";
 import { icon, catIcon } from "../core/icons.js";
 import { CATS, checkCard, cardPrompt, parseCards } from "../core/cards.js";
 import { REG, REGION } from "../exercises/common.js";
+import { synList } from "../core/syn.js";
 import { openEditor } from "./editor.js";
 import { levelOf as levelOfCard, isEdited } from "../core/edit.js";
 import { PAGE, STAT_OPTS, filterCards, categoriesOf, statusLabel, nextShown, restCount, toggleOne, toggleIn } from "../core/library.js";
@@ -62,6 +63,12 @@ function rowHtml(app, c, day) {
     `<div class="ld"${open ? "" : " hidden"}>${open ? detailHtml(app, c, day) : ""}</div></li>`;
 }
 
+// Synonyme als Zeile je Eintrag: „Wort (Register) – Nuance“
+function synDetail(c) {
+  const list = synList(c);
+  return list.length ? "<p>Synonyme, formal → Slang:</p><ul>" + list.map((x) => `<li>${esc(x.t)} (${esc(REG[x.reg] || x.reg)})${x.main ? " · diese Karte" : ""}${x.note ? " – " + esc(x.note) : ""}</li>`).join("") + "</ul>" : "";
+}
+
 function detailHtml(app, c, day) {
   const p = app.state.progress[c.id];
   const l = levelOf(app, c);
@@ -72,6 +79,7 @@ function detailHtml(app, c, day) {
     (c.sentence ? `<p>${esc(c.sentence.replace(/____/g, ans0(c)))}</p>` : "") +
     (c.note ? `<p>${esc(c.note)}</p>` : "") +
     (REG[c.reg] ? `<p>Register (Einschätzung): ${esc(REG[c.reg])}</p>` : "") +
+    synDetail(c) +
     (REGION[c.region] ? `<p>Regionaler Gebrauch: ${esc(REGION[c.region])}</p>` : "") +
     (l ? `<p>Niveau: ${esc(l)} (eigene Einschätzung, keine offizielle Einstufung)</p>` : "") +
     `<p>Übungen (richtig/gesamt): ${ms ? esc(ms) : "noch keine"}</p>` +

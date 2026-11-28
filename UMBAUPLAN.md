@@ -97,7 +97,9 @@ Import des alten Formats (`format: 1`):
 
 ## Schritte (je ein Commit)
 
-**Alle Schritte 0 bis 13 sind fertig.** Die App ist veröffentlicht (Schritt 13 noch nicht hochgeladen).
+**Die Schritte 0 bis 13 sind fertig und veröffentlicht.**
+
+**Schritt 14 · Synonyme (in Arbeit, noch nicht veröffentlicht):** Das Feld `syn` in `data/cards.json` nimmt englische Synonyme und Alternativen mit Register (`f`, `n`, `i`, `c`, `s`, `d`) und einem kurzen deutschen Hinweis zur Nuance auf. Die App zeigt sie nach der Antwort, auf der Karteikarte, im Passiv-Durchlauf und in den Details der Sammlung, vom förmlichsten Ausdruck bis zum Slang (`js/core/syn.js`), nie in der Aufgabenstellung. Die Probe umfasst s01 bis s21 und p01 bis p09; der Rest folgt in Päckchen. Noch nicht im Karteneditor änderbar.
 
 0. Projektregeln, Plan, Git ✔
 1. **Daten auslagern:** Ein Skript holt SEED, EXTRA, PASSAGES, SPEAK, WRITE und die Level-Listen aus der alten Datei nach `data/`. Danach kommen die Datentests. ✔
