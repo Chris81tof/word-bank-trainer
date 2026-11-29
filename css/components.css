@@ -114,6 +114,10 @@ mark { background: var(--mark); color: inherit; padding: 0 3px; border-radius: 3
 .syn li.main { border-left-color: var(--accent); }
 .syn .sw { font-weight: 600; overflow-wrap: anywhere; }
 .syn .sn { display: block; font-size: 14px; color: var(--ink-2); }
+/* Zurück und Überspringen während einer Runde */
+.navrow { display: flex; justify-content: space-between; gap: 10px; margin: 14px 0 0; }
+.navrow button { min-height: var(--tap); flex: 0 1 auto; }
+.navrow button.primary { margin-left: auto; }
 .own { white-space: pre-wrap; }
 .hint { font: 14px/1.5 var(--sans); color: var(--ink-2); }
 .progress { font: 13px var(--sans); color: var(--ink-2); margin: 0 0 4px; font-variant-numeric: tabular-nums; }
