@@ -180,9 +180,9 @@ test("Ansicht: alle bisherigen Funktionen sind noch verdrahtet", () => {
   assert.ok(view.includes("armed("), "Zwei-Tipp-Sicherung beim Zurücksetzen und Einspielen");
 });
 
-test("Ansicht: vier Werkzeuge, zugeklappt, mit Beschriftung", () => {
+test("Ansicht: fünf Werkzeuge, zugeklappt, mit Beschriftung", () => {
   const tools = [...view.matchAll(/tool\("([a-z]+)", "([^"]+)"/g)].map((m) => [m[1], m[2]]);
-  assert.deepEqual(tools, [["add", "Eigene Karte anlegen"], ["claude", "Neue Karten von Claude"], ["backup", "Sichern und Wiederherstellen"], ["reset", "Zurücksetzen"]]);
+  assert.deepEqual(tools, [["add", "Eigene Karte anlegen"], ["claude", "Neue Karten von Claude"], ["backup", "Sichern und Wiederherstellen"], ["syn", "Synonyme einspielen"], ["reset", "Zurücksetzen"]]);
   assert.ok(view.includes('aria-expanded="${open}"') && view.includes("aria-controls"));
   assert.match(view, /const ui = \{[^}]*tool: ""/, "beim Start ist kein Werkzeug offen");
 });

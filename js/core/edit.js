@@ -5,6 +5,7 @@ import { REG, REGION } from "./cards.js";
 import { cleanFix } from "./state.js";
 import { hintLeaks } from "./hints.js";
 import { LEVEL_NAMES, normLevel, baseLevel } from "./levels.js";
+import { cleanSyn, synToText, parseSynText } from "./syn.js";
 
 const str = (v) => (typeof v === "string" ? v.trim() : "");
 const lines = (v) => (Array.isArray(v) ? v : String(v || "").split("\n")).map(str).filter(Boolean);
@@ -25,7 +26,8 @@ export function formValues(levels, state, card) {
   return {
     term: card.term || "", alt: (card.alt || []).join("\n"), de: card.de || "", prompt: card.prompt || "",
     sentence: card.sentence || "", answer: card.answer || "", note: card.note || "", cat: card.cat || "",
-    reg: card.reg || "", region: card.region || "", hint: card.hint || "", level: levelOf(levels, state, card)
+    reg: card.reg || "", region: card.region || "", hint: card.hint || "", level: levelOf(levels, state, card),
+    syn: synToText(card.syn)
   };
 }
 
@@ -37,6 +39,10 @@ export function checkEdit(card, form, others = []) {
     term: str(form.term), alt: lines(form.alt), de: str(form.de), prompt: str(form.prompt), sentence: str(form.sentence),
     answer: str(form.answer), note: str(form.note), cat: str(form.cat), reg: str(form.reg), region: str(form.region), hint: str(form.hint), level: str(form.level)
   };
+  const syn = parseSynText(form.syn);
+  errors.push(...syn.errors);
+  f.syn = syn.list;
+  if (f.syn.some((x) => x.t.toLowerCase() === f.term.toLowerCase())) errors.push("Ein Synonym darf nicht der Ausdruck selbst sein.");
   if (!f.term) errors.push("Der Ausdruck darf nicht leer sein.");
   else if (others.some((o) => o.id !== card.id && o.term.toLowerCase() === f.term.toLowerCase())) errors.push(`„${f.term}“ gibt es schon als andere Karte.`);
   if (!f.cat) errors.push("Bitte eine Kategorie wählen.");
@@ -73,6 +79,7 @@ export function diffFix(orig, origLevel, f) {
   for (const k of ["cat", "term", "de", "prompt", "sentence", "answer", "note", "reg", "region", "hint"]) if (f[k] !== (orig[k] || "")) fix[k] = f[k];
   if (!sameList(f.alt, orig.alt || [])) fix.alt = f.alt;
   if (f.level !== origLevel) fix.level = f.level;
+  if (JSON.stringify(f.syn) !== JSON.stringify(cleanSyn(orig.syn))) fix.syn = f.syn;
   return cleanFix(fix);
 }
 
@@ -89,6 +96,7 @@ export function saveEdit(state, base, levels, allCardsNow, id, form) {
     const next = { ...state.custom[i], cat: f.cat, term: f.term, de: f.de, prompt: f.prompt, sentence: f.sentence, answer: f.answer };
     for (const [k, v] of [["note", f.note], ["reg", f.reg], ["region", f.region], ["hint", f.hint], ["level", f.level]]) if (v) next[k] = v; else delete next[k];
     if (f.alt.length) next.alt = f.alt; else delete next.alt;
+    if (f.syn.length) next.syn = f.syn; else delete next.syn;
     state.custom[i] = next;
     return { ok: true };
   }

@@ -2,6 +2,7 @@
 // importierte Texte, Entwürfe und Einstellungen. Die Karten aus data/ stehen nicht darin.
 import { newProgress } from "./srs.js";
 import { normLevel } from "./levels.js";
+import { cleanSyn } from "./syn.js";
 
 export const STORAGE_KEY = "word-bank-trainer-v2";
 export const FORMAT = 2;
@@ -28,13 +29,16 @@ export function cleanProgress(p) {
 }
 
 // Korrektur einer Karte aus data/cards.json: nur die geänderten Felder. null, wenn nichts Gültiges darin steht.
-export const FIX_FIELDS = ["cat", "term", "alt", "de", "prompt", "sentence", "answer", "note", "reg", "region", "hint", "level"];
+export const FIX_FIELDS = ["cat", "term", "alt", "syn", "de", "prompt", "sentence", "answer", "note", "reg", "region", "hint", "level"];
 export function cleanFix(f) {
   if (!isObj(f)) return null;
   const out = {};
   for (const k of FIX_FIELDS) {
     if (k === "alt") {
       if (Array.isArray(f.alt)) out.alt = f.alt.filter((a) => typeof a === "string" && a.trim());
+    } else if (k === "syn") {
+      // [] bleibt erhalten: es heißt „keine Synonyme“ trotz Eintrag in der Kartendatei
+      if (Array.isArray(f.syn)) out.syn = cleanSyn(f.syn);
     } else if (k === "level") {
       // "" bleibt erhalten: es heißt „keine Einschätzung“ trotz Eintrag in levels.json
       if (typeof f.level === "string") out.level = normLevel(f.level);
@@ -43,12 +47,12 @@ export function cleanFix(f) {
   return Object.keys(out).length ? out : null;
 }
 
-// Eigene Karte: frühere oder ungültige Niveau-Werte umrechnen; ohne Niveau gibt es kein Feld.
-function cleanLevel(c) {
-  if (!("level" in c)) return c;
-  const { level, ...rest } = c;
+// Eigene Karte: frühere oder ungültige Niveau-Werte umrechnen; ohne Niveau oder Synonyme gibt es kein Feld.
+function cleanCustom(c) {
+  const { level, syn, ...rest } = c;
   const l = normLevel(level);
-  return l ? { ...rest, level: l } : rest;
+  const list = cleanSyn(syn);
+  return { ...rest, ...(l ? { level: l } : {}), ...(list.length ? { syn: list } : {}) };
 }
 
 // Macht aus beliebigen (auch unvollständigen oder älteren) Daten einen gültigen Lernstand.
@@ -58,7 +62,7 @@ export function normalize(raw) {
   if (isObj(raw.progress)) {
     for (const [id, p] of Object.entries(raw.progress)) s.progress[id] = cleanProgress(p);
   }
-  if (Array.isArray(raw.custom)) s.custom = raw.custom.filter((c) => isObj(c) && c.id && c.term).map(cleanLevel);
+  if (Array.isArray(raw.custom)) s.custom = raw.custom.filter((c) => isObj(c) && c.id && c.term).map(cleanCustom);
   if (isObj(raw.fixes)) {
     for (const [id, f] of Object.entries(raw.fixes)) {
       const fix = cleanFix(f);
@@ -105,7 +109,7 @@ export function applyFix(card, fix) {
   const out = { ...card };
   for (const [k, v] of Object.entries(fix)) {
     if (k === "level") continue;
-    if (["alt", "note", "reg", "region", "hint"].includes(k) && (!v || !v.length)) delete out[k];
+    if (["alt", "syn", "note", "reg", "region", "hint"].includes(k) && (!v || !v.length)) delete out[k];
     else out[k] = v;
   }
   return out;

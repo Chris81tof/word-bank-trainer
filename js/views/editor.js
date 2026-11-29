@@ -31,6 +31,7 @@ export function openEditor(host, app, id, done) {
     `<label>Erklärung auf Englisch <textarea name="prompt" class="mid" spellcheck="false">${esc(v.prompt)}</textarea></label>` +
     `<label>Beispielsatz mit Lücke ____ <textarea name="sentence" class="mid" spellcheck="false">${esc(v.sentence)}</textarea></label>` +
     `<label>Lösung für die Lücke (mehrere mit | trennen) <input name="answer" value="${esc(v.answer)}" autocomplete="off" autocapitalize="none" spellcheck="false"></label>` +
+    `<label>Synonyme und Alternativen (eine pro Zeile: Ausdruck | Register | Hinweis; Register f, n, i, c, s oder d; nur echte Synonyme) <textarea name="syn" class="mid" autocapitalize="none" spellcheck="false">${esc(v.syn)}</textarea></label>` +
     `<label>Notiz <textarea name="note" class="mid">${esc(v.note)}</textarea></label>` +
     `<label>Eigener Hinweis (erscheint bei „Hinweis“ in den Übungen, ohne die Lösung) <textarea name="hint" class="mid">${esc(v.hint)}</textarea></label>` +
     `<label>Kategorie <select name="cat">${cats.map((c) => `<option${c === v.cat ? " selected" : ""}>${esc(c)}</option>`).join("")}</select></label>` +

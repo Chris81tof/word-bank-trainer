@@ -10,7 +10,7 @@ import { today } from "../core/dates.js";
 import { icon, catIcon } from "../core/icons.js";
 import { CATS, checkCard, cardPrompt, parseCards } from "../core/cards.js";
 import { REG, REGION } from "../exercises/common.js";
-import { synList } from "../core/syn.js";
+import { synList, importSyn } from "../core/syn.js";
 import { openEditor } from "./editor.js";
 import { levelOf as levelOfCard, isEdited } from "../core/edit.js";
 import { PAGE, STAT_OPTS, filterCards, categoriesOf, statusLabel, nextShown, restCount, toggleOne, toggleIn } from "../core/library.js";
@@ -159,6 +159,11 @@ export function render(root, app) {
     '<div class="btnrow"><button type="button" id="rGo">Sicherung einspielen</button></div>' + msg("rMsg") +
     (state.custom.length ? '<h3>Eigene Karten übernehmen</h3><p class="hint">Kopiert deine eigenen Karten als JSON, um sie dauerhaft in <code>data/cards.json</code> aufzunehmen.</p>' +
       `<div class="btnrow"><button type="button" id="uCopy">${state.custom.length} eigene Karten kopieren</button></div>` + msg("uMsg") : ""));
+
+  h += tool("syn", "Synonyme einspielen",
+    '<p class="hint">Fügt Synonyme zu Karten hinzu, die als JSON vorliegen: <code>{ "u37": [{ "t": "ground-breaking", "reg": "n", "note": "…" }] }</code>. Lernstand und alle anderen Felder bleiben unverändert. Einzelne Synonyme änderst du später im Stift-Editor.</p>' +
+    '<label class="field" for="sPaste">Synonyme als JSON einfügen</label><textarea id="sPaste" class="mid" spellcheck="false"></textarea>' +
+    '<div class="btnrow"><button type="button" id="sImport">Synonyme einspielen</button></div>' + msg("sMsg"));
 
   h += tool("reset", "Zurücksetzen",
     '<div class="btnrow"><button type="button" id="resetProg">Lernstand zurücksetzen</button>' +
@@ -378,6 +383,21 @@ export function render(root, app) {
     app.save();
     app.invalidatePlan();
     flash.iMsg = [parts.join(" "), errors.length ? "err" : "ok"];
+    rerender();
+  });
+
+  $("#sImport").addEventListener("click", () => {
+    const raw = $("#sPaste").value;
+    if (!raw.trim()) { setMsg($("#sMsg"), "Erst die Synonyme einfügen.", "err"); return; }
+    const { applied, unknown, errors } = importSyn(state, app.base, raw);
+    const parts = [];
+    if (applied.length) parts.push(`Synonyme für ${applied.length} Karten eingespielt.`);
+    if (unknown.length) parts.push(`Diese Karten gibt es nicht: ${unknown.join(", ")}.`);
+    if (errors.length) parts.push("Nicht übernommen: " + errors.join(" "));
+    if (!applied.length) { setMsg($("#sMsg"), parts.join(" ") || "Nichts gefunden.", "err"); return; }
+    app.save();
+    app.invalidatePlan();
+    flash.sMsg = [parts.join(" "), errors.length || unknown.length ? "err" : "ok"];
     rerender();
   });
 
