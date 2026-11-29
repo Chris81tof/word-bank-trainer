@@ -162,7 +162,8 @@ export function render(root, app) {
 
   h += tool("syn", "Synonyme einspielen",
     '<p class="hint">Fügt Synonyme zu Karten hinzu, die als JSON vorliegen: <code>{ "u37": [{ "t": "ground-breaking", "reg": "n", "note": "…" }] }</code>. Lernstand und alle anderen Felder bleiben unverändert. Einzelne Synonyme änderst du später im Stift-Editor.</p>' +
-    '<label class="field" for="sPaste">Synonyme als JSON einfügen</label><textarea id="sPaste" class="mid" spellcheck="false"></textarea>' +
+    '<label class="field">Datei wählen <input type="file" id="sFile" accept=".json,application/json,text/plain"></label>' +
+    '<label class="field" for="sPaste">oder Synonyme als JSON einfügen</label><textarea id="sPaste" class="mid" spellcheck="false"></textarea>' +
     '<div class="btnrow"><button type="button" id="sImport">Synonyme einspielen</button></div>' + msg("sMsg"));
 
   h += tool("reset", "Zurücksetzen",
@@ -386,6 +387,14 @@ export function render(root, app) {
     rerender();
   });
 
+  $("#sFile").addEventListener("change", (e) => {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    file.text().then(
+      (t) => { $("#sPaste").value = t; setMsg($("#sMsg"), "Datei geladen. Tippe auf „Synonyme einspielen“.", "ok"); },
+      () => setMsg($("#sMsg"), "Die Datei ließ sich nicht lesen.", "err")
+    );
+  });
   $("#sImport").addEventListener("click", () => {
     const raw = $("#sPaste").value;
     if (!raw.trim()) { setMsg($("#sMsg"), "Erst die Synonyme einfügen.", "err"); return; }

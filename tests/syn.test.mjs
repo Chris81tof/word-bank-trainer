@@ -138,3 +138,11 @@ test("Ansicht und Editor kennen das Einspielen und das Formularfeld", () => {
   assert.ok(src("../js/views/editor.js").includes('name="syn"'));
   assert.ok(src("../js/views/library.js").includes("importSyn(state, app.base, raw)"));
 });
+
+test("eigene-synonyme.json: gültiges Format, höchstens fünf Einträge, Register bekannt", () => {
+  const data = JSON.parse(readFileSync(new URL("../eigene-synonyme.json", import.meta.url), "utf8"));
+  for (const [id, list] of Object.entries(data)) {
+    assert.match(id, /^u\d+$/);
+    assert.deepEqual(cleanSyn(list), list, `${id}: wird beim Einspielen verändert`);
+  }
+});

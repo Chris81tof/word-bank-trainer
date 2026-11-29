@@ -1,0 +1,2889 @@
+{
+ "u01": [
+  {
+   "t": "dispiriting",
+   "reg": "f",
+   "note": "gehoben, fast gleich"
+  },
+  {
+   "t": "discouraging",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "demoralising",
+   "reg": "n",
+   "note": "stärker: nimmt jede Zuversicht"
+  }
+ ],
+ "u02": [
+  {
+   "t": "countrywide",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "across the country",
+   "reg": "n",
+   "note": "Wendung statt Adjektiv"
+  }
+ ],
+ "u03": [
+  {
+   "t": "for an unspecified period",
+   "reg": "f",
+   "note": "ausführlicher"
+  },
+  {
+   "t": "until further notice",
+   "reg": "f",
+   "note": "bis auf Weiteres, kann also enden"
+  }
+ ],
+ "u04": [
+  {
+   "t": "substantial meal",
+   "reg": "n",
+   "note": "reichlich, weniger herzlich"
+  },
+  {
+   "t": "filling meal",
+   "reg": "n",
+   "note": "sättigend"
+  },
+  {
+   "t": "square meal",
+   "reg": "i",
+   "note": "ordentliche Mahlzeit, die satt macht"
+  }
+ ],
+ "u05": [
+  {
+   "t": "unfeeling",
+   "reg": "n",
+   "note": "ohne Mitgefühl"
+  },
+  {
+   "t": "cold-hearted",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "callous",
+   "reg": "f",
+   "note": "stärker: gefühllos"
+  }
+ ],
+ "u06": [
+  {
+   "t": "come to a halt",
+   "reg": "f",
+   "note": "nicht nur Fahrzeuge"
+  },
+  {
+   "t": "draw up",
+   "reg": "n",
+   "note": "vorfahren und anhalten; gehobener"
+  }
+ ],
+ "u07": [
+  {
+   "t": "rely on",
+   "reg": "n",
+   "note": "allgemeiner"
+  },
+  {
+   "t": "count on",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "reckon on",
+   "reg": "i",
+   "note": "britisch; fest rechnen mit"
+  },
+  {
+   "t": "pin one's hopes on",
+   "reg": "n",
+   "note": "betont die Hoffnung"
+  }
+ ],
+ "u08": [
+  {
+   "t": "submit a bid",
+   "reg": "f",
+   "note": "Gebot bei Ausschreibung"
+  },
+  {
+   "t": "put in an offer",
+   "reg": "n",
+   "note": "fast gleich"
+  }
+ ],
+ "u09": [
+  {
+   "t": "the epitome of",
+   "reg": "f",
+   "note": "Inbegriff, Verkörperung"
+  },
+  {
+   "t": "a paragon of",
+   "reg": "f",
+   "note": "Muster an Tugend"
+  },
+  {
+   "t": "a picture of",
+   "reg": "n",
+   "note": "z. B. a picture of health"
+  }
+ ],
+ "u10": [
+  {
+   "t": "avaricious",
+   "reg": "f",
+   "note": "habgierig, gehoben"
+  },
+  {
+   "t": "grasping",
+   "reg": "n",
+   "note": "raffgierig"
+  },
+  {
+   "t": "money-grubbing",
+   "reg": "i",
+   "note": "abwertend, stärker"
+  }
+ ],
+ "u11": [
+  {
+   "t": "independently of",
+   "reg": "f",
+   "note": "förmlicher"
+  },
+  {
+   "t": "regardless of",
+   "reg": "n",
+   "note": "fast gleich"
+  }
+ ],
+ "u12": [
+  {
+   "t": "official recognition",
+   "reg": "f",
+   "note": "ausführlicher"
+  },
+  {
+   "t": "certification",
+   "reg": "n",
+   "note": "oft für Personen und Produkte"
+  }
+ ],
+ "u14": [
+  {
+   "t": "economically viable",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "commercially viable",
+   "reg": "n",
+   "note": "nur Unternehmen oder Produkt"
+  },
+  {
+   "t": "profitable",
+   "reg": "n",
+   "note": "stärker: gewinnbringend"
+  }
+ ],
+ "u15": [
+  {
+   "t": "enhance the standing of",
+   "reg": "f",
+   "note": "Ansehen steigern"
+  },
+  {
+   "t": "elevate the status of",
+   "reg": "f",
+   "note": "auch Rang heben"
+  },
+  {
+   "t": "boost the prestige of",
+   "reg": "n",
+   "note": "nur Prestige"
+  }
+ ],
+ "u16": [
+  {
+   "t": "augment",
+   "reg": "f",
+   "note": "gehoben vermehren"
+  },
+  {
+   "t": "top up one's income",
+   "reg": "n",
+   "note": "britisch; aufstocken"
+  },
+  {
+   "t": "boost one's income",
+   "reg": "n",
+   "note": "allgemeiner steigern"
+  }
+ ],
+ "u17": [
+  {
+   "t": "be tantamount to",
+   "reg": "f",
+   "note": "gleichbedeutend, oft wertend"
+  },
+  {
+   "t": "come down to the same thing",
+   "reg": "n",
+   "note": "auf dasselbe hinauslaufen"
+  },
+  {
+   "t": "boil down to",
+   "reg": "i",
+   "note": "auf den Kern reduziert"
+  }
+ ],
+ "u18": [
+  {
+   "t": "detect an omission",
+   "reg": "f",
+   "note": "genaues Prüfen"
+  },
+  {
+   "t": "notice an omission",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u19": [
+  {
+   "t": "optimistic",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "upbeat",
+   "reg": "i",
+   "note": "gut gelaunt, positiv"
+  },
+  {
+   "t": "buoyant",
+   "reg": "f",
+   "note": "zuversichtlich, leicht"
+  }
+ ],
+ "u20": [
+  {
+   "t": "lambast",
+   "reg": "f",
+   "note": "scharf kritisieren"
+  },
+  {
+   "t": "slate",
+   "reg": "i",
+   "note": "britisch; verreißen"
+  },
+  {
+   "t": "slam",
+   "reg": "i",
+   "note": "heftig kritisieren"
+  },
+  {
+   "t": "pan",
+   "reg": "i",
+   "note": "nur Werke verreißen"
+  }
+ ],
+ "u21": [
+  {
+   "t": "play down",
+   "reg": "n",
+   "note": "herunterspielen"
+  },
+  {
+   "t": "put a gloss on",
+   "reg": "n",
+   "note": "schönfärben"
+  },
+  {
+   "t": "put a positive spin on",
+   "reg": "i",
+   "note": "positiv darstellen"
+  }
+ ],
+ "u22": [
+  {
+   "t": "get back on one's feet",
+   "reg": "n",
+   "note": "nach Krankheit oder Krise"
+  },
+  {
+   "t": "find one's feet",
+   "reg": "n",
+   "note": "sich neu einfinden"
+  },
+  {
+   "t": "recover one's balance",
+   "reg": "n",
+   "note": "wörtlich und bildlich"
+  }
+ ],
+ "u23": [
+  {
+   "t": "evoke",
+   "reg": "f",
+   "note": "nur Gefühle, Erinnerungen"
+  },
+  {
+   "t": "draw out",
+   "reg": "n",
+   "note": "herauslocken"
+  },
+  {
+   "t": "extract",
+   "reg": "f",
+   "note": "stärker: herauspressen"
+  }
+ ],
+ "u24": [
+  {
+   "t": "pursuit of",
+   "reg": "f",
+   "note": "Streben, gehoben"
+  },
+  {
+   "t": "search for",
+   "reg": "n",
+   "note": "schlichter, ohne Abenteuer"
+  }
+ ],
+ "u25": [
+  {
+   "t": "come across",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "happen upon",
+   "reg": "f",
+   "note": "zufällig, gehoben"
+  },
+  {
+   "t": "chance upon",
+   "reg": "f",
+   "note": "zufällig finden, gehoben"
+  },
+  {
+   "t": "run across",
+   "reg": "i",
+   "note": "zufällig treffen oder finden"
+  }
+ ],
+ "u26": [
+  {
+   "t": "inherited",
+   "reg": "n",
+   "note": "geerbt, schlichter"
+  },
+  {
+   "t": "genetic",
+   "reg": "n",
+   "note": "auf Gene bezogen"
+  },
+  {
+   "t": "congenital",
+   "reg": "f",
+   "note": "angeboren, vor allem Krankheiten"
+  }
+ ],
+ "u29": [
+  {
+   "t": "it is worth remembering that",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "it should be borne in mind that",
+   "reg": "f",
+   "note": "förmlicher"
+  },
+  {
+   "t": "let us not forget that",
+   "reg": "n",
+   "note": "rhetorisch"
+  }
+ ],
+ "u30": [
+  {
+   "t": "much less",
+   "reg": "f",
+   "note": "nach Verneinung"
+  },
+  {
+   "t": "still less",
+   "reg": "f",
+   "note": "gehoben, nach Verneinung"
+  },
+  {
+   "t": "never mind",
+   "reg": "i",
+   "note": "umgangssprachlich"
+  }
+ ],
+ "u31": [
+  {
+   "t": "never-ending",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "endless",
+   "reg": "n",
+   "note": "allgemeiner"
+  },
+  {
+   "t": "drawn-out",
+   "reg": "n",
+   "note": "in die Länge gezogen"
+  }
+ ],
+ "u32": [
+  {
+   "t": "repudiate",
+   "reg": "f",
+   "note": "förmlich zurückweisen"
+  },
+  {
+   "t": "disown",
+   "reg": "f",
+   "note": "verleugnen, stärker"
+  },
+  {
+   "t": "renounce",
+   "reg": "f",
+   "note": "abschwören, Glaube oder Titel"
+  },
+  {
+   "t": "distance oneself from",
+   "reg": "n",
+   "note": "schwächer: auf Abstand gehen"
+  }
+ ],
+ "u33": [
+  {
+   "t": "imminent",
+   "reg": "f",
+   "note": "unmittelbar bevorstehend, stärker"
+  },
+  {
+   "t": "looming",
+   "reg": "n",
+   "note": "bedrohlich aufziehend"
+  },
+  {
+   "t": "forthcoming",
+   "reg": "f",
+   "note": "bevorstehend, neutral"
+  }
+ ],
+ "u34": [
+  {
+   "t": "recall",
+   "reg": "n",
+   "note": "erinnern an"
+  },
+  {
+   "t": "be reminiscent of",
+   "reg": "f",
+   "note": "erinnern an, ohne Rückgriff"
+  },
+  {
+   "t": "date back to",
+   "reg": "n",
+   "note": "nur zeitlich zurückgehen"
+  }
+ ],
+ "u35": [
+  {
+   "t": "shun",
+   "reg": "f",
+   "note": "meiden, gehoben"
+  },
+  {
+   "t": "forgo",
+   "reg": "f",
+   "note": "auf etwas verzichten"
+  },
+  {
+   "t": "avoid",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "steer clear of",
+   "reg": "i",
+   "note": "einen Bogen machen um"
+  }
+ ],
+ "u36": [
+  {
+   "t": "booming",
+   "reg": "n",
+   "note": "vor allem Wirtschaft"
+  },
+  {
+   "t": "mushrooming",
+   "reg": "n",
+   "note": "pilzartig wachsend"
+  },
+  {
+   "t": "flourishing",
+   "reg": "n",
+   "note": "blühend"
+  }
+ ],
+ "u37": [
+  {
+   "t": "ground-breaking",
+   "reg": "n",
+   "note": "betont das Neue, nicht den späteren Einfluss"
+  },
+  {
+   "t": "pioneering",
+   "reg": "n",
+   "note": "betont die Vorreiterrolle"
+  },
+  {
+   "t": "landmark",
+   "reg": "n",
+   "note": "Meilenstein; nur vor dem Nomen"
+  },
+  {
+   "t": "influential",
+   "reg": "n",
+   "note": "schwächer: einflussreich"
+  }
+ ],
+ "u38": [
+  {
+   "t": "flimsy",
+   "reg": "n",
+   "note": "fadenscheinig, Argument oder Ausrede"
+  },
+  {
+   "t": "shaky",
+   "reg": "i",
+   "note": "wackelig"
+  },
+  {
+   "t": "slender",
+   "reg": "f",
+   "note": "gering, z. B. slender evidence"
+  }
+ ],
+ "u39": [
+  {
+   "t": "postulate",
+   "reg": "f",
+   "note": "stärker: als Grundannahme setzen"
+  },
+  {
+   "t": "hypothesise",
+   "reg": "f",
+   "note": "eine Hypothese aufstellen"
+  },
+  {
+   "t": "advance",
+   "reg": "f",
+   "note": "Argument vorbringen"
+  },
+  {
+   "t": "put forward",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u40": [
+  {
+   "t": "go against",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "conflict with",
+   "reg": "n",
+   "note": "kollidieren mit"
+  },
+  {
+   "t": "fly in the face of",
+   "reg": "i",
+   "note": "sich trotzig hinwegsetzen"
+  }
+ ],
+ "u41": [
+  {
+   "t": "redundant",
+   "reg": "f",
+   "note": "überflüssig, auch Personal"
+  },
+  {
+   "t": "unnecessary",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "needless",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u42": [
+  {
+   "t": "tracts of",
+   "reg": "f",
+   "note": "weite Flächen, meist Land"
+  },
+  {
+   "t": "large parts of",
+   "reg": "n",
+   "note": "auch bildlich"
+  }
+ ],
+ "u43": [
+  {
+   "t": "come home to roost",
+   "reg": "i",
+   "note": "Folgen holen einen ein"
+  },
+  {
+   "t": "catch up with",
+   "reg": "n",
+   "note": "einholen"
+  },
+  {
+   "t": "backfire on",
+   "reg": "n",
+   "note": "nach hinten losgehen, nicht unbedingt später"
+  }
+ ],
+ "u44": [
+  {
+   "t": "be free of",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "be shot of",
+   "reg": "c",
+   "note": "britisch"
+  },
+  {
+   "t": "be quit of",
+   "reg": "d",
+   "note": "veraltend, gehoben"
+  }
+ ],
+ "u45": [
+  {
+   "t": "it occurs to s.o. that",
+   "reg": "n",
+   "note": "fast gleich, weniger scharf"
+  },
+  {
+   "t": "it dawns on s.o. that",
+   "reg": "n",
+   "note": "allmählich klar"
+  },
+  {
+   "t": "it crosses one's mind that",
+   "reg": "n",
+   "note": "kommt kurz in den Sinn"
+  }
+ ],
+ "u46": [
+  {
+   "t": "in s.o.'s place",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u47": [
+  {
+   "t": "customised for",
+   "reg": "n",
+   "note": "angepasst"
+  },
+  {
+   "t": "geared to",
+   "reg": "n",
+   "note": "ausgerichtet auf"
+  },
+  {
+   "t": "designed for",
+   "reg": "n",
+   "note": "entworfen für"
+  }
+ ],
+ "u48": [
+  {
+   "t": "arise from",
+   "reg": "f",
+   "note": "entstehen aus"
+  },
+  {
+   "t": "spring from",
+   "reg": "f",
+   "note": "gehoben: entspringen"
+  },
+  {
+   "t": "be rooted in",
+   "reg": "n",
+   "note": "wurzeln in"
+  }
+ ],
+ "u49": [
+  {
+   "t": "following",
+   "reg": "f",
+   "note": "schlicht: nach"
+  },
+  {
+   "t": "in the aftermath of",
+   "reg": "f",
+   "note": "meist nach einer Katastrophe"
+  },
+  {
+   "t": "as a consequence of",
+   "reg": "f",
+   "note": "betont die Ursache"
+  }
+ ],
+ "u50": [
+  {
+   "t": "consider",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "regard as",
+   "reg": "n",
+   "note": "Konstruktion mit „as“"
+  },
+  {
+   "t": "judge",
+   "reg": "n",
+   "note": "nach Prüfung beurteilen"
+  }
+ ],
+ "u51": [
+  {
+   "t": "all-pervading",
+   "reg": "f",
+   "note": "alles durchdringend"
+  },
+  {
+   "t": "prevalent",
+   "reg": "f",
+   "note": "vorherrschend"
+  },
+  {
+   "t": "widespread",
+   "reg": "n",
+   "note": "weit verbreitet"
+  },
+  {
+   "t": "omnipresent",
+   "reg": "f",
+   "note": "überall zugleich"
+  }
+ ],
+ "u52": [
+  {
+   "t": "hand in hand",
+   "reg": "n",
+   "note": "eng verbunden"
+  },
+  {
+   "t": "in conjunction with",
+   "reg": "f",
+   "note": "in Verbindung mit"
+  },
+  {
+   "t": "jointly",
+   "reg": "f",
+   "note": "gemeinsam, förmlich"
+  },
+  {
+   "t": "side by side",
+   "reg": "n",
+   "note": "nebeneinander, bildlich"
+  }
+ ],
+ "u53": [
+  {
+   "t": "mishmash",
+   "reg": "i",
+   "note": "fast gleich"
+  },
+  {
+   "t": "jumble",
+   "reg": "n",
+   "note": "Durcheinander von Dingen"
+  },
+  {
+   "t": "ragbag",
+   "reg": "i",
+   "note": "britisch; bunte Mischung"
+  },
+  {
+   "t": "patchwork",
+   "reg": "n",
+   "note": "Flickwerk"
+  }
+ ],
+ "u54": [
+  {
+   "t": "bête noire",
+   "reg": "f",
+   "note": "gefürchtet, gehoben"
+  },
+  {
+   "t": "pet hate",
+   "reg": "i",
+   "note": "britisch; was einen besonders stört"
+  },
+  {
+   "t": "pet peeve",
+   "reg": "i",
+   "note": "amerikanisch; fast gleich"
+  },
+  {
+   "t": "thorn in one's side",
+   "reg": "n",
+   "note": "dauernde Plage"
+  }
+ ],
+ "u55": [
+  {
+   "t": "feel in one's bones",
+   "reg": "n",
+   "note": "fast identisch"
+  },
+  {
+   "t": "know in one's gut",
+   "reg": "i",
+   "note": "Bauchgefühl"
+  },
+  {
+   "t": "know in one's heart of hearts",
+   "reg": "n",
+   "note": "tief innen, ungern zugegeben"
+  }
+ ],
+ "u56": [
+  {
+   "t": "touched with",
+   "reg": "f",
+   "note": "gehoben"
+  },
+  {
+   "t": "laced with",
+   "reg": "n",
+   "note": "versetzt, oft mit Ironie"
+  }
+ ],
+ "u57": [
+  {
+   "t": "speed towards",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "race towards",
+   "reg": "n",
+   "note": "wettlaufartig"
+  },
+  {
+   "t": "career towards",
+   "reg": "f",
+   "note": "unkontrolliert rasen"
+  }
+ ],
+ "u58": [
+  {
+   "t": "pernicious",
+   "reg": "f",
+   "note": "schleichend schädlich"
+  },
+  {
+   "t": "insidious",
+   "reg": "f",
+   "note": "heimtückisch, schleichend"
+  },
+  {
+   "t": "destructive",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u60": [
+  {
+   "t": "result from",
+   "reg": "n",
+   "note": "betont die Folge"
+  },
+  {
+   "t": "arise from",
+   "reg": "f",
+   "note": "entstehen aus"
+  },
+  {
+   "t": "originate in",
+   "reg": "n",
+   "note": "seinen Ursprung haben"
+  }
+ ],
+ "u61": [
+  {
+   "t": "dampen expectations",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "lower expectations",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "manage expectations",
+   "reg": "n",
+   "note": "Erwartungen steuern"
+  }
+ ],
+ "u62": [
+  {
+   "t": "fail to reach",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "not measure up to",
+   "reg": "n",
+   "note": "nicht mithalten"
+  },
+  {
+   "t": "come up short",
+   "reg": "i",
+   "note": "amerikanisch"
+  },
+  {
+   "t": "be found wanting",
+   "reg": "f",
+   "note": "für unzureichend befunden"
+  }
+ ],
+ "u63": [
+  {
+   "t": "marginalised",
+   "reg": "n",
+   "note": "an den Rand gedrängt"
+  },
+  {
+   "t": "disempowered",
+   "reg": "f",
+   "note": "entmachtet"
+  }
+ ],
+ "u64": [
+  {
+   "t": "all manner of",
+   "reg": "f",
+   "note": "allerlei, gehoben"
+  },
+  {
+   "t": "every conceivable",
+   "reg": "n",
+   "note": "jede denkbare"
+  },
+  {
+   "t": "everything and anything",
+   "reg": "i",
+   "note": "umgangssprachlich"
+  }
+ ],
+ "u65": [
+  {
+   "t": "unrelenting",
+   "reg": "f",
+   "note": "unerbittlich"
+  },
+  {
+   "t": "unremitting",
+   "reg": "f",
+   "note": "unablässig"
+  },
+  {
+   "t": "incessant",
+   "reg": "f",
+   "note": "unaufhörlich"
+  },
+  {
+   "t": "non-stop",
+   "reg": "i",
+   "note": "ohne Pause"
+  }
+ ],
+ "u66": [
+  {
+   "t": "aspire to",
+   "reg": "f",
+   "note": "anstreben, hoch gesteckt"
+  },
+  {
+   "t": "aim for",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "work towards",
+   "reg": "n",
+   "note": "schrittweise hinarbeiten"
+  }
+ ],
+ "u67": [
+  {
+   "t": "assume",
+   "reg": "f",
+   "note": "Aussehen oder Charakter annehmen"
+  },
+  {
+   "t": "acquire",
+   "reg": "f",
+   "note": "erwerben, entwickeln"
+  }
+ ],
+ "u68": [
+  {
+   "t": "champion",
+   "reg": "n",
+   "note": "sich einsetzen für"
+  },
+  {
+   "t": "espouse",
+   "reg": "f",
+   "note": "sich zu eigen machen"
+  },
+  {
+   "t": "back",
+   "reg": "n",
+   "note": "unterstützen"
+  }
+ ],
+ "u69": [
+  {
+   "t": "write off as",
+   "reg": "n",
+   "note": "abschreiben als"
+  },
+  {
+   "t": "brush aside",
+   "reg": "n",
+   "note": "wegwischen"
+  }
+ ],
+ "u70": [
+  {
+   "t": "exploit",
+   "reg": "n",
+   "note": "ausnutzen"
+  },
+  {
+   "t": "prey on",
+   "reg": "n",
+   "note": "stärker, moralisch verwerflich"
+  },
+  {
+   "t": "capitalise on",
+   "reg": "f",
+   "note": "Kapital schlagen aus"
+  }
+ ],
+ "u71": [
+  {
+   "t": "key message",
+   "reg": "n",
+   "note": "wichtigste Aussage"
+  },
+  {
+   "t": "gist",
+   "reg": "n",
+   "note": "Hauptinhalt"
+  },
+  {
+   "t": "bottom line",
+   "reg": "i",
+   "note": "Fazit"
+  }
+ ],
+ "u72": [
+  {
+   "t": "invent a term",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "introduce a term",
+   "reg": "n",
+   "note": "einführen"
+  }
+ ],
+ "u73": [
+  {
+   "t": "lasting",
+   "reg": "n",
+   "note": "bleibend"
+  },
+  {
+   "t": "long-lasting",
+   "reg": "n",
+   "note": "lange anhaltend"
+  },
+  {
+   "t": "abiding",
+   "reg": "f",
+   "note": "beständig, gehoben"
+  }
+ ],
+ "u74": [
+  {
+   "t": "take over from",
+   "reg": "n",
+   "note": "ablösen, übernehmen"
+  },
+  {
+   "t": "step into s.o.'s shoes",
+   "reg": "i",
+   "note": "in jds Fußstapfen treten"
+  },
+  {
+   "t": "come after",
+   "reg": "n",
+   "note": "folgen"
+  }
+ ],
+ "u76": [
+  {
+   "t": "stamp out",
+   "reg": "n",
+   "note": "Krankheit oder Missstand ausmerzen"
+  },
+  {
+   "t": "root out",
+   "reg": "n",
+   "note": "aufspüren und ausrotten"
+  },
+  {
+   "t": "wipe out",
+   "reg": "n",
+   "note": "auslöschen"
+  },
+  {
+   "t": "eliminate",
+   "reg": "f",
+   "note": "förmlich beseitigen"
+  }
+ ],
+ "u77": [
+  {
+   "t": "plight",
+   "reg": "f",
+   "note": "Notlage, bedauernswert"
+  },
+  {
+   "t": "quandary",
+   "reg": "f",
+   "note": "Zwickmühle, unentschlossen"
+  },
+  {
+   "t": "fix",
+   "reg": "i",
+   "note": "Klemme"
+  },
+  {
+   "t": "pickle",
+   "reg": "i",
+   "note": "britisch; Patsche"
+  }
+ ],
+ "u78": [
+  {
+   "t": "fitting",
+   "reg": "n",
+   "note": "passend"
+  },
+  {
+   "t": "felicitous",
+   "reg": "f",
+   "note": "gehoben treffend"
+  },
+  {
+   "t": "well-chosen",
+   "reg": "n",
+   "note": "gut gewählt"
+  }
+ ],
+ "u80": [
+  {
+   "t": "endorse",
+   "reg": "f",
+   "note": "billigen, unterschreiben"
+  },
+  {
+   "t": "concur with",
+   "reg": "f",
+   "note": "zustimmen"
+  },
+  {
+   "t": "go along with",
+   "reg": "i",
+   "note": "mitgehen"
+  }
+ ],
+ "u81": [
+  {
+   "t": "contribute to",
+   "reg": "f",
+   "note": "beitragen zu"
+  },
+  {
+   "t": "lead to",
+   "reg": "n",
+   "note": "führen zu, schwächer"
+  }
+ ],
+ "u82": [
+  {
+   "t": "be forced upon",
+   "reg": "n",
+   "note": "aufgezwungen werden"
+  },
+  {
+   "t": "be saddled with",
+   "reg": "n",
+   "note": "aufgehalst bekommen"
+  },
+  {
+   "t": "be landed with",
+   "reg": "i",
+   "note": "britisch; aufgehalst bekommen"
+  },
+  {
+   "t": "have sth. foisted on one",
+   "reg": "f",
+   "note": "aufgedrängt, oft mit Täuschung"
+  }
+ ],
+ "u85": [
+  {
+   "t": "unpredictable",
+   "reg": "n",
+   "note": "nicht vorhersagbar, auch Verhalten"
+  },
+  {
+   "t": "unanticipated",
+   "reg": "f",
+   "note": "fast gleich, förmlich"
+  }
+ ],
+ "u86": [
+  {
+   "t": "erode",
+   "reg": "f",
+   "note": "aushöhlen"
+  },
+  {
+   "t": "deplete",
+   "reg": "f",
+   "note": "Vorräte erschöpfen"
+  },
+  {
+   "t": "cut into",
+   "reg": "n",
+   "note": "kürzen, Zeit oder Budget"
+  }
+ ],
+ "u87": [
+  {
+   "t": "summon up",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "muster up",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "screw up",
+   "reg": "i",
+   "note": "sich zusammenreißen"
+  }
+ ],
+ "u88": [
+  {
+   "t": "boundless",
+   "reg": "f",
+   "note": "grenzenlos"
+  },
+  {
+   "t": "incalculable",
+   "reg": "f",
+   "note": "nicht berechenbar"
+  },
+  {
+   "t": "inestimable",
+   "reg": "f",
+   "note": "unschätzbar"
+  }
+ ],
+ "u89": [
+  {
+   "t": "restrained",
+   "reg": "n",
+   "note": "zurückhaltend"
+  },
+  {
+   "t": "considered",
+   "reg": "n",
+   "note": "wohlüberlegt"
+  }
+ ],
+ "u90": [
+  {
+   "t": "in effect",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "in practice",
+   "reg": "n",
+   "note": "in der Praxis"
+  },
+  {
+   "t": "in essence",
+   "reg": "f",
+   "note": "im Kern"
+  }
+ ],
+ "u91": [
+  {
+   "t": "come from",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "arise from",
+   "reg": "f",
+   "note": "entstehen aus"
+  }
+ ],
+ "u92": [
+  {
+   "t": "pardon me",
+   "reg": "f",
+   "note": "förmlich, amerikanisch"
+  },
+  {
+   "t": "sorry?",
+   "reg": "n",
+   "note": "schlicht „wie bitte?“"
+  },
+  {
+   "t": "come again?",
+   "reg": "i",
+   "note": "salopp"
+  }
+ ],
+ "u93": [
+  {
+   "t": "effective immediately",
+   "reg": "f",
+   "note": "nachgestellt, amtlich"
+  },
+  {
+   "t": "as of now",
+   "reg": "n",
+   "note": "ab sofort, weniger amtlich"
+  },
+  {
+   "t": "forthwith",
+   "reg": "d",
+   "note": "veraltend, juristisch"
+  }
+ ],
+ "u94": [
+  {
+   "t": "send away for",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "write off for",
+   "reg": "n",
+   "note": "britisch; schriftlich bestellen"
+  }
+ ],
+ "u95": [
+  {
+   "t": "peter out",
+   "reg": "n",
+   "note": "langsam abebben"
+  },
+  {
+   "t": "tail off",
+   "reg": "n",
+   "note": "nachlassen"
+  },
+  {
+   "t": "come to nothing",
+   "reg": "n",
+   "note": "Plan scheitert"
+  },
+  {
+   "t": "run out of steam",
+   "reg": "i",
+   "note": "die Puste geht aus"
+  }
+ ],
+ "u96": [
+  {
+   "t": "set s.o. at ease",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "reassure",
+   "reg": "n",
+   "note": "beruhigen, bei Sorge"
+  },
+  {
+   "t": "make s.o. feel at home",
+   "reg": "n",
+   "note": "willkommen fühlen lassen"
+  }
+ ],
+ "u97": [
+  {
+   "t": "in theory",
+   "reg": "n",
+   "note": "oft mit Gegensatz „aber in der Praxis“"
+  }
+ ],
+ "u99": [
+  {
+   "t": "strictly speaking",
+   "reg": "n",
+   "note": "streng genommen"
+  },
+  {
+   "t": "technically",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "to be exact",
+   "reg": "n",
+   "note": "genauer gesagt"
+  }
+ ],
+ "u101": [
+  {
+   "t": "frostily",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "coldly",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "coolly",
+   "reg": "n",
+   "note": "schwächer: kühl, distanziert"
+  }
+ ],
+ "u102": [
+  {
+   "t": "the cherry on top",
+   "reg": "i",
+   "note": "fast gleich, bildlich"
+  },
+  {
+   "t": "the crowning glory",
+   "reg": "f",
+   "note": "Krönung, gehoben"
+  }
+ ],
+ "u103": [
+  {
+   "t": "except for",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "apart from",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "bar",
+   "reg": "f",
+   "note": "britisch, kurz: all bar one"
+  }
+ ],
+ "u104": [
+  {
+   "t": "despite",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "in spite of",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "regardless of",
+   "reg": "n",
+   "note": "unabhängig davon"
+  }
+ ],
+ "u105": [
+  {
+   "t": "although",
+   "reg": "n",
+   "note": "mit eigenem Nebensatz statt Einschub"
+  },
+  {
+   "t": "though",
+   "reg": "i",
+   "note": "schlichter, auch nachgestellt"
+  }
+ ],
+ "u106": [
+  {
+   "t": "to all intents and purposes",
+   "reg": "n",
+   "note": "Variante, gleiche Bedeutung"
+  },
+  {
+   "t": "in effect",
+   "reg": "n",
+   "note": "tatsächlich"
+  },
+  {
+   "t": "practically",
+   "reg": "i",
+   "note": "praktisch"
+  }
+ ],
+ "u107": [
+  {
+   "t": "be dwarfed by",
+   "reg": "n",
+   "note": "winzig wirken neben"
+  },
+  {
+   "t": "be overshadowed by",
+   "reg": "n",
+   "note": "in den Schatten gestellt werden"
+  },
+  {
+   "t": "fade into insignificance",
+   "reg": "f",
+   "note": "unbedeutend wirken"
+  },
+  {
+   "t": "not hold a candle to",
+   "reg": "i",
+   "note": "nicht annähernd mithalten"
+  }
+ ],
+ "u108": [
+  {
+   "t": "contrast sharply with",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "be a far cry from",
+   "reg": "i",
+   "note": "weit entfernt sein von"
+  }
+ ],
+ "u109": [
+  {
+   "t": "thin on the ground",
+   "reg": "i",
+   "note": "britisch; spärlich"
+  },
+  {
+   "t": "scarce",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "sparse",
+   "reg": "f",
+   "note": "dünn, spärlich"
+  }
+ ],
+ "u110": [
+  {
+   "t": "all things considered",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "on the whole",
+   "reg": "n",
+   "note": "im Großen und Ganzen"
+  },
+  {
+   "t": "all in all",
+   "reg": "i",
+   "note": "umgangssprachlich"
+  },
+  {
+   "t": "overall",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u111": [
+  {
+   "t": "ramifications",
+   "reg": "f",
+   "note": "verzweigte, oft unerwartete Folgen"
+  },
+  {
+   "t": "consequences",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "fallout",
+   "reg": "i",
+   "note": "Nachwirkungen, oft nach Skandal"
+  }
+ ],
+ "u112": [
+  {
+   "t": "trigger",
+   "reg": "n",
+   "note": "Auslöser"
+  },
+  {
+   "t": "spark",
+   "reg": "i",
+   "note": "Funke, plötzlicher Anlass"
+  },
+  {
+   "t": "stimulus",
+   "reg": "f",
+   "note": "Anreiz"
+  }
+ ],
+ "u113": [
+  {
+   "t": "wield influence",
+   "reg": "f",
+   "note": "Einfluss mit Macht ausüben"
+  },
+  {
+   "t": "hold sway over",
+   "reg": "f",
+   "note": "herrschen über"
+  },
+  {
+   "t": "have a profound impact on",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u114": [
+  {
+   "t": "have an adverse effect on",
+   "reg": "f",
+   "note": "förmlich, fast gleich"
+  },
+  {
+   "t": "be harmful to",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "impair",
+   "reg": "f",
+   "note": "beeinträchtigen"
+  }
+ ],
+ "u115": [
+  {
+   "t": "the heart of the matter",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "the nub of the matter",
+   "reg": "f",
+   "note": "britisch, gehoben"
+  },
+  {
+   "t": "the essence of the matter",
+   "reg": "f",
+   "note": "gehoben"
+  }
+ ],
+ "u116": [
+  {
+   "t": "a prime example",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "a textbook example",
+   "reg": "i",
+   "note": "Paradebeispiel"
+  },
+  {
+   "t": "a classic example",
+   "reg": "n",
+   "note": "typisches Beispiel"
+  }
+ ],
+ "u117": [
+  {
+   "t": "a mixed blessing",
+   "reg": "n",
+   "note": "schwächer: Vor- und Nachteile"
+  },
+  {
+   "t": "cut both ways",
+   "reg": "i",
+   "note": "als Verb: hat zwei Seiten"
+  }
+ ],
+ "u118": [
+  {
+   "t": "second to none",
+   "reg": "n",
+   "note": "unübertroffen"
+  },
+  {
+   "t": "peerless",
+   "reg": "f",
+   "note": "unvergleichlich"
+  },
+  {
+   "t": "unrivalled",
+   "reg": "f",
+   "note": "ohne Konkurrenz"
+  }
+ ],
+ "u119": [
+  {
+   "t": "on the whole",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "for the most part",
+   "reg": "n",
+   "note": "größtenteils"
+  },
+  {
+   "t": "broadly speaking",
+   "reg": "n",
+   "note": "grob gesagt"
+  }
+ ],
+ "u120": [
+  {
+   "t": "without more ado",
+   "reg": "n",
+   "note": "Variante, gleiche Bedeutung"
+  },
+  {
+   "t": "without further delay",
+   "reg": "f",
+   "note": "ohne Verzögerung, nicht „ohne Umschweife“"
+  }
+ ],
+ "u121": [
+  {
+   "t": "implausible",
+   "reg": "n",
+   "note": "unglaubwürdig"
+  },
+  {
+   "t": "improbable",
+   "reg": "f",
+   "note": "unwahrscheinlich"
+  },
+  {
+   "t": "contrived",
+   "reg": "f",
+   "note": "gekünstelt"
+  }
+ ],
+ "u122": [
+  {
+   "t": "go out of one's head",
+   "reg": "i",
+   "note": "aus dem Kopf gehen"
+  }
+ ],
+ "u123": [
+  {
+   "t": "be of one mind",
+   "reg": "f",
+   "note": "gleicher Meinung sein"
+  },
+  {
+   "t": "be on the same page",
+   "reg": "i",
+   "note": "gleiches Verständnis haben"
+  }
+ ],
+ "u124": [
+  {
+   "t": "I disagree",
+   "reg": "n",
+   "note": "direkter, schärfer"
+  },
+  {
+   "t": "I'm afraid I disagree",
+   "reg": "f",
+   "note": "höflich"
+  },
+  {
+   "t": "I take issue with that",
+   "reg": "f",
+   "note": "förmlich: ich widerspreche"
+  }
+ ],
+ "u125": [
+  {
+   "t": "very rarely",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "hardly ever",
+   "reg": "i",
+   "note": "umgangssprachlich"
+  }
+ ],
+ "u126": [
+  {
+   "t": "be occupied",
+   "reg": "f",
+   "note": "förmlich"
+  },
+  {
+   "t": "be snowed under",
+   "reg": "i",
+   "note": "mit Arbeit überhäuft"
+  },
+  {
+   "t": "be engaged",
+   "reg": "f",
+   "note": "britisch; beschäftigt"
+  }
+ ],
+ "u127": [
+  {
+   "t": "explain",
+   "reg": "n",
+   "note": "nur „erklären“"
+  },
+  {
+   "t": "constitute",
+   "reg": "f",
+   "note": "nur „ausmachen, bilden“"
+  },
+  {
+   "t": "make up",
+   "reg": "n",
+   "note": "nur Anteil"
+  }
+ ],
+ "u128": [
+  {
+   "t": "as a rule",
+   "reg": "n",
+   "note": "in der Regel"
+  },
+  {
+   "t": "in most cases",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "usually",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u129": [
+  {
+   "t": "at the other extreme",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "at the opposite end of the scale",
+   "reg": "n",
+   "note": "Variante"
+  }
+ ],
+ "u130": [
+  {
+   "t": "with the proviso that",
+   "reg": "f",
+   "note": "stärker: Bedingung"
+  },
+  {
+   "t": "on the understanding that",
+   "reg": "f",
+   "note": "unter der Voraussetzung"
+  },
+  {
+   "t": "with the reservation that",
+   "reg": "f",
+   "note": "Vorbehalt"
+  }
+ ],
+ "u131": [
+  {
+   "t": "keep away from",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "give s.o. a wide berth",
+   "reg": "n",
+   "note": "britisch; weiten Bogen machen"
+  },
+  {
+   "t": "avoid",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u132": [
+  {
+   "t": "as soon as possible",
+   "reg": "n",
+   "note": "drängender"
+  },
+  {
+   "t": "as soon as you are able",
+   "reg": "f",
+   "note": "höflich"
+  },
+  {
+   "t": "when you get a chance",
+   "reg": "i",
+   "note": "ohne Dringlichkeit"
+  }
+ ],
+ "u133": [
+  {
+   "t": "on the basis that",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "in view of the fact that",
+   "reg": "f",
+   "note": "angesichts dessen, dass"
+  },
+  {
+   "t": "given that",
+   "reg": "n",
+   "note": "angesichts dessen, dass"
+  }
+ ],
+ "u134": [
+  {
+   "t": "be certain to",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "be sure to",
+   "reg": "n",
+   "note": "bestimmt"
+  },
+  {
+   "t": "be destined to",
+   "reg": "f",
+   "note": "vom Schicksal bestimmt"
+  }
+ ],
+ "u135": [
+  {
+   "t": "to say nothing of",
+   "reg": "f",
+   "note": "gehoben"
+  },
+  {
+   "t": "not forgetting",
+   "reg": "n",
+   "note": "britisch; nicht zu vergessen"
+  },
+  {
+   "t": "let alone",
+   "reg": "n",
+   "note": "nur nach Verneinung"
+  }
+ ],
+ "u150": [
+  {
+   "t": "shortage",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "dearth",
+   "reg": "f",
+   "note": "gehoben"
+  },
+  {
+   "t": "paucity",
+   "reg": "f",
+   "note": "geringe Menge, gehoben"
+  }
+ ],
+ "u151": [
+  {
+   "t": "in the same way",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "by the same logic",
+   "reg": "n",
+   "note": "betont die Logik"
+  },
+  {
+   "t": "likewise",
+   "reg": "f",
+   "note": "gleichermaßen"
+  }
+ ],
+ "u152": [
+  {
+   "t": "ultimately",
+   "reg": "f",
+   "note": "letztlich"
+  },
+  {
+   "t": "at the end of the day",
+   "reg": "i",
+   "note": "umgangssprachlich"
+  },
+  {
+   "t": "when all is said and done",
+   "reg": "n",
+   "note": "alles gesagt und getan"
+  }
+ ],
+ "u153": [
+  {
+   "t": "instead of",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "in place of",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u154": [
+  {
+   "t": "so to speak",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "in a manner of speaking",
+   "reg": "f",
+   "note": "gewissermaßen, gehoben"
+  },
+  {
+   "t": "if you like",
+   "reg": "i",
+   "note": "wenn man so will"
+  }
+ ],
+ "u155": [
+  {
+   "t": "to be honest",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "frankly",
+   "reg": "n",
+   "note": "offen gesagt"
+  },
+  {
+   "t": "to be frank",
+   "reg": "n",
+   "note": "offen gesagt"
+  }
+ ],
+ "u156": [
+  {
+   "t": "touch on",
+   "reg": "n",
+   "note": "kurz berühren"
+  },
+  {
+   "t": "refer in passing to",
+   "reg": "f",
+   "note": "förmlich"
+  },
+  {
+   "t": "allude to",
+   "reg": "f",
+   "note": "indirekt andeuten"
+  }
+ ],
+ "u157": [
+  {
+   "t": "regarding",
+   "reg": "f",
+   "note": "förmlich"
+  },
+  {
+   "t": "concerning",
+   "reg": "f",
+   "note": "förmlich"
+  },
+  {
+   "t": "as regards",
+   "reg": "f",
+   "note": "britisch"
+  },
+  {
+   "t": "when it comes to",
+   "reg": "i",
+   "note": "was … angeht"
+  }
+ ],
+ "u158": [
+  {
+   "t": "relate to",
+   "reg": "n",
+   "note": "sich beziehen auf"
+  },
+  {
+   "t": "concern",
+   "reg": "n",
+   "note": "betreffen"
+  },
+  {
+   "t": "bear on",
+   "reg": "f",
+   "note": "Bezug haben, Einfluss haben"
+  }
+ ],
+ "u159": [
+  {
+   "t": "get things going",
+   "reg": "i",
+   "note": "in Gang bringen"
+  },
+  {
+   "t": "set the wheels in motion",
+   "reg": "n",
+   "note": "einen Prozess anstoßen"
+  },
+  {
+   "t": "kick things off",
+   "reg": "i",
+   "note": "Veranstaltung beginnen"
+  }
+ ],
+ "u160": [
+  {
+   "t": "click",
+   "reg": "i",
+   "note": "sich auf Anhieb verstehen"
+  },
+  {
+   "t": "be on the same page",
+   "reg": "i",
+   "note": "gleiches Verständnis"
+  },
+  {
+   "t": "hit it off",
+   "reg": "i",
+   "note": "sich beim Kennenlernen gut verstehen"
+  }
+ ],
+ "u161": [
+  {
+   "t": "go off on a tangent",
+   "reg": "i",
+   "note": "vom Thema abschweifen"
+  },
+  {
+   "t": "digress",
+   "reg": "f",
+   "note": "abschweifen, meist in Rede"
+  },
+  {
+   "t": "get distracted",
+   "reg": "n",
+   "note": "abgelenkt werden"
+  }
+ ],
+ "u162": [
+  {
+   "t": "keep s.o. posted",
+   "reg": "i",
+   "note": "auf dem Laufenden halten"
+  },
+  {
+   "t": "keep s.o. up to date on",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "keep s.o. in the picture",
+   "reg": "i",
+   "note": "britisch; auf dem Laufenden halten"
+  }
+ ],
+ "u163": [
+  {
+   "t": "inform",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "notify",
+   "reg": "f",
+   "note": "offiziell benachrichtigen"
+  },
+  {
+   "t": "brief",
+   "reg": "n",
+   "note": "einweisen"
+  }
+ ],
+ "u164": [
+  {
+   "t": "keep s.o. posted",
+   "reg": "i",
+   "note": "fast gleich"
+  },
+  {
+   "t": "keep s.o. informed",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "keep s.o. up to speed",
+   "reg": "i",
+   "note": "auf den neuesten Stand bringen"
+  }
+ ],
+ "u165": [
+  {
+   "t": "a tip-off",
+   "reg": "i",
+   "note": "vertraulicher Hinweis, oft Warnung"
+  },
+  {
+   "t": "advance notice",
+   "reg": "f",
+   "note": "förmliche Vorankündigung"
+  }
+ ],
+ "u166": [
+  {
+   "t": "suggestible",
+   "reg": "f",
+   "note": "leicht zu beeinflussen"
+  },
+  {
+   "t": "easily influenced",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "malleable",
+   "reg": "f",
+   "note": "formbar"
+  }
+ ],
+ "u167": [
+  {
+   "t": "smug",
+   "reg": "n",
+   "note": "abwertend: selbstgefällig"
+  },
+  {
+   "t": "complacent",
+   "reg": "f",
+   "note": "selbstzufrieden und nachlässig"
+  },
+  {
+   "t": "pleased with oneself",
+   "reg": "i",
+   "note": "mit sich zufrieden"
+  }
+ ],
+ "u168": [
+  {
+   "t": "inadequate",
+   "reg": "n",
+   "note": "unzureichend"
+  },
+  {
+   "t": "substandard",
+   "reg": "n",
+   "note": "unter dem Standard"
+  },
+  {
+   "t": "below par",
+   "reg": "i",
+   "note": "unter Niveau"
+  }
+ ],
+ "u169": [
+  {
+   "t": "discontent",
+   "reg": "f",
+   "note": "gehoben"
+  },
+  {
+   "t": "displeasure",
+   "reg": "f",
+   "note": "Missfallen"
+  },
+  {
+   "t": "unhappiness",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u170": [
+  {
+   "t": "on a whim",
+   "reg": "i",
+   "note": "aus einer Laune heraus"
+  },
+  {
+   "t": "on the spur of the moment",
+   "reg": "i",
+   "note": "ganz spontan"
+  },
+  {
+   "t": "impulsively",
+   "reg": "n",
+   "note": "schlichter"
+  }
+ ],
+ "u171": [
+  {
+   "t": "brand s.o.",
+   "reg": "n",
+   "note": "abstempeln, meist negativ"
+  },
+  {
+   "t": "pigeonhole",
+   "reg": "n",
+   "note": "in eine Schublade stecken"
+  },
+  {
+   "t": "stigmatise",
+   "reg": "f",
+   "note": "brandmarken"
+  }
+ ],
+ "u172": [
+  {
+   "t": "occur to",
+   "reg": "n",
+   "note": "einfallen, flüchtiger"
+  },
+  {
+   "t": "strike",
+   "reg": "n",
+   "note": "plötzlich auffallen"
+  }
+ ],
+ "u173": [
+  {
+   "t": "susceptible to",
+   "reg": "f",
+   "note": "empfänglich, anfällig"
+  },
+  {
+   "t": "liable to",
+   "reg": "n",
+   "note": "neigen zu, Risiko"
+  },
+  {
+   "t": "predisposed to",
+   "reg": "f",
+   "note": "veranlagt"
+  }
+ ],
+ "u174": [
+  {
+   "t": "take offence at",
+   "reg": "n",
+   "note": "beleidigt sein über"
+  },
+  {
+   "t": "object to",
+   "reg": "n",
+   "note": "Einwände haben"
+  },
+  {
+   "t": "resent",
+   "reg": "f",
+   "note": "übelnehmen"
+  }
+ ],
+ "u175": [
+  {
+   "t": "set a limit",
+   "reg": "n",
+   "note": "Grenze setzen"
+  }
+ ],
+ "u176": [
+  {
+   "t": "have little hope of",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "hardly expect",
+   "reg": "n",
+   "note": "kaum erwarten"
+  },
+  {
+   "t": "have scant hope of",
+   "reg": "f",
+   "note": "gehoben"
+  }
+ ],
+ "u177": [
+  {
+   "t": "have no plans to",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "not be about to",
+   "reg": "i",
+   "note": "nicht im Traum daran denken"
+  },
+  {
+   "t": "have no wish to",
+   "reg": "f",
+   "note": "förmlich"
+  }
+ ],
+ "u178": [
+  {
+   "t": "a fortune",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "a small fortune",
+   "reg": "n",
+   "note": "ein kleines Vermögen"
+  },
+  {
+   "t": "an arm and a leg",
+   "reg": "i",
+   "note": "etwas kostet ein Vermögen"
+  }
+ ],
+ "u179": [
+  {
+   "t": "take second place",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "play second fiddle",
+   "reg": "i",
+   "note": "abwertender: zweite Geige spielen"
+  },
+  {
+   "t": "recede into the background",
+   "reg": "f",
+   "note": "in den Hintergrund treten"
+  }
+ ],
+ "u180": [
+  {
+   "t": "tiny amounts",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "minute quantities",
+   "reg": "f",
+   "note": "winzige Mengen, wissenschaftlich"
+  },
+  {
+   "t": "negligible amounts",
+   "reg": "f",
+   "note": "vernachlässigbare Mengen"
+  }
+ ],
+ "u181": [
+  {
+   "t": "produce",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "engender",
+   "reg": "f",
+   "note": "meist Gefühle oder Zustände"
+  },
+  {
+   "t": "generate",
+   "reg": "f",
+   "note": "erzeugen"
+  }
+ ],
+ "u182": [
+  {
+   "t": "evoke",
+   "reg": "f",
+   "note": "Gefühle, Erinnerungen"
+  },
+  {
+   "t": "call to mind",
+   "reg": "n",
+   "note": "ins Gedächtnis rufen"
+  },
+  {
+   "t": "bring to mind",
+   "reg": "n",
+   "note": "ins Gedächtnis rufen"
+  }
+ ],
+ "u183": [
+  {
+   "t": "keep up a front",
+   "reg": "n",
+   "note": "Fassade wahren"
+  },
+  {
+   "t": "maintain a façade",
+   "reg": "f",
+   "note": "förmlich"
+  },
+  {
+   "t": "put on a brave face",
+   "reg": "n",
+   "note": "gute Miene machen"
+  }
+ ],
+ "u184": [
+  {
+   "t": "hit-or-miss",
+   "reg": "n",
+   "note": "fast identisch"
+  },
+  {
+   "t": "haphazard",
+   "reg": "n",
+   "note": "planlos"
+  },
+  {
+   "t": "patchy",
+   "reg": "i",
+   "note": "uneinheitlich"
+  }
+ ],
+ "u185": [
+  {
+   "t": "assess",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "evaluate",
+   "reg": "f",
+   "note": "förmlich bewerten"
+  },
+  {
+   "t": "size up",
+   "reg": "i",
+   "note": "einschätzen"
+  }
+ ],
+ "u186": [
+  {
+   "t": "main",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "chief",
+   "reg": "n",
+   "note": "oberste"
+  },
+  {
+   "t": "primary",
+   "reg": "f",
+   "note": "vorrangig"
+  },
+  {
+   "t": "foremost",
+   "reg": "f",
+   "note": "an erster Stelle"
+  }
+ ],
+ "u187": [
+  {
+   "t": "compete for",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "vie for",
+   "reg": "f",
+   "note": "wetteifern, stärker"
+  },
+  {
+   "t": "jockey for",
+   "reg": "i",
+   "note": "um eine Position ringen"
+  }
+ ],
+ "u188": [
+  {
+   "t": "in demand",
+   "reg": "n",
+   "note": "gefragt"
+  },
+  {
+   "t": "coveted",
+   "reg": "f",
+   "note": "begehrt, hoch geschätzt"
+  },
+  {
+   "t": "highly prized",
+   "reg": "n",
+   "note": "hoch geschätzt"
+  }
+ ],
+ "u189": [
+  {
+   "t": "said to be",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "rumoured to be",
+   "reg": "n",
+   "note": "Gerücht"
+  },
+  {
+   "t": "supposed",
+   "reg": "n",
+   "note": "vermeintlich"
+  }
+ ],
+ "u190": [
+  {
+   "t": "mull over",
+   "reg": "n",
+   "note": "ruhig überlegen"
+  },
+  {
+   "t": "reflect on",
+   "reg": "f",
+   "note": "nachdenken über"
+  },
+  {
+   "t": "contemplate",
+   "reg": "f",
+   "note": "betrachten, erwägen"
+  }
+ ],
+ "u191": [
+  {
+   "t": "as per",
+   "reg": "f",
+   "note": "Geschäftssprache: as per instructions"
+  }
+ ],
+ "u192": [
+  {
+   "t": "at the very least",
+   "reg": "n",
+   "note": "stärker"
+  },
+  {
+   "t": "if nothing else",
+   "reg": "n",
+   "note": "zumindest als Trost"
+  }
+ ],
+ "u193": [
+  {
+   "t": "joined at the hip",
+   "reg": "i",
+   "note": "nur Menschen"
+  },
+  {
+   "t": "thick as thieves",
+   "reg": "i",
+   "note": "eng befreundet"
+  },
+  {
+   "t": "inextricable",
+   "reg": "f",
+   "note": "untrennbar verbunden, Dinge"
+  }
+ ],
+ "u194": [
+  {
+   "t": "confidentiality",
+   "reg": "f",
+   "note": "Vertraulichkeit"
+  },
+  {
+   "t": "discretion",
+   "reg": "f",
+   "note": "Verschwiegenheit"
+  }
+ ],
+ "u195": [
+  {
+   "t": "strengthen",
+   "reg": "n",
+   "note": "schlichter"
+  },
+  {
+   "t": "bolster",
+   "reg": "n",
+   "note": "stützen"
+  },
+  {
+   "t": "buttress",
+   "reg": "f",
+   "note": "untermauern"
+  },
+  {
+   "t": "underpin",
+   "reg": "f",
+   "note": "stützen, Grundlage geben"
+  }
+ ],
+ "u196": [
+  {
+   "t": "ageless",
+   "reg": "n",
+   "note": "alterslos"
+  },
+  {
+   "t": "eternal",
+   "reg": "n",
+   "note": "ewig"
+  },
+  {
+   "t": "classic",
+   "reg": "n",
+   "note": "zeitlos im Stil"
+  }
+ ],
+ "u197": [
+  {
+   "t": "hypothetical",
+   "reg": "n",
+   "note": "nur angenommen"
+  },
+  {
+   "t": "abstract",
+   "reg": "n",
+   "note": "abstrakt"
+  },
+  {
+   "t": "academic",
+   "reg": "n",
+   "note": "nur theoretisch, ohne praktische Bedeutung"
+  }
+ ],
+ "u198": [
+  {
+   "t": "sworn to silence",
+   "reg": "n",
+   "note": "fast gleich"
+  },
+  {
+   "t": "bound by confidentiality",
+   "reg": "f",
+   "note": "förmlich, rechtlich"
+  }
+ ],
+ "u199": [
+  {
+   "t": "get behind",
+   "reg": "i",
+   "note": "sich dahinterstellen"
+  },
+  {
+   "t": "unite behind",
+   "reg": "n",
+   "note": "gemeinsam unterstützen"
+  },
+  {
+   "t": "throw one's weight behind",
+   "reg": "n",
+   "note": "mit Einfluss unterstützen"
+  }
+ ],
+ "u200": [
+  {
+   "t": "be excused from",
+   "reg": "n",
+   "note": "von einer Pflicht befreit"
+  },
+  {
+   "t": "be spared",
+   "reg": "n",
+   "note": "verschont bleiben"
+  },
+  {
+   "t": "be immune from",
+   "reg": "f",
+   "note": "unantastbar sein"
+  }
+ ]
+}
