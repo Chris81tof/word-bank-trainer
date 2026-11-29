@@ -3,7 +3,7 @@ import { esc } from "../core/dom.js";
 import { cue } from "../core/modes.js";
 import { key, variantsOf } from "../core/match.js";
 import { termTarget, termOptions } from "../core/hints.js";
-import { progressHtml, chip, sentenceHtml, answerRow, bindAnswer, expectedHtml, nextBtn, hintState, hintHtml, bindHint } from "./common.js";
+import { progressHtml, chip, sentenceHtml, answerRow, bindAnswer, expectedHtml, nextBtn, hintState, hintHtml, bindHint, synHtml } from "./common.js";
 
 // Vergleich ohne to, sth., s.o. usw.; ein Zusatz nach der Wendung ist erlaubt.
 export function termOk(c, given) {
@@ -22,7 +22,7 @@ export function render(box, c, s) {
   else {
     h += expectedHtml(s, c.term) +
       (c.sentence ? `<p class="sentence">${sentenceHtml(c.sentence, c.answer)}</p>` : "") +
-      (c.note ? `<p class="note">${esc(c.note)}</p>` : "") + nextBtn();
+      (c.note ? `<p class="note">${esc(c.note)}</p>` : "") + synHtml(c) + nextBtn();
   }
   box.innerHTML = h + "</div>";
   bindAnswer(box, s, (given) => ({ ok: termOk(c, given), given: given.trim() }));

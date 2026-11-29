@@ -3,7 +3,7 @@ import { esc } from "../core/dom.js";
 import { cue } from "../core/modes.js";
 import { norm, usesExpr } from "../core/match.js";
 import { termTarget, termOptions } from "../core/hints.js";
-import { progressHtml, chip, sentenceHtml, gradeBtns, bindGrade, bindNext, nextBtn, checkLine, hintState, hintHtml, bindHint } from "./common.js";
+import { progressHtml, chip, sentenceHtml, gradeBtns, bindGrade, bindNext, nextBtn, checkLine, hintState, hintHtml, bindHint, synHtml } from "./common.js";
 
 export function render(box, c, s) {
   if (!s.ui || s.ui.id !== c.id) s.ui = { id: c.id, stage: "write", text: "" };
@@ -21,7 +21,7 @@ export function render(box, c, s) {
       checkLine(found, "Ausdruck " + (found ? "erkannt." : "nicht erkannt. Prüfe Form und Wortlaut, auch eine Synonymwendung kann in Ordnung sein.")) +
       (norm(s.ui.text) === norm(c.plain) ? checkLine(false, "Der Satz ist unverändert.") : "") +
       `<p class="prompt">Mustersatz:</p><p class="sentence">${sentenceHtml(c.sentence, c.answer)}</p>` +
-      (c.note ? `<p class="note">${esc(c.note)}</p>` : "") +
+      (c.note ? `<p class="note">${esc(c.note)}</p>` : "") + synHtml(c) +
       (s.result
         ? `<div class="feedback bad" role="status">✗ Lösung gezeigt, das zählt als nicht gewusst. Gesucht: ${esc(c.term)}</div>` + nextBtn()
         : '<p class="prompt">Wie war dein Satz im Vergleich?</p>' + gradeBtns());

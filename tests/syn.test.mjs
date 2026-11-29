@@ -37,5 +37,8 @@ test("Anzeige: Feld syn wird in Auflösung, Karteikarte, Passiv und Sammlung ben
   assert.ok(src("../js/exercises/cards.js").includes("synHtml(c)"));
   assert.ok(src("../js/views/passive.js").includes("synHtml(c)"));
   assert.ok(src("../js/views/library.js").includes("synDetail(c)"));
+  for (const f of ["gap", "translate", "produce", "rewrite", "choice", "meaning", "error", "explain"]) {
+    assert.ok(src(`../js/exercises/${f}.js`).match(/synHtml|refHtml/), `${f}: Auflösung ohne Synonyme`);
+  }
   assert.ok(!/synHtml|synList/.test(src("../js/exercises/choice.js").replace(/refHtml/g, "")), "nie in der Aufgabenstellung selbst");
 });

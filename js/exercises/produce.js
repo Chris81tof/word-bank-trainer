@@ -3,7 +3,7 @@
 import { esc, copyText } from "../core/dom.js";
 import { usesExpr } from "../core/match.js";
 import { producePrompt, PRODUCE_LABELS } from "../core/prompts.js";
-import { progressHtml, chip, sentenceHtml, gradeBtns, bindGrade, checkLine } from "./common.js";
+import { progressHtml, chip, sentenceHtml, gradeBtns, bindGrade, checkLine, synHtml } from "./common.js";
 
 const words = (t) => t.trim().split(/\s+/).filter(Boolean).length;
 
@@ -26,7 +26,7 @@ export function render(box, c, s) {
     h += '<div class="btnrow"><button type="button" id="copyPr">Prompt für Claude kopieren</button></div><p class="msg" id="prMsg"></p>' +
       '<p class="prompt">Muster:</p>' + (c.prompt ? `<p>${esc(c.prompt)}</p>` : "") +
       (c.sentence ? `<p class="sentence">${sentenceHtml(c.sentence, c.answer)}</p>` : "") +
-      (c.note ? `<p class="note">${esc(c.note)}</p>` : "") +
+      (c.note ? `<p class="note">${esc(c.note)}</p>` : "") + synHtml(c) +
       '<p class="prompt">Wie gut waren Definition und Sätze insgesamt?</p>' + gradeBtns();
   }
   box.innerHTML = h + "</div>";

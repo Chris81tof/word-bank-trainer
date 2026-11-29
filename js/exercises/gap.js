@@ -2,7 +2,7 @@
 import { esc } from "../core/dom.js";
 import { answerOk } from "../core/match.js";
 import { gapTarget, gapOptions } from "../core/hints.js";
-import { progressHtml, chip, cueParas, sentenceHtml, answerRow, bindAnswer, expectedHtml, nextBtn, hintState, hintHtml, bindHint } from "./common.js";
+import { progressHtml, chip, cueParas, sentenceHtml, answerRow, bindAnswer, expectedHtml, nextBtn, hintState, hintHtml, bindHint, synHtml } from "./common.js";
 
 export function render(box, c, s) {
   let h = progressHtml(s) + '<div class="card">' + chip(c) + cueParas(c) +
@@ -13,7 +13,7 @@ export function render(box, c, s) {
   else {
     h += expectedHtml(s, c.answer.split("|").join(" / ")) +
       `<p class="term small">${esc(c.term)}</p>` +
-      (c.note ? `<p class="note">${esc(c.note)}</p>` : "") + nextBtn();
+      (c.note ? `<p class="note">${esc(c.note)}</p>` : "") + synHtml(c) + nextBtn();
   }
   box.innerHTML = h + "</div>";
   bindAnswer(box, s, (given) => ({ ok: answerOk(c, given), given: given.trim() }));
